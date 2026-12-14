@@ -23,17 +23,17 @@
 # -----------------------------------------------------------------------------
 case:
   # Full company name as it appears in formal documents
-  company_name: "Company Name"           # e.g., "CompanyXYZ, Inc."
+  company_name: "Deere & Company"           # e.g., "CompanyXYZ, Inc."
 
   # Short name for file naming and casual references
-  company_short: "Company"               # e.g., "CompanyXYZ"
+  company_short: "Deere"               # e.g., "CompanyXYZ"
 
   # Brief description of the case topic
-  topic: "Topic Description"             # e.g., "Enterprise AI Transformation"
+  topic: "Turning a tractor maker into a smart-farming technology company: autonomous tractors, See & Spray, and subscription software"             # e.g., "Enterprise AI Transformation"
 
   # Primary decision-maker the case follows
-  protagonist_name: "Protagonist Name"   # e.g., "Jane Doe"
-  protagonist_title: "Title"             # e.g., "Chief Operating Officer"
+  protagonist_name: "Jahmy Hindman"   # e.g., "Jane Doe"
+  protagonist_title: "Senior Vice President and Chief Technology Officer"             # e.g., "Chief Operating Officer"
 
   # Case type: "business" or "public_policy"
   case_type: "business"                  # For public policy cases, set to "public_policy"
@@ -43,13 +43,13 @@ case:
 # -----------------------------------------------------------------------------
 course:
   # Course identifier
-  name: "Course Name"                    # e.g., "ITEC-617"
+  name: "ITEC-617 Information and Technology"                    # e.g., "ITEC-617"
 
   # School or program name
-  institution: "Institution"             # e.g., "Kogod School of Business"
+  institution: "Kogod School of Business, American University"             # e.g., "Kogod School of Business"
 
   # When the case will be taught
-  semester: "Semester Year"              # e.g., "Spring 2026"
+  semester: "Fall 2026"              # e.g., "Spring 2026"
 
 # -----------------------------------------------------------------------------
 # DOCUMENT SETTINGS
@@ -65,7 +65,8 @@ documents:
     - additional_sources
     - main_case
     - supplement
-    - teaching_note
+  # Teaching Note is OPTIONAL per the ITEC-617 Assignment Instructions (12/12/2026)
+  # and is not graded; removed from the required list at the author's request.
 
   # Target word counts, in words. At roughly 250 words per page:
   #   main_case          2,000-3,000  ( 8-12 pp.)   default 2,500 (10 pp.)
@@ -86,11 +87,20 @@ documents:
   #
   # Raise them if your authors have the time and the case genuinely needs the room --
   # /setup-case asks, and you can edit these at any point without redoing anything.
+  # Set from the ITEC-617 Assignment Instructions (these govern over kit defaults):
+  #   main_case 1,500-3,000 | supplement 500-1,500 | additional_sources 3,000-5,000
+  #   teaching_note (optional) 1,000-1,500
+  # Targets below are midpoints; stay within the assignment ranges.
   target_word_counts:
-    main_case: 2500
-    supplement: 1500
-    teaching_note: 1500
-    additional_sources: 3000
+    main_case: 2250
+    supplement: 1000
+    teaching_note: 1250
+    additional_sources: 4000
+  word_count_ranges:
+    main_case: [1500, 3000]
+    supplement: [500, 1500]
+    teaching_note: [1000, 1500]
+    additional_sources: [3000, 5000]
 
   # Classroom session length in minutes (typical: 75-90)
   session_length_minutes: 80

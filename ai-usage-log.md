@@ -162,3 +162,36 @@ Running log of AI tool usage, key prompts, where AI helped, and where output had
 ### Author's note (15:49)
 - Source assessment came back GREEN, 3.75/5. Key finding: all See & Spray savings figures trace back to Deere, a dealer, or Deere-based data, so I will present them as claims, not facts. Independence is 35%, but fragile because three sources share one DTN reporter.
   - *Claude's note:* 35% (7 of 20) was measured at 15:46, before MarkHub24 and Inc. were removed; with 19 sources the share is now 7 of 19 (36.8%). The fragility point still holds.
+
+---
+
+## Session 5 — Monday, December 14, 2026, 3:50 PM ET
+
+**Where we left off:** Session 4 finished building the source base: 19 sources, all full text, 7 independent (36.8%), with a final assessment of GREEN, 3.75/5. The weak spot is that every See & Spray savings figure traces back to Deere, a dealer, or Deere-based data.
+
+**Plan for today:** write the Additional Sources document, which the assignment requires before the Main Case (target about 4,000 words, range 3,000–5,000):
+1. Claude proposes an outline of sections and exhibits for the author to approve (write-document skill).
+2. Draft section by section from the source files, with every quote and figure traced to a source number; correct ASR transcripts with [brackets]; attribute See & Spray results as claims.
+3. Count words against the target and verify quotes against the source files.
+4. Save to `case-study/` and commit.
+
+### Actions
+- **15:50** — Prompt: the author pasted the running-log prompt to open Session 5. Claude opened this entry and presented the outline for the author's approval.
+- **15:58** — Prompt: author declined Claude's 9-section outline and set their own spec: four sections (bibliography with URL/date/description; key quotes by theme with speaker and title; data-points table with source number and Deere/affiliated vs independent; chronological timeline), 3,000–5,000 words, See & Spray figures labeled as company/dealer claims with ranges, only word-for-word quotes (else [VERIFY]), nothing from removed #10, keep source numbers, use corrected facts from the log, and show the quote themes before writing them.
+  - Claude reviewed the registry and searched the source files for candidate quotes (confirmed exact wording for several, e.g., Jepsen "beyond 2030", Hindman "very difficult to replicate", 10-K "slower than expected customer adoption"). Presented six proposed quote themes for approval.
+  - **Flagged by Claude:** URLs are not recorded for 9 sources (#3, #4, #7, #8, #13–#17); #6 MarkHub24 was also removed and will be excluded like #10.
+- **16:00** — Prompt: author replaced Claude's six proposed quote themes with five of their own ("Why Deere is betting on autonomy and precision tech"; "Turning hardware into software and recurring revenue"; "Right to repair and who controls the equipment"; "Farm economics: can farmers afford it?"; "Competition"), chosen so farmers, dealers, regulators and the court are heard alongside Deere executives. Asked Claude to search for missing URLs and mark any not found [URL needed].
+  - **URL search:** found 8 of 9 missing URLs (#4, #7, #8, #13, #14, #15, #16, #17); #13 and #14 are third-party copies (financialfilings.com, PR Newswire via finviz) because Deere's own copies were not found. #3 (2022 Annual Report) marked [URL needed]; the FY2022 10-K on SEC is listed as a related filing.
+  - **Drafted** `case-study/Deere_Additional_Sources.md`: (A) bibliography of all 19 sources with URL, date, 1–2 sentence description and Deere/independent label; (B) 41 quotations across the five themes; (C) data tables with every See & Spray figure labeled as a company/dealer claim or Deere-data study, with ranges; (D) timeline 1996–2030. About 4,370 words (4,982 raw tokens including table markup) — within 3,000–5,000.
+  - **Verified by script:** all 41 block quotations checked against the cited source files after normalizing spacing and curly quotes — 41/41 found. The first pass caught two quotes that joined sentences across a "…said" attribution (Gustafson; Billadeau); Claude rewrote both to keep the attribution words rather than splicing. Mid-sentence starts now use [W]e-style brackets. Removed sources #6 and #10: no mention anywhere (checked).
+  - **Corrected during drafting:** registry said McKinsey's US agtech growth was "2–3 points"; the report text says "only grown 2 percent since 2024" — document uses the report's wording. Applied log corrections: judgment on the pleadings; $1M to states in total; >50% dealer threshold for future tools only; class action pending final approval; 10% target beyond 2030.
+  - **Flagged by Claude:** the author is also the person who checked these quotes through Claude, so this is not independent verification (AGENTS.md rule); a separate verify-quotes pass should run before submission. Quotes from #1 and #13 are machine transcripts — brackets used, not presented as exact speech. Open [VERIFY] items: court entry date of FTC order; Pro Service launch month; fallow-fee change date; 1.5% vs 2% ag population.
+- **17:36** — Prompt: author supplied answers, with outside references, to the five open items and asked Claude to update the document, remove the [VERIFY] tags, and log these as author-verified.
+  - **Verified by the author (not by Claude; Claude did not open these references):**
+    1. **FTC order status:** the proposed stipulated order was *filed* July 8, 2026 and had not been entered as of Dec 14, 2026; the FTC case page lists the case as pending and notes stipulated orders take effect only when the judge approves and signs them.
+    2. **PRO Service launch:** July 31, 2025 (Deere release "John Deere Launches Enhanced Digital Self-Repair Tool"; Deere "One Year Later" release, Aug 4, 2026), so Hindman's "last July" in May 2026 means July 2025.
+    3. **Fallow fee:** dropped around May 1, 2026 (AgWeb, "John Deere Announces Updates to See & Spray"); Deere's pricing page (#11) confirms no cost for fallow passes.
+    4. **Population share:** 1.5% (direct on-farm employment, *The Progressive Rancher*) vs. under 2% (farm and ranch families as share of population, American Farm Bureau Federation from USDA data) — different measures; write "roughly 1.5%–2%" with the measure, or cut.
+    5. **2022 Annual Report URL:** SEC EDGAR copy, sec.gov/Archives/edgar/data/315189/000110465923002981/tm2223704d3_ars.pdf.
+  - **Claude's edits:** removed all [VERIFY] tags (0 remain); updated #3 URL, #17 status ("filed, pending court entry"), Theme 3 attribution, fallow-fee and population rows, timeline (July 31, 2025 PRO Service; about May 1, 2026 fallow fee; July 8, 2026 "proposed" order). Added an "Author-verified references" list after the bibliography and an AV label. Added the order's own wording that Deere agreed to comply "pending its entry or rejection by the Court" (checked against #17). Document now about 4,660 words.
+  - **Flagged by Claude:** these outside references are not saved in `sources/` and are not in the Source Registry; three have no URL recorded (FTC case page, AFBF, Progressive Rancher) and one release (Aug 4, 2026) has no URL. If the Main Case cites them, save and register them first.

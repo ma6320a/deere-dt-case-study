@@ -158,3 +158,7 @@ Running log of AI tool usage, key prompts, where AI helped, and where output had
 - **Key verifications:** court filing settled "judgment on the pleadings"; DTN's $1M-per-state and >50%-threshold errors caught against the order; class action is settled but awaiting final approval (Jan 19, 2027), correcting Deere's "resolved in 2026"; camera counts reconciled (36 on See & Spray boom vs 12/16 on autonomous tractor).
 - **Final source base:** 19 sources, all T1; 7 independent (36.8%). Reliability still weakest — See & Spray savings figures come only from Deere, a dealer, or Deere-based data; attribute them in the text.
 - **Next session:** (1) commit in GitHub Desktop; (2) approve the Additional Sources outline and draft it (~4,000 words); (3) decide Hindman's decision moment (proposed: Dec 2026 — how open and how priced Deere's platform should be under the FTC order while protecting its data advantage); (4) still open: date the court entered the FTC order, fallow-fee change date, 1.5% vs 2% ag workforce, and whether copyrighted full-text sources belong in the public repo.
+
+### Author's note (15:49)
+- Source assessment came back GREEN, 3.75/5. Key finding: all See & Spray savings figures trace back to Deere, a dealer, or Deere-based data, so I will present them as claims, not facts. Independence is 35%, but fragile because three sources share one DTN reporter.
+  - *Claude's note:* 35% (7 of 20) was measured at 15:46, before MarkHub24 and Inc. were removed; with 19 sources the share is now 7 of 19 (36.8%). The fragility point still holds.

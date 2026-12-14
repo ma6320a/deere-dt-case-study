@@ -1,0 +1,113 @@
+# Source Assessment Report
+
+Generated: 2026-12-14 12:47 PM ET (Claude, Session 2)
+Case: Deere & Company — Turning a tractor maker into a smart-farming technology company (autonomy, See & Spray, subscription software)
+Protagonist: Jahmy Hindman, SVP & CTO
+Note: assessor is the same session that registered the sources; treat as a first-pass self-review.
+
+Scan result: 24 files in sources/; all belong to the 11 registered sources (page HTML + text captures). No unregistered files.
+
+## Source Tier Breakdown
+
+| Tier | Count | Sources |
+|------|-------|---------|
+| T1 — Primary (in repo) | 10 | #1 Pioneers of AI/Hindman; #2 RDO/Hindman; #3 FY2022 Annual Report; #4 FY2025 10-K; #5 Stratrix; #6 MarkHub24; #7 UADA FSA2225; #8 McKinsey GFI 2026; #9 NALC FTC article; #11 Deere See & Spray page |
+| T2 — Partial | 0 | — |
+| T3 — Referenced only | 1 | #10 Inc.com (Yu) — summary only, not quotable |
+| **Total** | **11** | |
+
+## Source Type Distribution
+
+| Type | Count | T1 | T2 | T3 |
+|------|-------|----|----|----|
+| Primary interviews/transcripts | 2 | 2 | 0 | 0 |
+| Financial documents | 2 | 2 | 0 | 0 |
+| News / legal commentary | 2 | 1 | 0 | 1 |
+| Industry / analyst / academic reports | 5 | 5 | 0 | 0 |
+| Other (secondary teaching case) | 1 (#6, counted in reports folder) | 1 | 0 | 0 |
+
+## Assessment Scores
+
+| Dimension | Score | Gate | Summary |
+|-----------|-------|------|---------|
+| Depth | 3/5 | YELLOW | Two full Hindman talks, but he speaks about technology, not about the subscription/pricing bet or any specific decision he faced |
+| Breadth | 4/5 | GREEN | Seven source types: protagonist, filings, pricing page, academic economics, legal, farmer survey, analysis; competitor view thin |
+| Reliability | 3/5 | YELLOW | Audited filings and university work are strong; but key "current state" facts (settlement, FY2026 results, status of 10% target) rest on weak or single sources |
+| Completeness | 3/5 | YELLOW | Enough for Additional Sources now; Main Case lacks a dated decision moment and current status; Supplement lacks market size and a primary competitor source |
+| **Overall** | **3.25/5** | **YELLOW** | |
+
+## Source Integrity
+
+| # | Source | Tier | Independence | Specific interest | Processing |
+|---|--------|------|--------------|-------------------|------------|
+| 1 | Pioneers of AI (Masters of Scale) | T1 | INDEPENDENT | Friendly, non-adversarial interview | **ASR** |
+| 2 | RDO Equipment podcast | T1 | INTERESTED | Deere dealer; host is RDO employee | Publisher transcript, method unstated |
+| 3 | FY2022 Annual Report | T1 | COMPANY | Deere | EXTRACTED |
+| 4 | FY2025 10-K | T1 | COMPANY | Deere (legally required disclosure) | EXTRACTED |
+| 5 | Stratrix | T1 | INDEPENDENT | Commercial strategy-content site | VERBATIM |
+| 6 | MarkHub24 | T1 | UNKNOWN | No author, no citations | VERBATIM |
+| 7 | UADA FSA2225 | T1 | INDEPENDENT | Public extension; uses Deere-supplied data | EXTRACTED |
+| 8 | McKinsey GFI 2026 | T1 | INTERESTED | Consultancy marketing its ag practice | EXTRACTED (charts garbled) |
+| 9 | NALC | T1 | INDEPENDENT | Academic legal center | VERBATIM |
+| 10 | Inc.com (Yu) | T3 | INDEPENDENT | Opinion column | Summary only |
+| 11 | Deere See & Spray page | T1 | COMPANY | Deere marketing/pricing | VERBATIM |
+
+- Independent sources: 5 of 11 — **independent_share = 45%** (4 of 10 = 40% if the T3 Inc. note is excluded). **Cap: none** (above 1/3).
+- Quality caveat on independence: #1 is friendly; #7's data come from Deere; #10 is not yet quotable. The independent base is real but thinner than the count suggests.
+- Cannot support verbatim quotation as-is: #1 (ASR — bracket convention required); #10 (no text held).
+- Integrity flags: none newly found; all were flagged at registration.
+
+## Minimum Viable Source Check
+
+| Requirement | Status | Details |
+|-------------|--------|---------|
+| T1 primary with protagonist voice | MET | #1, #2 (Hindman) |
+| T1 financial source | MET | #3, #4 |
+| 2+ news/industry from different pubs | MET | #7 UADA, #8 McKinsey, #9 NALC, #5 Stratrix |
+
+Assignment note: the Instructions list "news coverage from credible business publications (WSJ, Financial Times, Bloomberg, etc.)" as a research category. None is held in full text yet (#10 Inc. is T3).
+
+## Bias Check
+
+- Company-generated: 3 of 11 (27%); company + interested + unknown: 6 of 11 (55%)
+- Independent: 5 of 11 (45%)
+- **Bias risk: MEDIUM** — the technology story is told almost entirely by Deere and Hindman; the skeptical side rests on #7, #9, #5 and an unquotable #10.
+- Missing perspectives: farmers in their own words (only via survey/T3); competitors (AGCO/PTx Trimble only via weak #6); dealers/independent repair shops; regulators beyond the complaint; investors/analysts on the SaaS shift.
+
+## Strengths
+- Protagonist voice in two long-form talks, three years apart.
+- Audited financials bracketing the strategy (2022 launch of Leap Ambitions → 2025 downturn and admission of slow SaaS adoption).
+- A genuine, evidenced tension: Deere's subscription/per-acre model vs. independent economics showing losses at low herbicide costs (#7), a cash-preserving farmer base (#8), and repair/lock-in litigation (#9).
+- Pricing evolution is documentable (#7 2025 fees vs. #11 current terms).
+
+## Gaps and Recommendations
+
+### HIGH PRIORITY (before drafting the Main Case)
+1. **Repair settlement** — Deere newsroom release "Deere & Company Reaches Settlement in Repair Services Antitrust Litigation" plus one independent news report. Needed for an accurate timeline and the case's "present day."
+2. **December 8, 2025 Investor Day** — press release, slides, or transcript. Settles whether the 10% recurring-revenue target survived (conflict #5 vs #6); source for 1M connected machines / 500M engaged acres / SaaS growth source.
+3. **Hindman on the business side or on a specific decision** — e.g., CES 2026 keynote or interview on See & Spray licensing, autonomy rollout pace, or the move to per-acre/unlimited pricing. Without it, the case's decision may have to be framed around a technology choice rather than the subscription bet.
+
+### MEDIUM PRIORITY
+4. **Major business press** (WSJ / Bloomberg / Reuters / FT) on Deere subscriptions, See & Spray pricing, or farmer pushback — the assignment's named category.
+5. **Deere Q4 FY2026 earnings release** (late Nov 2026) — verifies #6's FY2026 numbers and the FY2027 outlook.
+6. **Precision-ag market size and adoption** (e.g., USDA ERS precision agriculture adoption report) and **AGCO/PTx Trimble's own press release** — for the Technical Supplement, replacing reliance on #6.
+7. **Save the Inc.com page** (Save As / Print to PDF) to upgrade #10 to T1.
+
+### NICE TO HAVE
+8. FTC complaint and June 9, 2025 court opinion (linked from #9) — settles "motion to dismiss" vs "judgment on the pleadings."
+9. USDA figure on share of U.S. workforce in agriculture (resolves Hindman's 1.5% vs 2%).
+10. A farmer or dealer voice from farm press (Successful Farming, DTN/Progressive Farmer, Farm Bureau) on See & Spray or subscription costs.
+
+## Go / No-Go Recommendation
+
+**YELLOW — proceed with caution.**
+
+Start the **Additional Sources** document now (bibliography, quotes by theme, data table, timeline): the corpus supports it, and building the timeline will expose exactly where the gaps are. **Hold the Main Case** until gaps 1–3 are filled or consciously accepted: today the case could describe Deere's strategy and its tensions well, but it cannot yet say with confidence where things stand at the end of 2026 or put Hindman at a specific decision.
+
+The "reasoning" layer (what Deere and Hindman say they are doing) is well supported. The "outcome" layer (adoption, revenue from subscriptions, legal resolution) still rests partly on weak or single sources — keep those claims attributed and hedged until verified.
+
+## Suggested Next Steps
+1. deere.com/en/news → search "settlement repair" and "Investor Day 2025"; save both releases to sources/news/ and sources/financial/.
+2. Perplexity: "Jahmy Hindman See & Spray pricing interview 2026" and "John Deere subscription farmers Reuters OR Bloomberg OR Wall Street Journal 2026".
+3. deere.com investor relations → Q4 FY2026 earnings release (Nov 2026).
+4. Perplexity: "USDA ERS precision agriculture adoption"; "PTx Trimble AGCO press release".

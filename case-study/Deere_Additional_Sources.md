@@ -26,7 +26,7 @@ Hindman explains his background, Deere's autonomy and See & Spray hardware, Oper
 **#2.** RDO Equipment Co., *Agriculture Technology Podcast*, "John Deere's CTO Speaks on the Future of Farming," Hindman talk recorded at Grand Farm Innovation Campus. **Published March 31, 2025.** https://www.rdoequipment.com/resources/podcasts/john-deere-s-cto-speaks-on-the-future-of-farming **[D: Deere dealer]**
 A prepared talk on why Deere is pursuing autonomy: rural labor, machine complexity (4 million to 20 million lines of code), computing power, and connectivity. Contains no pricing or financial content.
 
-**#13.** John Deere NYSE Investor Day, transcript. **December 8, 2025.** https://financialfilings.com/filings/deere-co/call-transcript/2025/47952575/ (third-party host; the copy on Deere's investor site was not found). **[D]**
+**#13.** John Deere NYSE Investor Day, transcript. **December 8, 2025.** https://s22.q4cdn.com/253594569/files/doc_downloads/2025/12/09/John-Deere-NYSE-Investor-Day-Transcript.pdf (Deere investor-relations copy; URL supplied by the author). **[D]**
 Senior leaders present the refined Leap Ambitions. CFO Josh Jepsen moves the 10% recurring-revenue target beyond 2030, Cory Reed reports See & Spray results and pricing, and Hindman describes the data platform.
 
 ### Company financial documents
@@ -37,7 +37,7 @@ Record FY2022 results and the original Leap Ambitions targets for 2026 and 2030.
 **#4.** Deere & Company, Form 10-K for fiscal year ended November 2, 2025 (auditor's report dated December 18, 2025). https://s22.q4cdn.com/253594569/files/doc_financials/2025/ar/2025-Deere-Company-Annual-Report.pdf (the 2025 Annual Report, which contains the 10-K). **[D]**
 Required SEC disclosure. It reports FY2025 results, admits SaaS revenue was not significant and adoption slower than expected, and describes the FTC lawsuit and a $95 million class-action accrual.
 
-**#14.** Deere & Company, "Deere Reports Net Income of $1.051 Billion for Fourth Quarter, $4.860 Billion for Fiscal Year," earnings release. **November 25, 2026.** https://finviz.com/news/427213/deere-reports-net-income-of-1051-billion-for-fourth-quarter-4860-billion-for-fiscal-year (PR Newswire copy; Deere's own copy not found). **[D]**
+**#14.** Deere & Company, "Deere Reports Net Income of $1.051 Billion for Fourth Quarter, $4.860 Billion for Fiscal Year," earnings release. **November 25, 2026.** https://www.deere.com/en-us/john-deere-news/fy26-fourth-quarter-earnings (also on SEC EDGAR: https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm; URLs supplied by the author). **[D]**
 FY2026 results and the FY2027 outlook. It describes the repair class action as "resolved in 2026," which is too strong: see #20 and #21.
 
 ### Right to repair: legal and regulatory
@@ -92,13 +92,15 @@ These were checked by the author on December 14, 2026 to settle four open questi
 - **FTC case page, *FTC v. Deere & Company*.** Lists the case as pending and notes that stipulated orders have force of law only when approved and signed by the judge. Supports the order's status. [URL needed]
 - **Deere & Company, "John Deere Launches Enhanced Digital Self-Repair Tool," news release, July 31, 2025.** https://deere.com/en-us/john-deere-news/enhanced-digital-self-repair-tool. Also Deere's August 4, 2026 "One Year Later" release. Supports the PRO Service launch date. [URL needed for the 2026 release]
 - **AgWeb, "John Deere Announces Updates to See & Spray," May 1, 2026.** https://agweb.com/news/machinery/john-deere-announces-updates-see-spray. Supports the end of the fallow fee.
+- **Deere & Company, leadership biography of Jahmy Hindman.** https://www.deere.com/en-us/our-company/explore-john-deere/leadership/jahmy-hindman. Supports his 1996 start at Deere.
+- **Minnesota Attorney General, release on the Deere settlement.** Confirms that the $1 million payment goes to the states in total. [URL needed]
 - **American Farm Bureau Federation** (farm families as under 2% of the population, from USDA data) and ***The Progressive Rancher*** (on-farm employment of about 1.5%). Support the population range. [URL needed for both]
 
 ---
 
 ## Section B: Key quotations by theme
 
-Each quotation gives the speaker, their title as stated in the source, and the source number; all titles are as the cited source states them. **★ = selected by the author for the Main Case.** The author cut 20 weaker or repetitive quotes on December 14, 2026 and restored two of them (Caldwell, #12; the order's IP proviso, #17); facts from several of them are kept as data in Section C.
+Each quotation gives the speaker, their title as stated in the source, and the source number; all titles are as the cited source states them. **★ = selected by the author for the Main Case.** The author cut 20 weaker or repetitive quotes on December 14, 2026 and restored two of them (Caldwell, #12; the order's IP proviso, #17). Two independent skeptical quotes were then added at the author's request (#7 in Theme 1; #5 in Theme 2); facts from several of them are kept as data in Section C.
 
 ### Theme 1: Why Deere is betting on autonomy and precision technology
 
@@ -117,6 +119,9 @@ Each quotation gives the speaker, their title as stated in the source, and the s
 > "When we went down to the dealer-customer product launch, I remember coming back thinking, 'Boy, that's going to be a tough sell in western North Dakota with no-till and everything we do'," Billadeau said. "A year later, that skepticism died pretty quickly after I saw it in action."
 > **Jared Billadeau**, North Dakota grain farmer, as quoted in a dealer-written article (#19)
 
+> "Bolded numbers in the table indicate losses with See & Spray."
+> **T. Avent, J. Norsworthy, L. Nalley, T. Barber and B. Scott**, University of Arkansas System Division of Agriculture, Fact Sheet FSA2225 (#7). *The table referred to shows Premium losing money at herbicide costs below about $11/acre and Ultimate below about $16/acre (Section C1); the study uses Deere-supplied field data.*
+
 ### Theme 2: Turning hardware into software and recurring revenue
 
 > "While the timeline to achieve the target will extend beyond 2030, our work in progress over the last five years has solidified our belief that this level that is attainable in the long term."
@@ -133,6 +138,9 @@ Each quotation gives the speaker, their title as stated in the source, and the s
 
 > "The free platform is bait, not product."
 > ★ **Stratrix** (unsigned analysis), on Operations Center (#5)
+
+> "The reason to withhold the 'SaaS tractor company' label isn't doubt about the destination—it's that the company itself has disclosed no recurring revenue to point to, and a model you can't yet measure is a model you can't yet claim."
+> **Stratrix** (unsigned analysis) (#5)
 
 ### Theme 3: Right to repair and who controls the equipment
 
@@ -277,7 +285,7 @@ Each quotation gives the speaker, their title as stated in the source, and the s
 
 | Date | Event | Source # |
 |---|---|---|
-| 1996 | Hindman joins Deere as a test engineer | #1 |
+| 1996 | Hindman joins Deere as a test engineer (stated by the host in #1 and confirmed by Hindman; Deere leadership bio, AV) | #1; AV |
 | September 2017 | Deere acquires Blue River Technology, the origin of See & Spray | #3 |
 | 2018 | See & Spray first introduced, according to the dealer article | #19 |
 | 2020 | Deere launches the Smart Industrial strategy; Hindman becomes CTO | #13, #4 |

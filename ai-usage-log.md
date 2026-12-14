@@ -236,3 +236,27 @@ Running log of AI tool usage, key prompts, where AI helped, and where output had
 **(3) Limits of the quote script**
 - Claude's quote-matching script was a **self-check**: the same AI that drafted the document wrote and ran the check, so it is not independent verification.
 - The script only confirms that the quoted words appear in the cited source file (after normalizing spacing and quotation marks). It cannot confirm that the **right person** said them, that the **title** is correct, or that the quote keeps its **meaning in context** (for example, whether a sentence is the speaker's own view or a question they were answering). The author therefore checked attribution and context manually.
+
+### Author's manual verification, second pass (18:19)
+**Method (author):** used Gemini to help find verification sources; opened and confirmed each link personally.
+
+**Verified correct**
+- **Verified by me:** quote attribution and context for 6 spot-checked quotes — Caldwell (#12), Hindman on right to repair (#1), Ferguson (#16), Guarnera (#18), Gustafson (#21), Billadeau (#19): correct speaker, title and context.
+- **Verified by me:** See & Spray figures from #13, #19 and #3.
+- **Verified by me:** $1 million paid to the states in total (not each), confirmed against the Minnesota Attorney General's release.
+- **Verified by me:** 10% recurring-revenue target moved beyond 2030 (#13, p. 9).
+- **Verified by me:** McKinsey's "only 2 percent" US agtech growth (#8, p. 3).
+
+**Errors caught by me**
+- **Error caught by me:** #13 — Claude said Deere's own copy of the Investor Day transcript was not found and used a third-party host (financialfilings.com). Official copy: s22.q4cdn.com/253594569/files/doc_downloads/2025/12/09/John-Deere-NYSE-Investor-Day-Transcript.pdf. Replaced.
+- **Error caught by me:** #14 — Claude said Deere's own copy of the FY2026 earnings release was not found and used a PR Newswire copy on finviz. Official copies: deere.com/en-us/john-deere-news/fy26-fourth-quarter-earnings (primary) and SEC EDGAR de-ex99d1.htm. Replaced. (The author's note had a stray "v" before "https"; Claude used the corrected URL.)
+- **Error caught by me:** Timeline 1996 — the 1996 start is stated by the podcast host in #1, and Hindman only confirms it. Added Deere's leadership bio (deere.com/en-us/our-company/explore-john-deere/leadership/jahmy-hindman) as support.
+- **Error caught by me:** #3 URL — use the SEC EDGAR annual report link (tm2223704d3_ars.pdf). Document already used it; Source Registry updated to match.
+
+**Claude's edits from this pass**
+- Updated the #3, #13 and #14 URLs in the document and in `sources/Source_Registry.md`; added the Deere bio and the Minnesota AG release (URL not recorded) to the author-verified references list.
+- **Balance request (author):** add at least one independent skeptical quote to Theme 1 and Theme 2, word for word from the source files only.
+  - Theme 1: added UADA fact sheet (#7, independent but built on Deere data): "Bolded numbers in the table indicate losses with See & Spray." with a note on what the table shows. No independent source in the files is skeptical about **autonomy** itself; this quote addresses precision spraying.
+  - Theme 2: no independent source other than Stratrix is skeptical of the recurring-revenue model. Added a second Stratrix (#5) quote on Deere having "disclosed no recurring revenue to point to" — so Theme 2's critic is still a single source.
+  - Both new quotes checked word for word against the source files (match).
+- **Counts:** 25 quotes; about 4,450 words. Independence by registered source: 7 of 19 = 36.8% (unchanged; author-verified outside references are not registered and not counted). By speaker across the 25 quotes: 15 Deere or Deere-affiliated (including one farmer quoted by a dealer and one customer quoted by the CFO), 5 independent, 3 regulator/court, 2 other (McKinsey survey farmer; AGCO) — independent voices = 5 of 25 = 20%.

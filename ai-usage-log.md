@@ -217,3 +217,22 @@ Running log of AI tool usage, key prompts, where AI helped, and where output had
   - **Claude's follow-through:** moved the cut content that the author said to paraphrase into Section C data rows — repair-tool parity and the IP carve-out (#17), and McKinsey's US/Canada "approaching saturation" (#8). Moved Hindman's "CTO, Deere" title onto his first remaining #1 quote. Section B now holds 21 quotes; document about 4,180 words (in range).
   - **Flagged by Claude:** (1) author's note said "Cut 5" for Theme 3 but listed 6 quotes; all 6 were cut. (2) After the cuts, **no court voice remains in the quotes** (Judge Johnston and the order text were both cut; the order's terms survive only as Section C data), no Deere company voice remains on the repair settlement (Caldwell cut), and Theme 5 has only two quotes. Balance decision left to the author.
 - **18:04** — Prompt: restore the IP carve-out sentence from Stipulated Order ¶ II (#17) and Caldwell's "We share the Administration's…" quote (#12); leave Theme 5 as is; commit. Claude restored both in Theme 3 (Caldwell after Hindman's right-to-repair quote; the order's proviso after Ferguson's) and re-checked both word for word against the source files (both match). Section B now has 23 quotes; Theme 3 now includes Deere's settlement response and one court-record voice. Theme 5 left at two quotes by the author's choice. Claude committed the document and this log.
+
+### Verification record — Additional Sources document (18:06)
+
+**(1) Errors the AI caught in its own work** (self-check; found before the author's review)
+- **Error caught by AI (self-check):** Gustafson quote (#21) joined two sentences across the reporter's "Gustafson said," presenting them as one continuous quote. Fixed by keeping the attribution words between the two sentences.
+- **Error caught by AI (self-check):** Billadeau quote (#19) used "…" to bridge two sentences across "Billadeau said." Fixed the same way.
+- **Error caught by AI (self-check):** McKinsey US agtech figure (#8) was given in the Source Registry as "2–3 points"; the report text says adoption "has only grown 2 percent since 2024." The document uses the report's wording. (The error originated in Claude's own earlier registry entry.)
+
+**(2) Author's manual verification results**
+- **Verified by me:** FTC stipulated order status — filed July 8, 2026, not entered; still pending court entry as of Dec 14, 2026 (FTC case page).
+- **Verified by me:** Operations Center PRO Service launch date — July 31, 2025 (Deere releases of July 31, 2025 and Aug 4, 2026); Hindman's "last July" in May 2026 = July 2025.
+- **Verified by me:** fallow fee dropped from $1 per unsprayed acre to free around May 1, 2026 (AgWeb, May 1, 2026; Deere pricing page #11).
+- **Error caught by me:** Claude's draft labeled Hindman's 1.5% (#1) and 2% (#2) a "conflict." They measure different things — direct on-farm employment (~1.5%, *The Progressive Rancher*) vs. farm and ranch families as a share of the population (under 2%, AFBF from USDA data). Corrected to "roughly 1.5%–2%, depending on the measure."
+- **Verified by me:** 2022 Annual Report URL — SEC EDGAR copy (tm2223704d3_ars.pdf), replacing "[URL needed]."
+- **Verified by me:** attribution and context of the quotations in Section B — reviewed each quote's speaker, title and surrounding context; cut 20 as repetitive, generic, promotional or off-theme, starred 14 for the Main Case, and restored 2 (Caldwell #12; order's IP proviso #17). 23 quotes retained.
+
+**(3) Limits of the quote script**
+- Claude's quote-matching script was a **self-check**: the same AI that drafted the document wrote and ran the check, so it is not independent verification.
+- The script only confirms that the quoted words appear in the cited source file (after normalizing spacing and quotation marks). It cannot confirm that the **right person** said them, that the **title** is correct, or that the quote keeps its **meaning in context** (for example, whether a sentence is the speaker's own view or a question they were answering). The author therefore checked attribution and context manually.

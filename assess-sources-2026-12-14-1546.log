@@ -1,0 +1,36 @@
+ASSESS-SOURCES — Deere & Company (protagonist: Jahmy Hindman, SVP & CTO)
+Run: 2026-12-14 15:46 ET (third run; 12:47 YELLOW 3.25 / 15:36 YELLOW 3.75 capped)
+
+SCAN: 21 registered sources (#19 CropLife, #20–21 DTN added this run); no unregistered files.
+TIERS: T1 20 | T3 1 (#10 Inc./Yu — not citable until the page is saved)
+
+INDEPENDENCE (citable sources only, i.e. excluding T3 #10):
+  INDEPENDENT 7 : #1 Pioneers of AI, #5 Stratrix, #7 UADA, #9 NALC, #18 DTN, #20 DTN, #21 DTN
+  INTERESTED  6 : #2 RDO, #8 McKinsey, #15 AGCO/Trimble, #16 FTC Chairman, #19 CropLife/RDO, (#17 joint court record treated as non-independent)
+  COMPANY     6 : #3, #4, #11, #12, #13, #14
+  UNKNOWN     1 : #6 MarkHub24
+  independent_share = 7/20 = 35% -> ABOVE one-third -> no cap.
+  Fragility: three of the seven are one reporter (Neeley, DTN), and #20/#21 cover one dispute.
+  Removing #5 Stratrix without a replacement drops the share to exactly 1/3 and re-imposes the YELLOW cap.
+
+SCORES
+  Depth        4  Investor Day, 10-K, FY26 release, full court order, two Hindman interviews.
+  Breadth      4  Strategy, technology, pricing, regulation, litigation, competitor, farm economics.
+  Reliability  3  Every See & Spray savings figure is Deere (50%, >2/3), dealer (60–70%, #19) or built on Deere data (#7 ~55%). #6 uncited. DTN #18 had two factual errors.
+  Completeness 4  Farmer voice now present (Wilson via #20/21; Swanhorst/Billadeau via dealer #19); dealer voice (#2, #19); regulator (#16); court (#17).
+  Overall      3.75 -> GREEN (no independence cap), with Reliability YELLOW:
+               See & Spray results and adoption numbers must be attributed to their source, not stated as fact.
+
+CORRECTIONS FOUND THIS RUN
+  - #14 says the repair class action was "resolved in 2026"; #20/#21 show a $99M settlement agreed but NOT finally approved (fairness hearing Jan 19, 2027). Write "settled, pending court approval."
+  - Camera count: 36 cameras on the See & Spray boom (#1, #19) vs 12/16 stereo cameras on the autonomous tractor (#2, #3) — different products, not a conflict.
+
+REMOVAL RECOMMENDATIONS (author decides)
+  - Remove #6 MarkHub24: UNKNOWN authorship, no citations, and it is itself a teaching case with discussion questions (academic-integrity risk). Its FY2026 figures are all in #14.
+  - #10 Inc./Yu: save the page (only critical strategic voice) or remove; it cannot be cited as T3.
+  - Keep #5 Stratrix for now (stale figures — cite for framing only) because removing it re-triggers the cap.
+  - Keep #19 CropLife but label it dealer content everywhere it is used.
+
+STILL OPEN: date the court entered the FTC order (#17 unsigned); fallow-fee change date; ag-workforce share 1.5% vs 2%; Hindman's own role in pricing/SaaS decisions (presented by Reed and Jepsen at Investor Day).
+
+READY TO WRITE: Yes. Start with Additional Sources (write-document: outline first, for author approval).

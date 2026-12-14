@@ -1,0 +1,236 @@
+# Text extract — Todd Neeley, "Farmer Seeks Halt to Deere RTR Settlement, Alleging Errors Could Cut Payments," DTN/Progressive Farmer, Dec 3, 2026 (updated 2:10 PM CST)
+
+- Original: PDF browser print, 3 pp., captured 12/14/2026 3:38 PM. URL: https://www.dtnpf.com/agriculture/web/ag/news/equipment/article/2026/12/03/farmer-seeks-halt-deere-rtr-alleging
+- Processing: EXTRACTED. Independence: INDEPENDENT — farm trade press. Claims of the Wilson Farms motion are allegations; the article notes the audit records were not provided.
+
+---
+
+12/14/26, 3:38 PM                                                 Farmer Seeks Halt to Deere RTR Settlement, Alleging Errors Could Cut Payments
+
+
+
+
+    P[T1] D[728x90] M[320x50] OOP[F] ADUNIT[] T[]
+
+
+
+
+    Settlement Errors Threaten RTR Payouts
+    Farmer Seeks Halt to Deere RTR Settlement, Alleging Errors Could Cut Payments
+    12/3/2026 | 2:10 PM CST
+                 By Todd Neeley , DTN Environmental Editor
+                 Connect with Todd:
+                  @DTNeeley
+
+                                                             This article was originally posted at 1:07 p.m. CST on Thursday, Dec. 3. It was updated with additional information at 2:10
+                                                             p.m. CST on Thursday, Dec. 3.
+
+                                                             **
+
+                                                             LINCOLN, Neb. (DTN) -- A Missouri farmer is asking a federal judge to immediately suspend deadlines in the John Deere
+                                                             right-to-repair antitrust settlement, alleging errors in the system used to calculate farmers' payments could reduce
+                                                             compensation for other farmers nationwide.
+
+                                                             Farmers have until Dec. 4, 2026, to opt out of the $99 million settlement in the U.S. District Court for the Northern
+                                                             District of Illinois. Claims for payment must be submitted by Dec. 31, 2026.
+
+                                                             The Dec. 2 emergency motion filed on behalf of Jared Wilson's Wilson Farms Land and Cattle Co. LLC cites errors not only
+                                                             in the farm's own claim but in 12 additional farming operations across six states.
+
+                                                             The court on Thursday set a preliminary hearing on Wilson's motion for Friday.
+      A Missouri farmer has filed an emergency motion
+      in the John Deere right-to-repair case. (DTN file      "Because an independent audit of 12 farm operations across six states confirms that these defects are class-wide rather
+      photo)                                                 than isolated to one farm, emergency relief prior to Dec. 4 is required so class members are not forced to forfeit their legal
+                                                             rights based on unverifiable and demonstrably inaccurate records," Wilson said in the motion.
+
+    "The deadline therefore forces absent class members to make a binding decision on information that the court-approved process has not given them. The record shows that the
+    plan of allocation, as actually administered, does not distribute accurate relief. It is also diluting the fixed settlement fund."
+
+    Wilson Farms alleges the settlement administrator didn't identify numerous legitimate equipment repairs, credited farmers with repairs performed after they sold equipment,
+    counted some repair invoices multiple times, included repair work that customers never paid for, didn't explain how repair costs are converted into labor hours and provided
+    some farmers with additional assistance that was unavailable to others.
+
+    Wilson contends the problems could reduce settlement payments to thousands of other farmers because the settlement money is distributed from a fixed fund.
+
+    The farm has asked the court to require a corrected settlement distribution plan, require new notices to farmers and to extend the deadlines by at least 90 days. Currently, a
+    settlement fairness hearing is scheduled for Jan. 19, 2027.
+
+    Wilson operates a row-crop and beef cattle farm in western Missouri. According to his motion, the farm purchased Deere repair services through a single account at a dealer in
+    Adrian, Missouri.
+
+    DTN reached out to John Deere as well as the settlement administrator in the case seeking comment.Deere has denied wrongdoing in the underlying antitrust litigation. The
+    court has not granted final approval of the settlement.
+
+    WILSON IDENTIFIES INACCURACIES
+
+    Wilson said his farm had 102 workshop service invoices with total repair service charges of $284,148 on 18 machines serviced. He identified 75 repairs missing and 13 machines
+    omitted from those notices.
+
+    His farm was originally credited for 618.6 hours but allegedly more than 263 hours were misallocated, at a 42.5% error rate.
+
+    Wilson told the court all his farm's repair invoices identified the same legal business as the purchaser, yet the claims administrator divided the farm's repairs among four
+    settlement notices issued under different names.
+
+    More Recommended for You
+    DTN Closing Grain Comments                                                                   DTN's Quick Takes
+    Soybeans Lead Row Crops Lower in Technical Sell-off to Start the Week                        Periodic Updates on the Grains, Livestock Futures Markets
+                          12/14/2026 | 1:49 PM CST                                                                      12/14/2026 | 12:44 PM CST
+                          The soybean complex was lower across the board on Monday, with                                OMAHA (DTN) -- Posted 12:43 -- March corn is down 1/2 cent per
+                          soybean oil again leading the way...                                                          bushel, January soybeans are...
+
+
+
+
+    The filing alleges that 16 repair entries originally attributed to Wilson Farms did not correspond to its own repair invoices. The original notices included just five of the farm's 18
+    serviced machines, according to the motion.
+
+    Wilson traded a John Deere 1795 planter to his local dealer on Nov. 6, 2018, according to his motion.
+
+    However,
+       82 the settlement administrator's records allegedly showed Wilson Farms owning the planter until March 10, 2021. As a result, Wilson said settlement records
+    erroneously attributed nearly 238 hours of subsequent repairs to Wilson Farms.
+
+https://www.dtnpf.com/agriculture/web/ag/news/equipment/article/2026/12/03/farmer-seeks-halt-deere-rtr-alleging                                                                               1/3
+12/14/26, 3:38 PM                                                 Farmer Seeks Halt to Deere RTR Settlement, Alleging Errors Could Cut Payments
+    "Every phantom hour erroneously credited to a machine's former owner, to a duplicated work order, or to an unpaid internal dealer invoice reduces the per-hour recovery paid
+    to rightful claimants," Wilson Farms said in its motion.
+
+    SETTLEMENT ADMINISTRATOR
+
+    After the farm challenged its notices, the settlement administrator referred the matter to Monument Economics Group, the data expert working with settlement class counsel,
+    according to Wilson.
+
+    A subsequent review found 51 additional repair entries totaling 731 hours across eight previously omitted machines. That increased the total repair hours reflected in the
+    expanded records from about 618 to about 1,350, or an increase of about 118%.
+
+    Wilson Farms told the court that the expanded records still contained at least 340 erroneous hours. Those additional records, according to the motion, were provided for review
+    and were not a final determination of qualifying repairs or settlement payments.
+
+    In addition, Wilson Farms commissioned a study of settlement records from 12 additional farms across six states.
+
+    That examination covered 960 repair transactions representing 10,828 credited labor hours.
+
+    Wilson said the review identified 27 duplicated or reversed repair entries that represented about 117 hours across six of nine farming operations whose invoices were audited.
+
+    MISSING SERVICE INVOICES
+
+    The review found 71 missing service invoices across nine farms, 32 qualifying equipment units omitted from settlement notices and 198 repair entries representing nearly 2,100
+    hours that could not be verified through available historical dealership records, according to Wilson's motion. That review also found multiple settlement notices issued under
+    different business names, including operations that received three or four notices.
+
+    Wilson's motion, however, does not identify the other farms or provide the underlying audit records.
+
+    The motion said that "due to concerns about retaliation by Deere and its dealerships" they are withholding the identities of the farm operations that participated in the review.
+
+    The possible consequences extend beyond farmers whose individual claims contain errors. Under the proposed settlement allocation system, qualifying farmers receive
+    payments based on their share of approved dealership repair labor hours.
+
+    SETTLEMENT FUND FIXED
+
+    Because the settlement fund is fixed, the total number of approved hours affects the amount available for each hour of qualifying repairs.
+
+    "More broadly, all class members have been and will continue to be injured by the dilution of the settlement fund from phantom, duplicate, or unpaid labor hours," Wilson Farms
+    said.
+
+    "After all, under a fixed-fund, pro rata plan of allocation measured solely by repair labor hours, claims administration is a zero-sum pool."
+
+    Wilson Farms also challenges whether farmers have enough information to identify errors in their settlement notices.
+
+    According to the motion, the pre-populated notices do not provide dealership names, states, invoice numbers or work-order numbers associated with individual repair entries.
+
+    "When an ordinary farmer receives a pre-populated postcard -- which omits dealer names, dealer states, invoice numbers, and work-order numbers -- and selects 'yes' to accept
+    the pre-populated file, no invoice-by-invoice audit is triggered," the motion said.
+
+    WILSON CONTACTS ADMINISTRATOR
+
+    Wilson Farms said it first contacted the settlement administrator on Oct. 2, 2026, to raise questions about missing repairs, fragmented notices and difficulties documenting
+    labor hours.
+
+    According to the filing, it took 53 days for Wilson to receive an expanded spreadsheet identifying additional repair transactions.
+
+    Wilson told the court this means farmers who do not know to request such assistance may never discover their records are incomplete.
+
+    "A claims process that works only for those who know to demand off-menu accommodations is not effective, and it does not treat class members equitably," the motion said.
+
+    Wilson Farms also raises questions about whether warranty repairs that resulted in no out-of-pocket expense should qualify for settlement payments.
+
+    Read more on DTN:
+
+    "Farmer Fights Deere's $99M Settlement," https://www.dtnpf.com/…
+
+    "Deere Planned Settlement Clears Hurdle," https://www.dtnpf.com/…
+
+    Todd Neeley can be reached at todd.neeley@dtn.com.
+
+    Follow him on social platform X @DTNeeley
+    (c) Copyright 2026 DTN, LLC. All rights reserved.
+
+
+
+    DIM[1x3] LBL[] TMPL[feature] T[]
+
+    Related Content
+
+
+
+
+    4 Tips to Rodent-Proof Your Farm                                                             FTC Forces Deere to Open Tool Chest
+    Rodent-Proof Your Farm This Winter to Protect Grain and Equipment                            FTC Orders Deere to Open Repair Tools to Farmers, Shops in Landmark
+                                                                                                 Settlement
+        82
+
+https://www.dtnpf.com/agriculture/web/ag/news/equipment/article/2026/12/03/farmer-seeks-halt-deere-rtr-alleging                                                                         2/3
+12/14/26, 3:38 PM                                                     Farmer Seeks Halt to Deere RTR Settlement, Alleging Errors Could Cut Payments
+                            11/12/2026 | 3:24 PM CST                                                                             7/8/2026 | 2:20 PM CDT
+                            Rodents cause millions of dollars in damage to field crops, stored                                   John Deere settled with the Federal Trade Commission and five
+                            grain...                                                                                             states...
+
+
+
+
+    New Insurance for Breeding Heifers                                                                  Sponsored Content
+    New LRP Coverage Aims to Reduce the Risk of Retaining Heifers for                                 New Pre-Emergent Tackles Resistant Pigweed​
+                                                                                                                        From: Bayer
+    Breeding
+                                                                                                                        New herbicide chemistry targets resistant Palmer amaranth and
+                            9/1/2026 | 7:06 AM CDT                                                                      Waterhemp before emergence, providing new hope for effective
+                            A new federal insurance option aims to give ranchers greater financial...                   weed control
+
+
+
+
+    Recommended for You
+
+
+
+
+    DTN HRS Analysis and Recommendations
+    DTN HRS Analysis and Recommendations
+    AgHost Grains Close
+    AgHost Grains Close
+    Brazilian Quotes
+    Brazilian Quotes by DTN
+    Plains, Prairies Quick Takes
+    Periodic Updates on the Futures Markets
+    TFM Midday Update 12-14-2026
+    TFM Midday Update 12-14-2026
+
+    DIM[1x3] LBL[article-box] SEL[] IDX[] TMPL[standalone] T[]
+
+
+    Todd Neeley
+                            About the Author
+                            Connect with Todd:
+
+
+                             @DTNeeley
+
+           Privacy Policy    Terms of Use    © 2026 DTN, all rights reserved. "DTN" and the degree symbol logo are trademarks of DTN. All other trademarks are the properties of their respective owners.
+
+
+
+
+      82
+
+https://www.dtnpf.com/agriculture/web/ag/news/equipment/article/2026/12/03/farmer-seeks-halt-deere-rtr-alleging                                                                                             3/3
+

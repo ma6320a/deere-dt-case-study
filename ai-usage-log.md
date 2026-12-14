@@ -107,3 +107,54 @@ Running log of AI tool usage, key prompts, where AI helped, and where output had
 ### Actions
 
 - **12:47** — Prompt: running-log prompt (Assignment PDF p. 7). Claude closed Session 2 with a summary and opened this entry.
+- **(between sessions)** — I committed the source work in GitHub Desktop ("Register 11 sources and assess quality", 43d5173). Claude verified the commit in git history.
+
+### Session 3 closing entry — 3:03 PM ET
+
+**Completed:** Session opened and source work committed. No new sources or documents were added in this session.
+
+**Next:** fill high-priority gaps (repair settlement release, Dec 2025 Investor Day, Hindman on a specific decision) and start the Additional Sources document. Still open: decide whether full-text copyrighted sources should be published in the public repo.
+
+---
+
+## Session 4 — Monday, December 14, 2026, 3:03 PM ET
+
+**Tool:** Claude (desktop app, connected to `~/Case Study/deere-dt-case-study`)
+
+**Where we left off:** Eleven sources are registered, assessed YELLOW, and committed to GitHub; the high-priority gaps (repair settlement, Dec 2025 Investor Day, Hindman on a specific decision) are not yet filled and no case documents have been drafted.
+
+**Plan for today:**
+- Fill the high-priority source gaps (and, if possible, one major business-press article)
+- Begin the Additional Sources document (bibliography, quotes by theme, data table, timeline)
+- Commit progress after each major step
+
+### Actions
+
+- **15:03** — Prompt: running-log prompt (Assignment PDF p. 7). Claude closed Session 3 and opened this entry; verified the 11-source commit (43d5173) in git history.
+- **15:17** — Prompt: added Sources 12–15 (Deere FTC agreement release, Investor Day transcript, Q4 FY2026 earnings release, AGCO–Trimble PTx release). Claude read all four in full (43-page transcript included), saved PDFs + text extracts with provenance headers, and registered them.
+  - **Helpful — gaps closed:** (1) **Repair settlement:** Deere, the FTC and five states reached an agreement on **July 8, 2026**, closing the 2025 suit (company release — terms not stated). (2) **10% recurring-revenue question settled:** at the Dec 2025 Investor Day the CFO said the target was **pushed beyond 2030** (softer ag market, time to build SaaS infrastructure, slower adoption) — Source #6 was right, Source #5 was out of date. (3) **FY2026 numbers verified:** every figure Source #6 gave matches the official earnings release.
+  - **Verified/corrected:** Source #6's "$2 billion joint venture" is not supported by the AGCO release (which gives a >$2B precision-ag revenue *target* for 2028, not a deal value). Earnings release shows the farmer class-action repair case was also "resolved in 2026" — a separate matter from the FTC agreement, which likely explains why Hindman said in May 2026 that Deere had "just settled" a lawsuit (before the July FTC agreement).
+  - **Flagged by Claude:** (1) the Investor Day transcript has obvious transcription errors ("kegger" for CAGR, "SAS" for SaaS, "Diana"/"Jamie") — quote only with brackets; (2) at Investor Day the pricing/SaaS decisions were presented by Cory Reed and CFO Jepsen, not Hindman — affects how the Main Case frames Hindman's decision; (3) **all four new sources are company or competitor documents, so the independent share fell from 45% to 33%** (5 of 15), which now triggers the YELLOW cap on outcome claims.
+- **15:26** — Prompt: added Source 16 (FTC Chairman Ferguson's statement, July 8, 2026) and Source 17 (joint motion + 35-page stipulated order, FTC v. Deere). Claude read both in full, saved PDFs + text extracts, and registered them.
+  - **Helpful — settlement terms now documented:** Deere must give farmers and independent repair shops the same repair tools as dealers (including Operations Center PRO Service), on "fair and reasonable terms," for 10 years, with future tools covered once they reach >50% of dealers; remaining capabilities due **Dec 31, 2026**; $1M to the states for costs; Deere admits no wrongdoing. The order says repair tools may be sold "on a license, subscription, or purchase basis" — connects the repair issue to Deere's subscription model.
+  - **Verified/corrected:** the court filing confirms the June 9, 2025 ruling was a denied motion for **judgment on the pleadings** — the law-center article (#9) was right; the 10-K (#4) and #6 used looser "motion to dismiss" wording. Also confirmed the FTC deal does *not* settle the separate farmer class action (which the earnings release says was resolved later in 2026).
+  - **Flagged by Claude:** (1) the stipulated order's "SO ORDERED" line is blank — need the date the judge actually entered it; (2) both new documents come from parties to the case (FTC and the joint filing), so by the kit's rule they are not "independent" — independent share is now 5 of 17 (29%), still under the one-third threshold; an independent news report on the settlement and farmer/repair-shop reaction would fix both this and the missing farmer perspective.
+- **15:38** — Prompt: added Source 18 (DTN/Progressive Farmer news report on the FTC settlement) and Source 19 (Farm Action statement). Claude read both, saved PDFs + text extracts, and registered them.
+  - **Helpful:** DTN adds an independent account plus quotes from both sides (Deere's Caldwell, FTC's Guarnera) and a list of settlement loopholes; Farm Action supplies the first farmer/repair-advocate voice in the source set.
+  - **Verified/corrected:** checked DTN against the court filing (#17) and found two errors — DTN says $1M to *each* of five states (the order says $1M total to the states), and DTN applies the 50%-of-dealers threshold to all tools (the order applies it only to future tools). Use #17 for terms.
+  - **Flagged by Claude:** Farm Action classified INTERESTED (it co-filed the 2022 complaint), not independent — author may override. Independent share now 6 of 19 (32%), just under the one-third line. DTN page links to a Dec 7, 2026 story on a $99M private repair settlement — likely the class action #14 says was "resolved in 2026"; worth saving to confirm. Court entry date of the FTC order still unconfirmed.
+- **15:35** — Prompt: "Remove FarmAction as a source." Claude removed Source 19 from the registry (total now 18; independent share 6 of 18 = 33.3%). Deleted both Farm Action files (PDF + text extract) from sources/news. With no Farm Action source, the case now has no direct farmer voice, only quotes in other sources.
+- **15:36** — Prompt: re-scan sources/, register new files, honest assessment. No unregistered sources found (Source_Links.md is the kit's blank template). Re-assessment written to `assess-sources-2026-12-14-1536.log`: YELLOW, 3.75/5 (up from 3.25). Independent share 6/18 = 33.3% — not above one-third, so the outcome-claims cap stays; 5/18 if the unquotable Inc. summary is excluded.
+  - **Flagged by Claude:** top gap is one more independent source — DTN's Dec 7, 2026 story on the $99M class-action settlement would lift the cap, add a farmer voice, and may give the court-entry date for the FTC order.
+- **15:45** — Prompt: added Source 19 (CropLife See & Spray article), Source 20 (DTN, Dec 3, 2026, farmer challenges $99M settlement) and Source 21 (DTN, Dec 7, 2026, judge denies challenge); asked whether any sources should be removed, for a fresh assessment, and how to begin writing.
+  - **Verified/corrected:** CropLife piece is written by an RDO Equipment (Deere dealer) product manager, so classed INTERESTED, not independent. DTN Dec 3/7 show the $99M class-action settlement still awaits final court approval (hearing Jan 19, 2027) — corrects Deere's "resolved in 2026" (#14). 36-camera figure in CropLife matches Hindman (#1); the 12/16 counts are the autonomous tractor, so no conflict.
+  - **Assessment** (`assess-sources-2026-12-14-1546.log`): GREEN, 3.75/5; independent share 7/20 citable = 35%, cap lifted. Reliability still YELLOW on See & Spray outcome numbers.
+  - **Flagged by Claude:** recommended removing #6 MarkHub24 (uncited; is itself a teaching case), saving or removing #10 Inc.; warned that removing #5 Stratrix would bring back the cap. Removal left to the author.
+- **15:47** — Prompt: "Yes, remove both MarkHub24 and inc.com." Claude deleted the MarkHub24 capture and page (#6) and the Inc. summary note (#10), and removed both rows from the registry (numbers retired, not reused). Registry now 19 sources, all T1. Independent share 7/19 = 36.8% — still above one-third, no cap.
+  - **Note:** registry notes on other sources still mention #6 for cross-checks (e.g., FY2026 figures verified against #14); those references are historical and should not be cited.
+
+### Session 4 — Closing entry (15:48)
+- **Completed:** registered Sources 12–21 (Deere FTC release, Investor Day transcript, Q4 FY2026 earnings release, AGCO/Trimble PTx release, FTC Chairman's statement, FTC v. Deere stipulated order, DTN settlement report, CropLife See & Spray article, two DTN class-action reports); added then removed Farm Action at the author's request; removed MarkHub24 and Inc.; ran two re-assessments (15:36 YELLOW 3.75 capped → 15:46 GREEN 3.75, cap lifted).
+- **Key verifications:** court filing settled "judgment on the pleadings"; DTN's $1M-per-state and >50%-threshold errors caught against the order; class action is settled but awaiting final approval (Jan 19, 2027), correcting Deere's "resolved in 2026"; camera counts reconciled (36 on See & Spray boom vs 12/16 on autonomous tractor).
+- **Final source base:** 19 sources, all T1; 7 independent (36.8%). Reliability still weakest — See & Spray savings figures come only from Deere, a dealer, or Deere-based data; attribute them in the text.
+- **Next session:** (1) commit in GitHub Desktop; (2) approve the Additional Sources outline and draft it (~4,000 words); (3) decide Hindman's decision moment (proposed: Dec 2026 — how open and how priced Deere's platform should be under the FTC order while protecting its data advantage); (4) still open: date the court entered the FTC order, fallow-fee change date, 1.5% vs 2% ag workforce, and whether copyrighted full-text sources belong in the public repo.

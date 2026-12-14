@@ -1,0 +1,164 @@
+# Text extract — Todd Neeley, "Judge Denies Farm Challenge to $99M John Deere Right-to-Repair Settlement," DTN/Progressive Farmer, Dec 7, 2026
+
+- Original: PDF browser print, 2 pp., captured 12/14/2026 3:38 PM. URL: https://www.dtnpf.com/agriculture/web/ag/equipment/article/2026/12/07/judge-denies-farm-challenge-99m-john
+- Processing: EXTRACTED. Independence: INDEPENDENT — farm trade press; same reporter and same dispute as the Dec 3 article (follow-up).
+
+---
+
+12/14/26, 3:38 PM                                                   Judge Denies Farm Challenge to $99M John Deere Right-to-Repair Settlement
+
+
+
+
+    P[T1] D[728x90] M[320x50] OOP[F] ADUNIT[] T[]
+
+
+
+
+    Judge Denies Deere Settlement Motion
+    Judge Denies Farm Challenge to $99M John Deere Right-to-Repair Settlement
+    12/7/2026 | 11:35 AM CST
+                 By Todd Neeley , DTN Environmental Editor
+                  Connect with Todd:
+                   @DTNeeley
+
+                                                             LINCOLN, Neb. (DTN) -- A federal court overseeing John Deere's $99 million right-to-repair antitrust settlement denied
+                                                             an emergency motion Friday by a western Missouri farmer seeking to stop or extend key deadlines in the settlement
+                                                             because of alleged widespread errors in calculating farmers' claims.
+
+                                                             Judge Iain D. Johnston in the U.S. District Court for the Northern District of Illinois ruled last week that any objections,
+                                                             including those filed by Wilson Farms Land and Cattle Co. LLC owner Jared Wilson, should be addressed at a fairness
+                                                             hearing scheduled in January rather than through an emergency motion.
+
+                                                             Johnston said he denied the motion because there are already procedures in place for farmers to challenge the settlement
+                                                             or to remove themselves from the class.
+
+                                                             "I take my responsibility to be a fiduciary for the class seriously," Johnston said during a preliminary hearing on Dec. 4.
+
+                                                             "If the settlement agreement is as bad as being pitched to me now, we're going to have a problem. If you don't think this is
+                                                             fair, you let me know when you object. You don't think it's fair and you don't want to be part of it, opt out."
+      A federal judge denied an emergency motion filed
+                                                             Wilson's Texas-based attorney Basel J. Musharbash told the court any errors in the claims system ultimately would harm
+      in the John Deere right-to-repair antitrust lawsuit.
+      (DTN file photo)                                       farmer plaintiffs.
+
+                                                             "Every misallocated hour effectively takes from the rest of the class, dilutes the settlement fund and dissipates it,"
+    Musharbash said during the hearing.
+
+    More Recommended for You
+    Equipment Dealer Fees Raise Concerns                                                          AGCO Bets on Autonomy and Reliability With New Massey Ferguson 7S Mark 2
+    Deere, AGCO and CNH Defend Dealership Practices Amid Federal                                  Tractor
+    Investigation                                                                                 Different Ways To Win
+                           12/10/2026 | 3:57 PM CST                                                                     11/30/2026 | 6:00 PM CST
+                           Farm equipment dealers and farm groups raised concerns about                                 AGCO lays out its strategy to thrive.
+                           territorial fees and sales...
+
+
+
+
+    Wilson's emergency motion, filed late last week, alleged errors in the system used to calculate farmers' payments could reduce compensation for other farmers nationwide.
+
+    "Because an independent audit of 12 farm operations across six states confirms that these defects are class-wide rather than isolated to one farm, emergency relief prior to Dec.
+    4 is required so class members are not forced to forfeit their legal rights based on unverifiable and demonstrably inaccurate records," Wilson said in the motion.
+
+    "The deadline therefore forces absent class members to make a binding decision on information that the court-approved process has not given them. The record shows that the
+    plan of allocation, as actually administered, does not distribute accurate relief. It is also diluting the fixed settlement fund."
+
+    Wilson Farms alleges the settlement administrator didn't identify numerous legitimate equipment repairs, credited farmers with repairs performed after they sold equipment,
+    counted some repair invoices multiple times, included repair work that customers never paid for, didn't explain how repair costs are converted into labor hours and provided
+    some farmers with additional assistance that was unavailable to others.
+
+    Wilson contends the problems could reduce settlement payments to thousands of other farmers because the settlement money is distributed from a fixed fund.
+
+    Attorney for the farmer plaintiffs in the case, Dan Gustafson, told the court he believed Wilson's emergency motion was "premature" and that alleged problems with the system
+    did not prevent farmers from exercising their rights to opt out of the settlement. He said claims can be adjusted after submission as additional information became available.
+
+    "It's not a perfect process," Gustafson said. "It's never meant to be a perfect process."
+
+    Gustafson told the court about 22,000 claims had been filed as of the end of last week, with just 10 opt-outs involving 12 people and just two objections filed.
+
+    Tiffany D. Lipscomb-Jackson, an attorney representing John Deere, told the court she has been working with class counsel and directing customers who raised settlement
+    questions to the settlement administrator or class attorneys.
+
+    "To date, from Deere's perspective, the process has been working as it was intended," Lipscomb-Jackson said.
+
+    Read more on DTN:
+
+    "Settlement Errors Threaten RTR Payouts," https://www.dtnpf.com/…
+
+    Todd Neeley can be reached at todd.neeley@dtn.com
+
+    Follow him on social platform X @DTNeeley
+
+https://www.dtnpf.com/agriculture/web/ag/equipment/article/2026/12/07/judge-denies-farm-challenge-99m-john                                                                                  1/2
+12/14/26, 3:38 PM                                                                  Judge Denies Farm Challenge to $99M John Deere Right-to-Repair Settlement
+    (c) Copyright 2026 DTN, LLC. All rights reserved.
+
+
+
+    DIM[1x3] LBL[] TMPL[feature] T[]
+
+    Related Content
+
+
+
+
+    FTC Forces Deere to Open Tool Chest                                                                            Ask the Mechanic
+    FTC Orders Deere to Open Repair Tools to Farmers, Shops in Landmark                                            Good in the Clutch
+    Settlement                                                                                                                              10/31/2026 | 7:00 PM CDT
+                                     7/8/2026 | 2:20 PM CDT                                                                                 Steve Thompson answers readers' questions about all things
+                                     John Deere settled with the Federal Trade Commission and five                                          mechanical.
+                                     states...
+
+
+
+
+    Ask the Mechanic                                                                                               Sponsored Content
+    Small Engine Starting Woes                                                                                     New Pre-Emergent Tackles Resistant Pigweed​
+                                                                                                                                     From: Bayer
+                                     10/31/2026 | 7:00 PM CDT                                                                        New herbicide chemistry targets resistant Palmer amaranth and
+                                     Steve Thompson answers readers' questions about all things                                      Waterhemp before emergence, providing new hope for effective
+                                     mechanical.                                                                                     weed control
+
+
+
+
+    Recommended for You
+
+
+
+
+    Russ' Vintage Iron
+    Another Reader Shares His Favorite Choice for Auger Tractors
+
+    CLAAS Opens New R&D Center in Omaha
+    CLAAS Unveils New 'Top Secret' Omaha R&D Hub for Next-Generation Equipment
+
+    Ask the Mechanic
+    Small Engine Starting Woes
+
+    Ask the Mechanic
+    Safety Tip of the Month November 2026
+
+    Ask the Mechanic
+    Good in the Clutch
+
+
+
+    DIM[1x3] LBL[article-box] SEL[] IDX[] TMPL[standalone] T[]
+
+
+    Todd Neeley
+                                    About the Author
+                                    Connect with Todd:
+
+
+                                     @DTNeeley
+
+              Privacy Policy          Terms of Use      © 2026 DTN, all rights reserved. "DTN" and the degree symbol logo are trademarks of DTN. All other trademarks are the properties of their respective owners.
+
+
+
+
+https://www.dtnpf.com/agriculture/web/ag/equipment/article/2026/12/07/judge-denies-farm-challenge-99m-john                                                                                                             2/2
+

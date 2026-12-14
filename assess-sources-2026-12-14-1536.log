@@ -1,0 +1,33 @@
+ASSESS-SOURCES — Deere & Company (protagonist: Jahmy Hindman, SVP & CTO)
+Run: 2026-12-14 15:36 ET (second run; first run 12:47, 11 sources, YELLOW 3.25/5)
+
+SCAN: 18 registered sources; no unregistered source files found.
+  sources/Source_Links.md is the starter-kit's blank link template, not a source.
+
+TIERS: T1 17 | T2 0 | T3 1 (#10 Inc./Yu, summary only)
+INDEPENDENCE:
+  INDEPENDENT 6  (#1 Pioneers of AI, #5 Stratrix, #7 UADA, #9 NALC, #10 Inc [T3], #18 DTN)
+  INTERESTED  5  (#2 RDO dealer, #8 McKinsey, #15 AGCO/Trimble, #16 FTC Chairman, #6 counted UNKNOWN below)
+  COMPANY     6  (#3, #4, #11, #12, #13, #14)
+  UNKNOWN     1  (#6 MarkHub24)
+  JOINT COURT RECORD 1 (#17) — authoritative on terms, not counted as independent
+  Independent share: 6/18 = 33.3% -> not ABOVE one-third -> YELLOW cap on outcome claims.
+  Strict reading (exclude T3 #10, which cannot be quoted): 5/18 = 27.8%.
+
+SCORES (1-5)
+  Depth        4  (up from 3) Investor Day transcript, 10-K, FY26 results, full court order, two long Hindman interviews.
+  Breadth      4  Strategy, technology, pricing/economics, regulation, competitor, farmer economics.
+  Reliability  3  Strong primary documents, but most outcome numbers (See & Spray savings, acres, MAU) trace back to Deere; #6 uncited; DTN has two errors vs #17.
+  Completeness 4  (up from 3) Settlement terms now documented; still no direct farmer, dealer or independent-repair-shop voice.
+  Overall      3.75 / 5 -> YELLOW (capped by independence share)
+
+ENOUGH TO START WRITING? Yes — Additional Sources first. Main Case can be drafted; outcome claims must be attributed ("Deere reported...") until the cap lifts.
+
+GAPS, in priority order
+  1. One more independent source (lifts cap + restores farmer voice): DTN 12/7/2026 "$99M Deere right-to-repair settlement" story — also confirms the class action (#14 "resolved in 2026").
+  2. Date the court entered the FTC stipulated order (docket entry or FTC press release; #17 SO ORDERED line blank; DTN 12/7 story may state it).
+  3. Independent evidence on See & Spray outcomes and subscription pushback (farmer survey, extension trial or farm-press report) — current savings figures are Deere-sourced or Deere-data-based (#7).
+  4. Save the Inc./Yu page to upgrade #10 from T3 to T1 (it is the only critical strategic voice).
+  5. Optional: a Hindman statement on data/openness after the settlement — pricing and SaaS were presented by Reed and Jepsen, not Hindman (affects whose decision the case centers on).
+
+OPEN CONFLICTS (carry into Additional Sources): herbicide-savings figures (50% / >50% / two-thirds / up to 90% / ~55% independent); camera count (12 vs 16); ag workforce share (1.5% vs 2%); fallow-fee change date. Resolved: 10% target timing; "judgment on the pleadings"; FTC deal vs class action; $1M collectively (not per state).

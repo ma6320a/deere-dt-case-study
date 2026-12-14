@@ -1,0 +1,298 @@
+# Text extract — Katy Hill, "More Farmers Are Adopting John Deere's See & Spray. Here's Why," CropLife (Smart Tech), May 1, 2025
+
+- Original: PDF browser print, 9 pp., captured 12/14/2026 3:40 PM. URL: https://www.croplife.com/smart-tech/more-farmers-are-adopting-john-deeres-see-spray-heres-why/
+- Processing: EXTRACTED. Independence: INTERESTED — author is RDO Equipment Co.'s Application Technology Product Manager (a Deere dealer); dealer-written promotional piece published in trade press; ends with a dealer sales call-to-action. Farmer quotes are relayed by the dealer.
+
+---
+
+12/14/26, 3:40 PM                                          More Farmers Are Adopting John Deere’s See & Spray. Here’s Why - CropLife
+
+
+
+                                                                                                                                 SUBSCRIBE
+
+
+
+
+    Smart Tech
+
+
+
+
+      SMART TECH
+
+
+    More Farmers Are Adopting John
+    Deere’s See & Spray. Here’s Why
+                    Katy Hill
+                    May 1, 2025 · 5 min read
+
+
+
+
+    Early adopters of See & Spray say they’ve increased savings, reduced herbicides and reached
+    ROI faster than expected. Photo: RDO Equipment
+
+https://www.croplife.com/smart-tech/more-farmers-are-adopting-john-deeres-see-spray-heres-why/                                               1/9
+12/14/26, 3:40 PM                                          More Farmers Are Adopting John Deere’s See & Spray. Here’s Why - CropLife
+
+       John Deere See & Spray uses AI machine learning and computer vision to identify weeds
+       during each pass precisely. Early adopters of See & Spray say they’ve increased savings,
+       reduced herbicides and reached ROI faster than expected.
+       Farmers know spraying applications can vary from year to year and even from field to field
+       depending on weed pressure and a variety of other crops and environmental factors. To
+       address these ever-changing conditions, John Deere and RDO Equipment Co. team
+       members partner with farmers to bring the See & Spray technology into fields.
+
+
+
+
+       Equipped with cameras, AI-machine learning and machine control, John Deere’s See &
+       Spray precisely identifies, targets and sprays weeds. First introduced in 2018 by John
+       Deere and Blue River technology, See & Spray uses cameras, processors and a boom to
+       apply non-residual herbicides to weeds with pinpoint accuracy within corn, soybean and
+       cotton fields.
+       “The system uses artificial intelligence in combination with the cameras mounted along the
+       boom,” said Mark Schaffner, RDO Equipment Co. regional sales manager based in South
+       Dakota. “The vision processing units provide real-time data, and the system determines
+       whether each element is a weed or a crop. If it spots a crop, it activates a nozzle and sprays
+       the weed. All of this occurs within milliseconds.”
+       Farmers in the Midwest and Northwest partner with team members like Schaffner, Gannon
+       Pudwill, an RDO precision upgrade product specialist, and experienced technicians to
+       obtain in-the-field experience with See & Spray. From year to year, more farmers opt to
+       purchase a See & Spray or upgrade their current sprayer with a See & Spray precision
+       upgrade kit (PUK). During just one year, RDO increased from seven customers trying See &
+       Spray to about 60 doing See & Spray field trials the following season. Through these field
+
+
+https://www.croplife.com/smart-tech/more-farmers-are-adopting-john-deeres-see-spray-heres-why/                                         2/9
+12/14/26, 3:40 PM                                          More Farmers Are Adopting John Deere’s See & Spray. Here’s Why - CropLife
+
+       partnerships, farmers discover ways that the See & Spray technology optimizes their
+       operations and reduces overall spraying applications.
+
+       See & Spray? What Farmers Report
+       “During field trials, farmers using See & Spray saw a 60% to 70% savings,” Schaffner
+       shared after a trial with Steven Swanhorst, a farmer based in northeastern South Dakota.
+
+
+
+
+       Swanhorst shares that though the technology sounds intimidating, it is not.
+       “It’s quite simple and user-friendly. The dealer support has been on the ‘A Team’ level. The
+       degree of technology is not only on the leading edge, but on the bleeding edge,” Swanhorst
+       said. “I wouldn’t own a sprayer without it.”
+       Jared Billadeau, a North Dakota grain farmer, agrees with Swanhorst: it doesn’t take long to
+       learn how See & Spray works.
+       “When we went down to the dealer-customer product launch, I remember coming back
+       thinking, ‘Boy, that’s going to be a tough sell in western North Dakota with no-till and
+       everything we do’,” Billadeau said. “A year later, that skepticism died pretty quickly after I
+       saw it in action.”
+       Billadeau chose the See & Spray Ultimate kit, which features dual application tanks, as
+       opposed to the Premium kit’s single tank. The following technology was tested in all John
+       Deere See & Spray field trials.
+                See & Spray Ultimate or Premium
+                Carbon-fiber boom equipped with 36 cameras
+https://www.croplife.com/smart-tech/more-farmers-are-adopting-john-deeres-see-spray-heres-why/                                         3/9
+12/14/26, 3:40 PM                                          More Farmers Are Adopting John Deere’s See & Spray. Here’s Why - CropLife
+
+                ExactApply Nozzle Control System
+                BoomTrac Pro 2
+                StarFire 7500 Receiver
+                G5 Plus Display
+
+       Reduce Herbicides, Increase Savings
+       Billadeau tested his sprayer to the highest level of sensitivity.
+       “I might’ve been a little more skeptical on this, so I headed to the most aggressive settings
+       you could, spraying the most it could,” he said. “We were at about a 50-50 savings.”
+       As Biladeau became more familiar with the machine, he adjusted the settings and
+       decreased the number of acres sprayed, saving about 60% of the spraying application.
+       “The default settings alone are going to save you a lot and there’s not going to be any skips
+       out there, because the cameras on the sprayer are precise,” he said.
+       Billadeau shares that emptying See & Spray’s tank takes a long time, reducing the
+       dependence on another operator running a water trailer for refills. Billadeau was able to
+       save time and minimize application volume. See & Spray reduces stress on crops The
+       ability to test different nozzles and sprayer calibrations for even coverage also helped
+       Billadeau to reduce overall stress on crops.
+       “I discovered that different sprayer tips may change your application,” he said. “Talk to your
+       dealer about the different options and test it out.”
+
+       Machine Learning Improves Year Over
+       Year
+       When farmers use John Deere See & Spray, they automate the spraying data upload to the
+       John Deere Operations Center. This data can be used to create weed pressure maps,
+       which provide a valuable picture of a field’s behavior over time.
+       “I learned that your fields are very predictable,” Billadeau said. “After you look at a See &
+       Spray coverage map, you can see a tree row removed 10 years ago, or the perimeters of
+       your fields are heavier in weed density. All this info helps me to make informed decisions
+       about spraying.”
+       Based on previous seasons’ spraying application data, John Deere See & Spray’s machine
+       learning processors and cameras can better detect weeds in areas where they may have
+https://www.croplife.com/smart-tech/more-farmers-are-adopting-john-deeres-see-spray-heres-why/                                         4/9
+12/14/26, 3:40 PM                                          More Farmers Are Adopting John Deere’s See & Spray. Here’s Why - CropLife
+
+       become resistant due to heavier chemical use.
+
+       Reach ROI Faster Than Other
+       Equipment
+       Pudwill, who works with farmers each year to ensure their ag technology solutions are set
+       up for their fields’ conditions, said that in his experience, most farmers who purchase the
+       See & Spray report reaching a return on their initial investment in about a year and a half.
+       “John Deere’s See & Spray is in an investment, but with the amount of time, knowledge I’ve
+       gained from See & Spray seems to be well worth the value,” Swanhorst said.
+       Schaffner agrees it’s possible for most farmers in the Dakotas to keep their “payback
+       period” as short as possible through the herbicide savings they experience, and additional
+       early adopter programs offered by John Deere or trusted equipment dealers.
+       “John Deere changed its See & Spray license to a use-base model within the first year,
+       which set up the solution to achieve better application savings,” Pudwill said. “An example
+       of how the use-base model works is if a customer covers 4,000 acres but only sprays 1,500
+       acres, they will only pay licensing on the 2,500 acres they did not spray.”
+       Billadeau said that, with its use-based licensing model, using See & Spray for every acre is
+       an easy decision.
+       “My John Deere See & Spray allows me to have effective weed control each year, especially
+       in crops where we are starting to see some weed pressure or resistance to herbicide.”
+       Interested in learning more about how spraying technology like John Deere’s See & Spray
+       could work on your tractor? Contact your local RDO Equipment Co. dealer or fill out this
+       form.
+
+
+          SMART TECH
+
+
+
+
+                                         WRITTEN BY
+
+
+                                         Katy Hill
+                                         As RDO Equipment Co.’s Application Technology Product Manager, Katy Hill
+                                         partners with farmers, technicians and product specialists across RDO’s
+https://www.croplife.com/smart-tech/more-farmers-are-adopting-john-deeres-see-spray-heres-why/                                         5/9
+12/14/26, 3:40 PM                                          More Farmers Are Adopting John Deere’s See & Spray. Here’s Why - CropLife
+
+                                         footprint to trial the latest precision agriculture technology solutions and
+                                         support.
+
+
+
+
+       MOST READ
+
+
+       Immense Pressures, Modest Gains: CropLife 100 Retailers Deliver Growth in a Difficult Year
+
+       New Herbicide Options Coming Into the Mix
+
+       This Isn’t a Blip: Margin Pressure Is Ag Retail’s New Reality
+
+       CropLife 100: Crop Protection Market Finds Growth in a Flat Year
+
+
+
+
+    IRON FEATURED PRODUCTS
+
+
+
+
+https://www.croplife.com/smart-tech/more-farmers-are-adopting-john-deeres-see-spray-heres-why/                                         6/9
+12/14/26, 3:40 PM                                          More Farmers Are Adopting John Deere’s See & Spray. Here’s Why - CropLife
+
+
+
+                       NL7 Series
+                       From New Leader
+
+
+
+                       Autobatch™ with Dual 13-Ton Rotary Blenders & 8 Hoppers
+                       From Doyle Equipment Manufacturing Co.
+
+
+
+                       Armor Building: Built for Fertilizer Storage Performance
+                       From Legacy Building Solutions
+
+
+    All IRON products ›
+
+       UPCOMING EVENTS                                                                                                                 ALL EVENTS
+
+
+
+       Tech Hub LIVE
+
+       The Vision Conference
+
+       Trade Summit
+
+       Ag Tech Awards of Excellence
+
+       Webinars
+
+
+
+
+        NEWSLETTER
+
+        The ag retail brief, twice a week
+        Input pricing, distribution moves, and the equipment that actually ships.
+https://www.croplife.com/smart-tech/more-farmers-are-adopting-john-deeres-see-spray-heres-why/                                                      7/9
+12/14/26, 3:40 PM                                          More Farmers Are Adopting John Deere’s See & Spray. Here’s Why - CropLife
+
+
+           Work email                                                                                                                  GO
+
+
+        FREE · UNSUBSCRIBE ANYTIME
+
+
+
+
+    MORE STORIES
+
+
+
+
+    CropLife 100                                          Herbicides                                          CropLife 100
+    Immense Pressures,                                    New Herbicide Options                               This Isn’t a Blip: Margin
+    Modest Gains: CropLife 100                            Coming Into the Mix                                 Pressure Is Ag Retail’s New
+    Retailers Deliver Growth in                                                                               Reality
+    a Difficult Year
+
+
+
+
+                                                                                      SECTIONS
+
+
+                                                                                      Inputs
+
+https://www.croplife.com/smart-tech/more-farmers-are-adopting-john-deeres-see-spray-heres-why/                                              8/9
+12/14/26, 3:40 PM                                          More Farmers Are Adopting John Deere’s See & Spray. Here’s Why - CropLife
+
+    The nation’s brand leader in ag retail communication.                             Iron
+    Part of the Agribusiness Group at Meister Media
+    Worldwide.                                                                        Management
+                                                                                      Smart Tech
+
+    FRANCHISES                                                                        COMPANY
+
+
+    CropLife 100                                                                      About
+    Retail Week                                                                       Advisory Board
+    Special Reports                                                                   IRON Product Showcase
+    Webinars                                                                          Advertise
+                                                                                      Sponsored Content
+                                                                                      Subscribe
+                                                                                      Contact Us
+
+
+    © 2026 Meister Media Worldwide · Privacy · Terms · Reprints · Notice at Collection · Your Privacy
+    Choices
+
+
+
+
+https://www.croplife.com/smart-tech/more-farmers-are-adopting-john-deeres-see-spray-heres-why/                                         9/9
+

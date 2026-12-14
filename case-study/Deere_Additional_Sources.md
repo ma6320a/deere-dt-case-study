@@ -98,47 +98,32 @@ These were checked by the author on December 14, 2026 to settle four open questi
 
 ## Section B: Key quotations by theme
 
-Each quotation gives the speaker, their title as stated in the source, and the source number. All titles are as stated in the cited source.
+Each quotation gives the speaker, their title as stated in the source, and the source number; all titles are as the cited source states them. **★ = selected by the author for the Main Case.** The author cut 20 weaker or repetitive quotes on December 14, 2026 and restored two of them (Caldwell, #12; the order's IP proviso, #17); facts from several of them are kept as data in Section C.
 
 ### Theme 1: Why Deere is betting on autonomy and precision technology
 
-> "[T]here's not enough labor to do all the work on the farm, or at least labor is a challenge on the farm."
-> **Jahmy Hindman**, CTO, Deere (#1, ASR transcript)
-
 > "We've already got hands-free guidance on these pieces of equipment, but we haven't replicated the greatest sensor of all, which is the human in the cab of the machine. So we started working in the space of full autonomy."
-> **Jahmy Hindman** (#1, ASR transcript)
+> ★ **Jahmy Hindman**, CTO, Deere (#1, ASR transcript)
 
 > "[I]f only 2% of the population is directly involved in agriculture, how do we continue to get better and more efficient? Inevitably, I think you have to ask the question around labor, where is the labor going to come from…"
 > **Jahmy Hindman**, at a Deere dealer event (#2). *In #1, he gives the figure as 1.5 percent; see the population row in Section C6.*
-
-> "This is all building up to the idea that technology is woven through these machines, it has been for a very long time, and it's continuing at a fairly accelerated pace."
-> **Jahmy Hindman** (#2)
 
 > "We estimate that each new autonomous application for a product could be 50% faster to market than the one that preceded it."
 > **Jahmy Hindman**, Chief Technology Officer & Senior Vice President (#13, uncorrected transcript)
 
 > "It's good for the farmer. It's good for the planet. Nobody wants to spray more herbicide than they need to. It's good business for us. So it's a bit of a triple win…"
-> **Jahmy Hindman**, on See & Spray (#1, ASR transcript)
+> ★ **Jahmy Hindman**, on See & Spray (#1, ASR transcript)
 
 > "When we went down to the dealer-customer product launch, I remember coming back thinking, 'Boy, that's going to be a tough sell in western North Dakota with no-till and everything we do'," Billadeau said. "A year later, that skepticism died pretty quickly after I saw it in action."
 > **Jared Billadeau**, North Dakota grain farmer, as quoted in a dealer-written article (#19)
 
-> "The degree of technology is not only on the leading edge, but on the bleeding edge."
-> **Steven Swanhorst**, farmer, northeastern South Dakota, as quoted in a dealer-written article (#19)
-
 ### Theme 2: Turning hardware into software and recurring revenue
 
-> "As with most technology investments, marketplace adoption and monetization of these features holds an elevated level of uncertainty."
-> **Deere & Company**, 2022 Annual Report, management's discussion (#3)
-
 > "While the timeline to achieve the target will extend beyond 2030, our work in progress over the last five years has solidified our belief that this level that is attainable in the long term."
-> **Josh Jepsen**, Chief Financial Officer & Senior Vice President, on the 10% recurring-revenue target (#13, uncorrected transcript)
-
-> "SaaS makes technology more affordable for customers by lowering upfront cost, paying only what you need…"
-> **Josh Jepsen** (#13)
+> ★ **Josh Jepsen**, Chief Financial Officer & Senior Vice President, on the 10% recurring-revenue target (#13, uncorrected transcript)
 
 > "While we continue to benefit from the adoption of these technologies, revenue from SaaS products did not represent a significant percentage of our revenues in 2025."
-> **Deere & Company**, FY2025 Form 10-K (#4)
+> ★ **Deere & Company**, FY2025 Form 10-K (#4)
 
 > "[W]e have experienced slower than expected customer adoption of some of our precision technology solutions, and SaaS subscription services…"
 > **Deere & Company**, FY2025 Form 10-K, risk factors (#4)
@@ -146,46 +131,31 @@ Each quotation gives the speaker, their title as stated in the source, and the s
 > "For example, with See & Spray™, we introduced the application savings guarantee in 2025. Where customers only pay Deere when the technology is saving them money. And for 2026, we've introduced an unlimited annual license for high use operations."
 > **Cory Reed**, President, Lifecycle Solutions, Supply Management & Customer Success (#13, uncorrected transcript)
 
-> "John Deere changed its See & Spray license to a use-base model within the first year, which set up the solution to achieve better application savings."
-> **Gannon Pudwill**, RDO Equipment Co. precision upgrade product specialist (dealer) (#19)
-
 > "The free platform is bait, not product."
-> **Stratrix** (unsigned analysis), on Operations Center (#5)
+> ★ **Stratrix** (unsigned analysis), on Operations Center (#5)
 
 ### Theme 3: Right to repair and who controls the equipment
 
 > "This is a very strong business model, to own the entire tech stack. But from a farmer's perspective, it feels a little bit like a monopoly, right?"
-> **Rana el Kaliouby**, host, *Pioneers of AI* (#1, ASR transcript)
-
-> "We didn't get here intentionally. We got here as a consequence of technology changing over time and customer sentiment changing over time."
-> **Jahmy Hindman** (#1, ASR transcript)
+> ★ **Rana el Kaliouby**, host, *Pioneers of AI* (#1, ASR transcript)
 
 > "So for a long time, we've been proficient at the mechanical side of making sure that customers have the ability to repair their equipment. I'd say the right to repair is us catching up on the digital side of being able to do that."
-> **Jahmy Hindman** (#1, ASR transcript)
-
-> "This is good news for our customers and for the future of how Deere equipment is supported."
-> **Denver Caldwell**, Vice President of Aftermarket and Customer Support, Deere (#12; shortened version in #18)
+> ★ **Jahmy Hindman** (#1, ASR transcript)
 
 > "We share the Administration's and the states' desire to put farmers first while preserving Deere's ability to support American agricultural productivity, equipment safety and innovation."
-> **Denver Caldwell** (#12)
+> **Denver Caldwell**, Vice President of Aftermarket and Customer Support, Deere (#12)
 
 > "Today's settlement enables farmers to do what they've done for generations -- fix their own tractors and other farm equipment -- without having to pay an authorized John Deere dealer to do it for them."
-> **Daniel Guarnera**, Director, FTC Bureau of Competition (#18)
+> ★ **Daniel Guarnera**, Director, FTC Bureau of Competition (#18)
 
 > "This requirement seeks to ensure that Deere cannot circumvent the agreement by making tools technically available but pricing them in a manner that may make them functionally unavailable to farmers and IRPs."
-> **Andrew N. Ferguson**, Chairman, Federal Trade Commission (#16)
-
-> "Make available to every Owner and IRP on Fair and Reasonable Terms, on a license, subscription, or purchase basis, Repair Resources equivalent to those Deere then makes available to Deere Dealers, subject to the Rollout Schedule"
-> **Stipulated Order ¶ II.A**, *FTC v. Deere* (#17; proposed order filed July 8, 2026, pending court entry as of December 14, 2026)
+> ★ **Andrew N. Ferguson**, Chairman, Federal Trade Commission (#16)
 
 > "Provided, however, that the license, subscription, or purchase of Repair Resources need not include title to or ownership of any of Deere's intellectual property rights."
-> **Stipulated Order ¶ II** (#17)
+> **Stipulated Order ¶ II**, *FTC v. Deere* (#17; proposed order filed July 8, 2026, pending court entry as of December 14, 2026)
 
 > "[D]ue to concerns about retaliation by Deere and its dealerships"
-> **Wilson Farms Land and Cattle Co. LLC**, in its court motion, explaining why it withheld the names of audited farms (#20)
-
-> "I take my responsibility to be a fiduciary for the class seriously."
-> **Judge Iain D. Johnston**, U.S. District Court, Northern District of Illinois (#21)
+> ★ **Wilson Farms Land and Cattle Co. LLC**, in its court motion, explaining why it withheld the names of audited farms (#20)
 
 ### Theme 4: Farm economics: can farmers afford it?
 
@@ -193,45 +163,21 @@ Each quotation gives the speaker, their title as stated in the source, and the s
 > **Unnamed Deere customer**, as quoted by CFO Josh Jepsen (#13, uncorrected transcript; "dear" is likely a transcription error)
 
 > "[I]n the current economic environment and down cycle, our customers are implementing familiar strategies to maximize their income, and they're not prioritizing process changes."
-> **Cory Reed**, Deere (#13, uncorrected transcript)
+> ★ **Cory Reed**, Deere (#13, uncorrected transcript)
 
 > "[C]ustomers may not understand the value proposition of the various SaaS subscription models"
 > **Deere & Company**, FY2025 Form 10-K, risk factors (#4)
 
 > "If I get a trusted recommendation, I'll put it on half a field to start and try it over a couple of different seasons. . . . Then if I don't see a path to a return on investment, I'll pull it back."
-> **Corn and soybean farmer, United States** (name not given), in McKinsey survey (#8)
-
-> "Agtech adoption in the United States has only grown 2 percent since 2024, raising questions about how much growth headroom remains in mature markets."
-> **McKinsey & Company** (#8)
-
-> "I wouldn't own a sprayer without it."
-> **Steven Swanhorst**, farmer, as quoted in a dealer-written article (#19)
-
-> "Every misallocated hour effectively takes from the rest of the class, dilutes the settlement fund and dissipates it."
-> **Basel J. Musharbash**, attorney for Wilson Farms (#21)
-
-> "It's not a perfect process," Gustafson said. "It's never meant to be a perfect process."
-> **Dan Gustafson**, attorney for the farmer plaintiffs (#21)
-
-> "To date, from Deere's perspective, the process has been working as it was intended."
-> **Tiffany D. Lipscomb-Jackson**, attorney representing Deere (#21)
+> ★ **Corn and soybean farmer, United States** (name not given), in McKinsey survey (#8)
 
 ### Theme 5: Competition
 
 > "This data platform is already one of the world's richest in the agricultural industry, and given the annual nature of data generation [in] agriculture, it's very difficult to replicate, by anyone, ever. Undocumented growing seasons that occurred in the past are lost forever."
-> **Jahmy Hindman**, Chief Technology Officer & Senior Vice President (#13, uncorrected transcript)
-
-> "And when we combine these innovations with our durable equipment and the John Deere Operations Center, the value proposition is difficult to match."
-> **Cory Reed**, Deere (#13, uncorrected transcript)
+> ★ **Jahmy Hindman**, Chief Technology Officer & Senior Vice President (#13, uncorrected transcript)
 
 > "PTx Trimble will provide farmers greater access to next-generation precision ag tools, no matter what brands of tractors and implements they operate."
-> **Eric Hansotia**, Chairman, President and CEO, AGCO (#15)
-
-> "With a focus on open technologies, customers will benefit from tech solutions available to farmers across a broad range of tractor and implement brands."
-> **Rob Painter**, President and CEO, Trimble (#15)
-
-> "In Canada and the United States, many technologies may be approaching saturation, while other markets still offer room for growth."
-> **McKinsey & Company** (#8)
+> ★ **Eric Hansotia**, Chairman, President and CEO, AGCO (#15)
 
 ---
 
@@ -304,6 +250,8 @@ Each quotation gives the speaker, their title as stated in the source, and the s
 | Repair capabilities Deere must provide | 27 listed (Appendix A), including controller reprogramming and immobilizer reset | #17 | O |
 | Last capabilities due | December 31, 2026 | #17 | O |
 | Future tools | Must be offered once available at more than 50% of US dealer locations | #17 | O |
+| Repair-tool parity | Owners and independent repair providers get repair resources equivalent to dealers', on fair and reasonable terms, by license, subscription or purchase | #17 | O |
+| Intellectual property | A license, subscription or purchase does not transfer ownership of Deere's intellectual property | #17 | O |
 | Payment to states | $1 million **in total** for costs, "not a penalty" (DTN's "each of the five plaintiff states" is wrong) | #17 (vs. #18) | O |
 | Term | 10 years; compliance reports every 60 days during rollout, then yearly | #17, #16 | O |
 | Admission of wrongdoing | None: Deere "neither admits nor denies" | #17 | O |
@@ -318,7 +266,7 @@ Each quotation gives the speaker, their title as stated in the source, and the s
 |---|---|---|---|
 | Farmers' net spending intentions | Down 24 percentage points since 2024 | #8 | O |
 | Equipment purchases | 16% of farmers would cut equipment first; 36% would fund it first when profits recover | #8 | O |
-| Agtech adoption | 50% of farmers globally use at least one form (+4 points); US up only 2 percent since 2024 | #8 | O |
+| Agtech adoption | 50% of farmers globally use at least one form (+4 points); US up only 2 percent since 2024; many technologies in the US and Canada "may be approaching saturation" | #8 | O |
 | PTx Trimble ownership | AGCO 85%, Trimble 15% | #15 | O |
 | AGCO precision-ag revenue target | More than $2.0 billion by 2028 (a revenue target, not a deal value) | #15 | O |
 | Share of US population in agriculture | Roughly 1.5%–2%, depending on whether direct on-farm employment (~1.5%) or farm and ranch families as a share of the population (under 2%, AFBF from USDA data) is measured (AV). Hindman uses both: "2%" (#2) and "1.5 percent" (#1) | #2, #1; AV | D; I |

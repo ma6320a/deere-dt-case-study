@@ -65,6 +65,15 @@ A Missouri farmer alleges that errors in the $99 million class-action claims pro
 **#21.** Todd Neeley, "Judge Denies Farm Challenge to $99M John Deere Right-to-Repair Settlement," DTN/Progressive Farmer. **December 7, 2026.** https://www.dtnpf.com/agriculture/web/ag/equipment/article/2026/12/07/judge-denies-farm-challenge-99m-john **[I]**
 A follow-up to #20 by the same reporter. Judge Iain Johnston sends objections to the fairness hearing, and lawyers for the farmers and for Deere describe the claims process.
 
+**#22.** Margy Eckelkamp, "How Does Autonomous Machinery Stack Up Against Labor Costs on Midwest Row Crop Farms?" *AgWeb*. **December 15, 2025.** https://www.agweb.com/news/machinery/how-does-autonomous-machinery-stack-against-labor-costs-midwest-row-crop-farms **[I]**
+Reports a Purdue study finding that autonomy pays off only when labor costs more than $44 an hour. It also gives prices for Deere's and PTx Trimble's autonomy kits and subscriptions, with comments from manufacturers.
+
+**#23.** Phil Harvey, "Everyone agrees rural broadband, and patience, are needed now," *Light Reading* (commentary). **September 17, 2026.** https://www.lightreading.com/digital-divide/everyone-agrees-rural-broadband-and-patience-are-needed-now **[I]**
+An editor's commentary on rural connectivity. Hindman and another Deere executive say satellite links and offline-capable machines largely solve the problem, while the author argues the machines' data needs are outrunning rural networks.
+
+**#24.** Leila Sheridan, "John Deere's $99 Million Settlement Reveals a Much Bigger Problem," *Inc.* **April 8, 2026.** https://www.inc.com/leila-sheridan/john-deeres-99-million-settlement-reveals-a-much-bigger-problem/91328245 **[I: mostly secondary, summarizing AP News, NBC News and Farm Policy News]**
+Reports Deere's agreement to settle the 2022 repair class action for $99 million and argues that the question of who controls repair tools is still unresolved. Not the removed Source #10, which was a different *Inc.* article.
+
 ### Industry, analyst and dealer reports
 
 **#5.** Stratrix, "John Deere's Road to 10% Recurring Revenue by 2030: a Free Platform and Per-Acre Fees." **September 19, 2026.** https://www.stratrix.com/business-model/how-deere-shifted-to-recurring-revenue **[I: commercial analysis site, no named author]**
@@ -100,7 +109,7 @@ These were checked by the author on December 14, 2026 to settle four open questi
 
 ## Section B: Key quotations by theme
 
-Each quotation gives the speaker, their title as stated in the source, and the source number; all titles are as the cited source states them. **★ = selected by the author for the Main Case.** The author cut 20 weaker or repetitive quotes on December 14, 2026 and restored two of them (Caldwell, #12; the order's IP proviso, #17). Two independent skeptical quotes were then added at the author's request (#7 in Theme 1; #5 in Theme 2); facts from several of them are kept as data in Section C.
+Each quotation gives the speaker, their title as stated in the source, and the source number; all titles are as the cited source states them. **★ = selected by the author for the Main Case.** The author cut 20 weaker or repetitive quotes on December 14, 2026 and restored two of them (Caldwell, #12; the order's IP proviso, #17). Independent skeptical quotes were then added at the author's request (#7 and #22 in Theme 1; #5 and #23 in Theme 2; #24 in Theme 3); facts from several of them are kept as data in Section C.
 
 ### Theme 1: Why Deere is betting on autonomy and precision technology
 
@@ -122,6 +131,9 @@ Each quotation gives the speaker, their title as stated in the source, and the s
 > "Bolded numbers in the table indicate losses with See & Spray."
 > **T. Avent, J. Norsworthy, L. Nalley, T. Barber and B. Scott**, University of Arkansas System Division of Agriculture, Fact Sheet FSA2225 (#7). *The table referred to shows Premium losing money at herbicide costs below about $11/acre and Ultimate below about $16/acre (Section C1); the study uses Deere-supplied field data.*
 
+> "Currently, with where labor rates are, the autonomy solution across the board isn't probably what we need in the immediate term, based on what we understand about how autonomy works and the productivity of autonomy."
+> **Chad Feichter**, ag economist at Purdue (#22; the article also spells his name "Fiechter"). *The study finds autonomy pays off only when labor costs more than $44 an hour.*
+
 ### Theme 2: Turning hardware into software and recurring revenue
 
 > "While the timeline to achieve the target will extend beyond 2030, our work in progress over the last five years has solidified our belief that this level that is attainable in the long term."
@@ -141,6 +153,9 @@ Each quotation gives the speaker, their title as stated in the source, and the s
 
 > "The reason to withhold the 'SaaS tractor company' label isn't doubt about the destination—it's that the company itself has disclosed no recurring revenue to point to, and a model you can't yet measure is a model you can't yet claim."
 > **Stratrix** (unsigned analysis) (#5)
+
+> "Even though John Deere's fleet architecture is designed around relative broadband scarcity, the machines are still generating data at rates that such scarcity, however elegantly designed, simply can't handle."
+> **Phil Harvey**, Editor-in-Chief, *Light Reading* (#23, commentary)
 
 ### Theme 3: Right to repair and who controls the equipment
 
@@ -164,6 +179,9 @@ Each quotation gives the speaker, their title as stated in the source, and the s
 
 > "[D]ue to concerns about retaliation by Deere and its dealerships"
 > ★ **Wilson Farms Land and Cattle Co. LLC**, in its court motion, explaining why it withheld the names of audited farms (#20)
+
+> "The settlement may offer some financial relief. But the larger question—who controls the tools needed to fix the machines that power entire industries—is far from resolved."
+> **Leila Sheridan**, News Writer, *Inc.* (#24)
 
 ### Theme 4: Farm economics: can farmers afford it?
 
@@ -264,7 +282,9 @@ Each quotation gives the speaker, their title as stated in the source, and the s
 | Term | 10 years; compliance reports every 60 days during rollout, then yearly | #17, #16 | O |
 | Admission of wrongdoing | None: Deere "neither admits nor denies" | #17 | O |
 | Class-action accrual | $95 million (Q4 FY2025) | #4 | D |
-| Class-action settlement | $99 million; **pending final court approval**, fairness hearing January 19, 2027 (Deere's "resolved in 2026" is premature) | #20, #21 (vs. #14) | I |
+| Class-action settlement | $99 million; **pending final court approval**, fairness hearing January 19, 2027 (Deere's "resolved in 2026" is premature) | #20, #21, #24 (vs. #14) | I |
+| Class-action settlement: who is covered | Farmers and other class members who paid Deere or its authorized dealers for certain repairs between January 10, 2018 and the date of preliminary approval | #24 | I |
+| Class-action settlement announced | Monday, April 6, 2026 (the article dated April 8 says Deere announced it "Monday") | #24 | I |
 | Claims filed, as of early December 2026 | About 22,000; 10 opt-outs; 2 objections | #21 | I |
 | Wilson Farms' alleged error rate | 42.5% of its credited hours (an allegation, not a finding) | #20 | I |
 
@@ -305,6 +325,7 @@ Each quotation gives the speaker, their title as stated in the source, and the s
 | December 18, 2025 | FY2025 10-K: SaaS revenue not a significant percentage of revenue; adoption slower than expected; $95M class-action accrual | #4 |
 | 2026 | Unlimited See & Spray license introduced ($28,000) | #13, #11 |
 | April–July 2026 | McKinsey surveys 5,500 farmers | #8 |
+| April 6, 2026 | Deere announces it will settle the 2022 repair class action for $99 million, pending court approval; Deere denies wrongdoing | #24 |
 | About May 1, 2026 | Deere drops the $1/acre See & Spray fallow fee; fallow passes become free | #7, #11; AV |
 | May 6, 2026 | Hindman on *Pioneers of AI*: right to repair is Deere "catching up on the digital side" | #1 |
 | May 15 and June 9, 2026 | Court pauses the FTC case while settlement talks proceed | #17 |

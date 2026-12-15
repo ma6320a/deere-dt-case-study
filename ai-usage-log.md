@@ -302,3 +302,25 @@ Running log of AI tool usage, key prompts, where AI helped, and where output had
   - **Error caught by me (author's finding):** discussion questions missing or inadequate for Assignment p. 7. *Claude's note: the committed draft (0780dbb) contained 5 general questions under "Discussion Questions"; they did not tie to the case's tensions.* Replaced with 6 debate questions on right to repair vs. the software business, the data advantage, unverified See & Spray claims, the recurring-revenue timeline, farm economics, and the final decision.
   - **Checks reported to author:** Hindman background present (1996 test engineer, #1 and AV; CTO 2020 and SVP & CTO 2023, #4). Independent/analyst perspectives present: Stratrix (#5), University of Arkansas (#7), Purdue (#22), Light Reading (#23), Inc. (#24), plus McKinsey (#8, consultancy). Claude listed every sentence without its own source number (40), grouped as quote continuations, sentences supported by the next citation, and author-framing sentences.
   - **Word count:** about 2,540 words total (under 3,000).
+
+### Session 7 — Closing entry (December 15, 2026, 9:19 AM; recorded at the start of Session 8)
+- **Completed:** chose the Main Case framing (open July 8, 2026; decision in mid-December 2026); drafted `case-study/Deere_Case.md`; after the author's review, removed the one [SCENE — NOT SOURCED] tag, rebalanced the three options, replaced the discussion questions with six debate questions, and audited unsourced sentences. About 2,540 words. Author verified the opening, quotations, numbers and dates, then committed and pushed.
+- **Next:** Technical Supplement.
+
+---
+
+## Session 8 — Tuesday, December 15, 2026, 9:19 AM ET
+
+**Where we left off:** Session 7 finished the Main Case draft (about 2,540 words), which the author verified, committed and pushed.
+
+**Plan for today:** write the Technical Supplement (500–1,500 words): (a) industry economics, market size and trends; (b) competitive landscape; (c) technology concepts (computer vision for See & Spray, autonomy, the platform/subscription model); (d) glossary. Only facts from `Deere_Additional_Sources.md`, with source numbers; Deere and dealer figures labeled as claims; McKinsey's adoption figure as "only 2 percent"; plain language; [VERIFY] for any needed number not in the sources; background only, not a retelling of the Main Case.
+
+### Actions
+- **09:19** — Prompt: "Please help me write the Technical Supplement…" with the six requirements above. Claude closed Session 7, opened this session, and began drafting from the Additional Sources document.
+- **09:30** — Claude drafted `case-study/Deere_Supplement.md` (about 1,415 words; range 500–1,500): (A) industry economics, market size and trends; (B) competitive landscape (PTx Trimble, Deere's claimed data advantages, dealers, independent repair shops); (C) technology concepts (computer vision/See & Spray, autonomy, software-defined machines and right to repair, connectivity, platform and subscription pricing); (D) glossary of 19 plain-language terms.
+  - **Verified by script (self-check):** all 9 quoted phrases and every number in the draft appear in the Additional Sources document (one formatting difference: "120-foot" vs. "120-ft"). McKinsey figure written as "only 2 percent." Deere and dealer figures labeled as claims.
+  - **[VERIFY] items (5), because the sources lack them:** total precision-agriculture market size; data on other equipment makers and spot-spraying/autonomy vendors; market-share figures; whether Deere met its 2026 autonomous battery-electric tractor goal; Deere's exact definition of "engaged acres."
+  - **Corrected during drafting (Claude, self-caught):** removed four phrases not supported by the Additional Sources document — "most exposed to the farm cycle," "equipment is easy to delay," "the main argument for automation," and "Deere's cloud platform" (replaced with Operations Center, #13); changed "independent dealers" to "authorized dealers" (#18); rewrote the on-machine processing sentence to cite only #1 and #23.
+  - **Flagged by Claude:** glossary definitions are general plain-language explanations, not facts from the sources (except where a source number is given). The supplement avoids the Main Case narrative but reuses some of the same numbers (e.g., See & Spray claims, revenue), which the author should check for unwanted overlap.
+- **09:28** — **Error caught by me:** Claude reported the Technical Supplement as about 1,415 words; the author's own count is **1,468 words**. Claude's script skipped tokens with no letters or digits (such as "–" and "&") and counted differently from a word processor, so it undercounted by about 53 words. The supplement is still within the 500–1,500 range, but with only 32 words to spare — any additions need matching cuts. Claude's earlier word counts (Additional Sources, Main Case) used the same method and may also be low; recheck them with the same tool used for submission.
+  - Claude committed the supplement and this log at the author's request; the author will push.

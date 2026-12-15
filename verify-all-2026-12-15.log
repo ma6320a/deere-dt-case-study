@@ -1,0 +1,87 @@
+# Case Study Quality Report
+
+Generated: 2026-12-15, 12:22–12:45 PM ET
+Case: Deere & Company — Turning a tractor maker into a smart-farming technology company
+Documents checked: 3 (documents.required: additional_sources, main_case, supplement — all present)
+Verifier: SAME SESSION AS AUTHOR — Claude drafted all three documents and ran this check. This is a draft check, not independent verification (AGENTS.md, "Who Verifies").
+
+## Frozen state (recorded before and after the run — unchanged, so this report is valid for these files)
+
+| File | Words (wc -w) | SHA-1 (first 10) |
+|---|---|---|
+| case-study/Deere_Additional_Sources.md | 4,667 | bd4be770a0 |
+| case-study/Deere_Case.md | 2,611 | ab56e067ff |
+| case-study/Deere_Supplement.md | 1,388 | d6370c00b1 |
+
+Note: Deere_Supplement.md includes the 12:19 glossary cut, which was not yet committed at the time of the run.
+
+## Executive Summary
+
+| Check | Units examined | Pass | Warn | Fail |
+|-------|----------------|------|------|------|
+| Consistency | 191 numeric data points in Main Case + Supplement compared against Additional Sources | 191 | 0 | 0 |
+| Sources | 197 sentences (Main Case 120, Supplement 77); 39 cited source numbers checked against the bibliography | 123 with own citation; all cited numbers exist | 74 without own citation (see Warnings) | 0 |
+| Quotes | 46 quoted spans in Main Case (35) and Supplement (11) traced to cited source files; 28 block quotations in Additional Sources traced earlier today | 45 | 1 (case title, not a source quote) | 0 |
+| Financials | 9 figures recomputed from source tables (#3, #4, #14) plus 7 date-derived figures | 16 | 1 ("ten days" wording) | 0 |
+| Links | 31 unique URLs requested (WebFetch) | 30 | 1 (Deere bio: page does not show the 1996 date it is cited for) | 1 (agweb.com fallow-fee article: client error) |
+| Bias | 18 distinct voices quoted in the Main Case | — | MEDIUM | — |
+| Cross-Document | 6 alignments checked (title, protagonist name/title, source-number set, order status, See & Spray claim labels, population figure) | 6 | 0 | 0 |
+
+**Overall Status**: Needs Review — no critical failures, one broken link, two items that need the author's check, and the self-review limitation.
+
+## Verification Debt Summary
+
+| Status | Count |
+|--------|-------|
+| Unverified claims | 0 (in verification-debt.yaml) |
+| Flagged items | 0 (in verification-debt.yaml) |
+| Verified (resolved) | 0 (in verification-debt.yaml) |
+| Removed | 0 (in verification-debt.yaml) |
+| **Open (needs action)** | **0 in the file — but see note** |
+
+Note: verification-debt.yaml has never been updated (items: [], last_updated 2026-02-23). Debt was tracked by hand in ai-usage-log.md instead: all [VERIFY] items resolved or cut (Dec 15, 09:52–09:54); unsourced Gemini market size rejected (09:40); AFBF reference dropped (12:12). The "zero" in the file reflects no tracking, not a check.
+
+## Critical Issues (Must Fix)
+
+None. No check is NOT RUN.
+
+## Warnings (Should Review)
+
+1. **Broken link — #2 author-verified reference (fallow fee):** https://agweb.com/news/machinery/john-deere-announces-updates-see-spray returned a client error. Try the www. version or re-copy the link.
+2. **Deere leadership bio does not show 1996:** the fetched page (https://www.deere.com/en-us/our-company/explore-john-deere/leadership/jahmy-hindman) gives no year Hindman joined Deere. The 1996 date is still supported by #1 (host: "you started your career at John Deere in 1996 … as a test engineer"; Hindman: "Sounds terribly old, but yes."). The "AV" label for 1996 (Main Case, Additional Sources timeline and author-verified list) rests on a page that may not state it — author to re-check.
+3. **"Ten days later, the annual 10-K filing was blunter" (Main Case):** #4's signature page and auditor's report are both dated December 18, 2025, so "ten days" after Investor Day (Dec 8) is correct for the date the 10-K was signed. The source does not show the SEC filing date, so "filing" implies more than the source supports. (Correction to Claude's earlier note: Dec 18 is not only the auditor-report date; the 10-K's signature page is also dated Dec 18.)
+4. **74 sentences without their own source number** (Main Case 46, Supplement 28): most are quote continuations, sentences supported by the next citation, framing lines, option reasoning, or glossary definitions (listed earlier to the author on Dec 14, 20:07, and Dec 15, 11:35). Not errors, but they are the author's and Claude's own wording.
+5. **verification-debt.yaml not maintained** (see above).
+6. **Self-review:** every check here was run by the session that wrote the documents.
+
+## Bias Assessment Summary
+
+Main Case voices (18): Deere 5 (Hindman, Jepsen, Reed, Caldwell, 10-K); independent 6 (podcast host, Stratrix, University of Arkansas, Purdue/Feichter, Light Reading/Harvey, Inc./Sheridan); regulators/court 3 (Guarnera, Ferguson, order text); farmers 3 (Wilson Farms, McKinsey survey farmer, Billadeau — relayed by a dealer); competitor 1 (AGCO/Hansotia). Deere's voices carry the most quoted words, especially Hindman. No farmer speaks directly about subscription pricing; no dealer speaks directly. Risk: MEDIUM. Source base: 23 registered sources, 10 independent (43.5%).
+
+## Detailed Reports
+
+- **Consistency:** every number in the Main Case and Supplement appears in Additional Sources (one false match on "24 percentage points" vs. "24 percent" resolved by inspection). Formatting differs only ($47.704 billion vs. $47.704B).
+- **Sources:** all 22 source numbers cited in the Main Case and 17 in the Supplement exist in the Additional Sources bibliography (23 entries). No citation to removed #6 or #10.
+- **Quotes:** all Main Case and Supplement quotes match their cited source files after normalizing spacing and quotation marks. ASR corrections in brackets: "[I]f", "[in]" (source reads "and").
+- **Financials (recomputed):** FY2026 revenue 47,704 vs. 45,684 = +4.4% (stated +4%); FY2025 PPA sales 17,311 vs. 20,834 = −16.9% (−17%); FY2025 PPA operating profit 2,671 vs. 4,514 = −40.8% (−41%); FY2026 PPA sales 15,682 vs. 17,311 = −9.4% (−9%); FY2026 PPA operating profit 1,778 vs. 2,671 = −33.4% (−33%); FY2022 revenue 52,577 ($52.58B); 45% sprayed → ~55% not sprayed; Jan 15, 2025 → July 8, 2026 = 17 months 23 days ("eighteen months"); Dec 8 → Dec 18, 2025 = 10 days; Dec 15 → Dec 31, 2026 = 16 days ("just over two weeks"); Dec 15, 2026 → Jan 19, 2027 = 35 days ("about a month"); May 6 → July 8, 2026 ("two months"). All consistent with sources.
+- **Links:** 30 of 31 resolved to the expected title (several served from stored copies). Minnesota AG page confirms "$1 million total to Minnesota and the other plaintiff states."
+- **Cross-Document:** case title identical in Main Case and Supplement; protagonist named consistently; order described everywhere as filed July 8, 2026 and pending court entry; See & Spray figures labeled as claims in all three; population figure presented only as Hindman's in all three; no [VERIFY], [SCENE] or [URL needed] tags.
+
+## Recommendations (author approval needed before any fix)
+
+1. Re-copy the AgWeb fallow-fee link (warning 1).
+2. Re-check the Deere bio for the 1996 date; if it is not there, cite #1 only for 1996 (warning 2).
+3. Reword "the annual 10-K filing" to reflect the December 18 signing date (warning 3).
+4. Decide whether to record the resolved debt items in verification-debt.yaml.
+5. Have someone other than Claude re-verify after fixes.
+
+## Pre-Publication Checklist
+
+- [ ] All critical issues resolved (none found)
+- [ ] Verification debt at zero (or acknowledged) — tracked in ai-usage-log.md, not in verification-debt.yaml
+- [x] Financial figures verified against sources (recomputed above)
+- [ ] Bias acknowledged in teaching materials (no Teaching Note; gaps recorded in ai-usage-log.md)
+- [ ] Disclaimers added (/add-disclaimers)
+- [x] Cross-document alignment confirmed
+- [ ] PDF exports generated (/export-pdf)
+- [ ] Field report offered to the author (report-experience.md)

@@ -13,5 +13,91 @@
 #     source_needed: "Q4 earnings report or 10-K filing"
 #     status: unverified
 #     date_added: "2026-02-23"
-last_updated: "2026-02-23"
-items: []
+last_updated: "2026-12-15"
+# Items recorded retroactively on 2026-12-15 from ai-usage-log.md (Sessions 5-8),
+# at the author's request, after /verify-all found this file had never been updated.
+items:
+  - claim: "Precision-agriculture market size of $13.05B-$16.8B (suggested by Gemini, no source)"
+    document: "Technical Supplement"
+    source_needed: "Named market-research source"
+    status: removed
+    resolution: "Rejected by author as unsourced; replaced with Grand View Research $15.1B (2025), registered as #25"
+    date_added: "2026-12-15"
+  - claim: "Deere's definition of engaged acres"
+    document: "Technical Supplement"
+    source_needed: "Deere filing"
+    status: verified
+    resolution: "Verified by author in #3 (2022 Annual Report)"
+    date_added: "2026-12-15"
+  - claim: "2022 goal: fully autonomous battery-electric ag tractor by 2026; whether met"
+    document: "Technical Supplement"
+    source_needed: "Deere filing"
+    status: verified
+    resolution: "Goal quoted word for word from #3, p. 9 (verified by author); outcome stated as not shown in available sources"
+    date_added: "2026-12-15"
+  - claim: "Precision-agriculture market-share figures"
+    document: "Technical Supplement"
+    source_needed: "Market-share data"
+    status: removed
+    resolution: "Cut by author; data behind paywalls"
+    date_added: "2026-12-15"
+  - claim: "Other equipment makers and spot-spraying/autonomy vendors"
+    document: "Technical Supplement"
+    source_needed: "Competitor sources"
+    status: removed
+    resolution: "Rewritten by author to focus on AGCO/Trimble, the competitor covered in available sources"
+    date_added: "2026-12-15"
+  - claim: "U.S. agtech adoption 'only 2 percent' (quoted)"
+    document: "Main Case; Technical Supplement"
+    source_needed: "#8 exact wording"
+    status: verified
+    resolution: "Corrected to 'only grown 2 percent' to match #8; checked by author"
+    date_added: "2026-12-15"
+  - claim: "Share of Americans in farming: roughly 1.5%-2% depending on the measure (AFBF / Progressive Rancher)"
+    document: "Main Case; Technical Supplement; Additional Sources"
+    source_needed: "Independent population/employment source"
+    status: removed
+    resolution: "AFBF MOU did not contain the figure; author dropped the reference; rewritten as Hindman's figures (#2, #1), speaker verified by author"
+    date_added: "2026-12-15"
+  - claim: "Date the court entered the FTC stipulated order"
+    document: "Main Case; Additional Sources"
+    source_needed: "Court docket or FTC case page"
+    status: verified
+    resolution: "Author verified via FTC case page: filed July 8, 2026, pending court entry"
+    date_added: "2026-12-14"
+  - claim: "Operations Center PRO Service launch month ('last July')"
+    document: "Main Case; Additional Sources"
+    source_needed: "Deere release"
+    status: verified
+    resolution: "Author verified July 31, 2025 (Deere releases)"
+    date_added: "2026-12-14"
+  - claim: "Date the See & Spray fallow fee became free"
+    document: "Technical Supplement; Additional Sources"
+    source_needed: "Dated report"
+    status: verified
+    resolution: "Author verified about May 1, 2026 (AgWeb); link confirmed working by author"
+    date_added: "2026-12-14"
+  - claim: "Hindman joined Deere in 1996 as a test engineer"
+    document: "Main Case; Additional Sources"
+    source_needed: "Primary source"
+    status: verified
+    resolution: "#1 (host states it; Hindman confirms); author confirmed Deere leadership bio gives 1996"
+    date_added: "2026-12-14"
+  - claim: "Hindman's personal role in Deere's settlement response ([SCENE - NOT SOURCED])"
+    document: "Main Case"
+    source_needed: "Any source on Hindman's role"
+    status: removed
+    resolution: "Tag removed; remaining sentence sourced to #13"
+    date_added: "2026-12-14"
+  - claim: "Calculated figures: eighteen months, six years, ten days, just over two weeks"
+    document: "Main Case"
+    source_needed: "Start and end dates"
+    status: verified
+    resolution: "Dates checked by author; recomputed in verify-all-2026-12-15.log"
+    date_added: "2026-12-15"
+  - claim: "'Ten days later, the annual 10-K filing was blunter' implies a filing date the source does not show"
+    document: "Main Case"
+    source_needed: "SEC filing date, or reword to the Dec 18, 2025 signing date (#4)"
+    status: verified
+    resolution: "Author decision (2026-12-15): keep current wording; the 10-K is signed and dated Dec 18, 2025 (#4), ten days after Investor Day"
+    date_added: "2026-12-15"

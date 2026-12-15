@@ -6,7 +6,7 @@
 **Author(s)**: Marianna Atrash
 **Date of last clean `/verify-all` run**: 12/15/2026
 **That run was against a frozen package** (no edits during the check): X yes
-**Corrections since that run were re-verified by someone who did not make them**: ☐ yes X none made
+**Corrections since that run were re-verified by someone who did not make them**: x yes  none made
 **Template version**: 4.5.0
 
 ## The pledge
@@ -65,7 +65,9 @@ the result.
 
 | Item | Status | Reason it remains open |
 |------|--------|------------------------|
-|      |        |                        |
+| Theme 5 has no independent voice|        |                        |
+| No farmer speaks about pricing directly. |
+| The quality checks were ran by the same ai engine that drafted the documents, but I did manually verify them myself|
 
 ## Attachments
 

@@ -1,0 +1,370 @@
+# Deere & Company: Additional Sources
+
+**Case:** Turning a tractor maker into a smart-farming technology company
+**Protagonist:** Jahmy Hindman, Senior Vice President and Chief Technology Officer
+**Course:** ITEC-617 Information and Technology, Kogod School of Business, American University, Fall 2026
+**Compiled:** December 15, 2026
+
+> **AI-Assisted Case Study:** Developed with AI assistance (Claude, with Gemini as the author's guide AI) using the Agentic AI Case Study Development methodology (4.5.0). Quotations and figures come from the public sources listed in the Additional Sources document. For classroom discussion only; not an endorsement or an illustration of effective or ineffective management.
+
+Evidence file for the Main Case and Technical Supplement; source numbers match `sources/Source_Registry.md` (6 and 10 retired). **D** = Deere or dealer, **I** = independent, **O** = other interested party; [brackets] mark corrections in machine transcripts (#1, #13); **AV** = author-verified (listed after Section A).
+
+---
+
+<!-- pagebreak -->
+
+## Section A: Bibliography
+
+### Interviews and transcripts
+
+**#1.** Pioneers of AI (Masters of Scale / WaitWhat), "John Deere's AI vision for future farms," host Rana el Kaliouby, guest Jahmy Hindman. Podcast episode, 41:22. **May 6, 2026.** https://mastersofscale.com/john-deeres-ai-vision-for-future-farms/ **[I]**
+Hindman on his background, autonomy, See & Spray, Operations Center and right to repair (machine transcript).
+
+**#2.** RDO Equipment Co., *Agriculture Technology Podcast*, "John Deere's CTO Speaks on the Future of Farming," Hindman talk recorded at Grand Farm Innovation Campus. **Published March 31, 2025.** https://www.rdoequipment.com/resources/podcasts/john-deere-s-cto-speaks-on-the-future-of-farming **[D: Deere dealer]**
+Hindman's case for autonomy: rural labor, machine complexity, computing and connectivity.
+
+**#13.** John Deere NYSE Investor Day, transcript. **December 8, 2025.** https://s22.q4cdn.com/253594569/files/doc_downloads/2025/12/09/John-Deere-NYSE-Investor-Day-Transcript.pdf (Deere investor-relations copy; URL supplied by the author). **[D]**
+Refined Leap Ambitions; 10% recurring-revenue target moved beyond 2030; See & Spray results and pricing.
+
+### Company financial documents
+
+**#3.** Deere & Company, *2022 Annual Report* (fiscal year ended October 30, 2022; CEO letter dated December 15, 2022). https://www.sec.gov/Archives/edgar/data/315189/000110465923002981/tm2223704d3_ars.pdf (SEC EDGAR copy of the annual report to shareholders; URL supplied by the author). **[D]**
+FY2022 results, original Leap Ambitions targets, technology acquisitions, and an adoption-risk caution.
+
+**#4.** Deere & Company, Form 10-K for fiscal year ended November 2, 2025 (auditor's report dated December 18, 2025). https://s22.q4cdn.com/253594569/files/doc_financials/2025/ar/2025-Deere-Company-Annual-Report.pdf (the 2025 Annual Report, which contains the 10-K). **[D]**
+FY2025 results; SaaS revenue not significant; slower adoption; FTC suit; $95 million accrual.
+
+**#14.** Deere & Company, "Deere Reports Net Income of $1.051 Billion for Fourth Quarter, $4.860 Billion for Fiscal Year," earnings release. **November 25, 2026.** https://www.deere.com/en-us/john-deere-news/fy26-fourth-quarter-earnings (also on SEC EDGAR: https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm; URLs supplied by the author). **[D]**
+FY2026 results and FY2027 outlook; calls the class action "resolved in 2026" (premature; see #20, #21).
+
+### Right to repair: legal and regulatory
+
+**#9.** Will Scobey, "FTC Files Suit Against John Deere," National Agricultural Law Center. **September 4, 2025.** https://nationalaglawcenter.org/ftc-files-suit-against-john-deere/ **[I]**
+Legal explainer of the FTC complaint and the June 9, 2025 ruling.
+
+**#12.** Deere & Company, "John Deere Reinforces Commitment to Diagnostic and Repair Tools for Farmers Under Agreement with FTC and States," news release. **July 8, 2026.** https://www.deere.com/en-us/john-deere-news/deere-reinforces-repair-commitment **[D]**
+Deere's settlement announcement quoting Denver Caldwell; terms not stated.
+
+**#16.** Statement of FTC Chairman Andrew N. Ferguson, joined by Commissioner Mark R. Meador, In the Matter of Deere & Company. **July 8, 2026.** https://search.ftc.gov/system/files/ftc_gov/pdf/deere-chairman-ferguson-statement.pdf **[O: regulator]**
+The FTC's account of the settlement and its "fair and reasonable terms" pricing requirement.
+
+**#17.** *FTC et al. v. Deere & Co.*, No. 3:25-cv-50017 (N.D. Ill.): Joint Motion for Entry of Stipulated Order (Dkt. 260) and Stipulated Order for Permanent Injunction and Other Relief (Dkt. 260-1). **Filed July 8, 2026.** https://www.courthousenews.com/wp-content/uploads/2026/07/ftc-v-john-deere-settlement.pdf (FTC press release: https://www.ftc.gov/news-events/news/press-releases/2026/07/ftc-states-secure-settlement-deere-company-advancing-farmers-right-repair) **[O: joint court record]**
+Authoritative settlement terms; proposed order filed July 8, 2026, pending court entry as of December 14, 2026 (AV).
+
+### News and trade press
+
+**#18.** Todd Neeley, "FTC Orders Deere to Open Repair Tools to Farmers, Shops in Landmark Settlement," DTN/Progressive Farmer. **July 8, 2026.** https://www.dtnpf.com/agriculture/web/ag/equipment/article/2026/07/08/ftc-orders-deere-open-repair-tools **[I]**
+Independent settlement summary; two errors corrected from #17 ($1 million total; 50% threshold for future tools only).
+
+**#20.** Todd Neeley, "Farmer Seeks Halt to Deere RTR Settlement, Alleging Errors Could Cut Payments," DTN/Progressive Farmer. **December 3, 2026.** https://www.dtnpf.com/agriculture/web/ag/news/equipment/article/2026/12/03/farmer-seeks-halt-deere-rtr-alleging **[I]**
+A Missouri farmer challenges the $99 million class-action claims process.
+
+**#21.** Todd Neeley, "Judge Denies Farm Challenge to $99M John Deere Right-to-Repair Settlement," DTN/Progressive Farmer. **December 7, 2026.** https://www.dtnpf.com/agriculture/web/ag/equipment/article/2026/12/07/judge-denies-farm-challenge-99m-john **[I]**
+The judge sends objections to the January 19, 2027 fairness hearing.
+
+**#22.** Margy Eckelkamp, "How Does Autonomous Machinery Stack Up Against Labor Costs on Midwest Row Crop Farms?" *AgWeb*. **December 15, 2025.** https://www.agweb.com/news/machinery/how-does-autonomous-machinery-stack-against-labor-costs-midwest-row-crop-farms **[I]**
+Purdue study: autonomy pays off only above $44 an hour in labor costs.
+
+**#23.** Phil Harvey, "Everyone agrees rural broadband, and patience, are needed now," *Light Reading* (commentary). **September 17, 2026.** https://www.lightreading.com/digital-divide/everyone-agrees-rural-broadband-and-patience-are-needed-now **[I]**
+Commentary on rural connectivity: Deere executives claim satellite links and offline-capable machines largely solve coverage gaps; the author disputes this.
+
+**#24.** Leila Sheridan, "John Deere's $99 Million Settlement Reveals a Much Bigger Problem," *Inc.* **April 8, 2026.** https://www.inc.com/leila-sheridan/john-deeres-99-million-settlement-reveals-a-much-bigger-problem/91328245 **[I: mostly secondary, summarizing AP News, NBC News and Farm Policy News]**
+Deere's $99 million class-action settlement; not the removed #10.
+
+### Industry, analyst and dealer reports
+
+**#5.** Stratrix, "John Deere's Road to 10% Recurring Revenue by 2030: a Free Platform and Per-Acre Fees." **September 19, 2026.** https://www.stratrix.com/business-model/how-deere-shifted-to-recurring-revenue **[I: commercial analysis site, no named author]**
+Commentary arguing Deere gives Operations Center away to capture farm data and charges per acre for paid tools; outdated figures, so framing only.
+
+**#7.** T. Avent, J. Norsworthy, L. Nalley, T. Barber and B. Scott, "Opportunity Costs to Consider when Adopting See & Spray™ Technology," Fact Sheet FSA2225, University of Arkansas System Division of Agriculture. **September 2025.** https://www.uaex.uada.edu/publications/pdf/FSA2225.pdf **[I: but built on field data supplied by Deere]**
+See & Spray's area sprayed, break-even herbicide cost and payback acres.
+
+**#8.** McKinsey & Company, *Global Farmer Insights 2026*. Survey of 5,500 farmers in 10 countries. **September 2026.** https://www.mckinsey.com/industries/agriculture/our-insights/global-farmer-insights **[O: consultancy]**
+Farmer spending, equipment priorities and agtech adoption.
+
+**#11.** John Deere, "Getting Started with See & Spray™ Technology," product and pricing page. **Undated; current at retrieval, December 14, 2026.** https://www.deere.com/en-us/products-solutions/technology-solutions/precision-ag-technology/getting-started-see-spray **[D]**
+Current See & Spray pricing and Deere's herbicide-savings claim.
+
+**#15.** AGCO Corporation and Trimble, "AGCO and Trimble Close Joint Venture, Form PTx Trimble," press release. **April 1, 2024.** https://investors.agcocorp.com/node/24606 **[O: competitor]**
+AGCO and Trimble form PTx Trimble, pitching cross-brand technology.
+
+**#19.** Katy Hill (RDO Equipment Co. Application Technology Product Manager), "More Farmers Are Adopting John Deere's See & Spray. Here's Why," *CropLife*. **May 1, 2025.** https://www.croplife.com/smart-tech/more-farmers-are-adopting-john-deeres-see-spray-heres-why/ **[D: written by a Deere dealer]**
+Promotional dealer article with dealer-relayed farmer testimonials and savings claims.
+
+**#25.** Grand View Research, "Precision Farming Market Size, Share & Trends Analysis Report (2026–2033)," summary page. **Undated; retrieved December 15, 2026.** https://www.grandviewresearch.com/industry-analysis/precision-farming-market **[O: market-research firm]**
+Global precision farming market estimate, $15.1 billion (2025); methodology not public.
+
+### Author-verified references (not saved in `sources/`)
+
+Checked by the author on December 14, 2026; not registered sources.
+
+- **FTC case page, *FTC v. Deere*** — https://www.ftc.gov/legal-library/browse/cases-proceedings/211-0191-deere-company-ftc-v — order still pending court entry.
+- **Deere releases, July 31, 2025 and August 4, 2026** — https://deere.com/en-us/john-deere-news/enhanced-digital-self-repair-tool (2026 release: https://www.deere.com/en-us/john-deere-news/one-year-later) — PRO Service launch date.
+- **AgWeb, May 1, 2026** — https://agweb.com/news/machinery/john-deere-announces-updates-see-spray — end of the fallow fee.
+- **Deere leadership bio of Hindman** — https://www.deere.com/en-us/our-company/explore-john-deere/leadership/jahmy-hindman — 1996 start at Deere.
+- **Minnesota Attorney General release, July 8, 2026** — https://www.ag.state.mn.us/Office/Communications/2026/07/08_John-Deere.asp — $1 million paid to the states in total.
+
+---
+
+<!-- pagebreak -->
+
+## Section B: Key quotations by theme
+
+Speaker titles are as the cited source states them. **★ = selected by the author for the Main Case.**
+
+### Theme 1: Why Deere is betting on autonomy and precision technology
+
+> "We've already got hands-free guidance on these pieces of equipment, but we haven't replicated the greatest sensor of all, which is the human in the cab of the machine. So we started working in the space of full autonomy."
+> ★ **Jahmy Hindman**, CTO, Deere (#1, ASR transcript)
+
+> "[I]f only 2% of the population is directly involved in agriculture, how do we continue to get better and more efficient? Inevitably, I think you have to ask the question around labor, where is the labor going to come from…"
+> **Jahmy Hindman**, at a Deere dealer event (#2). *In #1, he gives the figure as 1.5 percent; see the population row in Section C6.*
+
+> "We estimate that each new autonomous application for a product could be 50% faster to market than the one that preceded it."
+> **Jahmy Hindman**, Chief Technology Officer & Senior Vice President (#13, uncorrected transcript)
+
+> "It's good for the farmer. It's good for the planet. Nobody wants to spray more herbicide than they need to. It's good business for us. So it's a bit of a triple win…"
+> ★ **Jahmy Hindman**, on See & Spray (#1, ASR transcript)
+
+> "When we went down to the dealer-customer product launch, I remember coming back thinking, 'Boy, that's going to be a tough sell in western North Dakota with no-till and everything we do'," Billadeau said. "A year later, that skepticism died pretty quickly after I saw it in action."
+> **Jared Billadeau**, North Dakota grain farmer, as quoted in a dealer-written article (#19)
+
+> "Bolded numbers in the table indicate losses with See & Spray."
+> **T. Avent, J. Norsworthy, L. Nalley, T. Barber and B. Scott**, University of Arkansas System Division of Agriculture, Fact Sheet FSA2225 (#7). *The table referred to shows Premium losing money at herbicide costs below about $11/acre and Ultimate below about $16/acre (Section C1); the study uses Deere-supplied field data.*
+
+> "Currently, with where labor rates are, the autonomy solution across the board isn't probably what we need in the immediate term, based on what we understand about how autonomy works and the productivity of autonomy."
+> **Chad Feichter**, ag economist at Purdue (#22; the article also spells his name "Fiechter"). *The study finds autonomy pays off only when labor costs more than $44 an hour.*
+
+### Theme 2: Turning hardware into software and recurring revenue
+
+> "While the timeline to achieve the target will extend beyond 2030, our work in progress over the last five years has solidified our belief that this level that is attainable in the long term."
+> ★ **Josh Jepsen**, Chief Financial Officer & Senior Vice President, on the 10% recurring-revenue target (#13, uncorrected transcript)
+
+> "While we continue to benefit from the adoption of these technologies, revenue from SaaS products did not represent a significant percentage of our revenues in 2025."
+> ★ **Deere & Company**, FY2025 Form 10-K (#4)
+
+> "[W]e have experienced slower than expected customer adoption of some of our precision technology solutions, and SaaS subscription services…"
+> **Deere & Company**, FY2025 Form 10-K, risk factors (#4)
+
+> "For example, with See & Spray™, we introduced the application savings guarantee in 2025. Where customers only pay Deere when the technology is saving them money. And for 2026, we've introduced an unlimited annual license for high use operations."
+> **Cory Reed**, President, Lifecycle Solutions, Supply Management & Customer Success (#13, uncorrected transcript)
+
+> "The free platform is bait, not product."
+> ★ **Stratrix** (unsigned analysis), on Operations Center (#5)
+
+> "The reason to withhold the 'SaaS tractor company' label isn't doubt about the destination—it's that the company itself has disclosed no recurring revenue to point to, and a model you can't yet measure is a model you can't yet claim."
+> **Stratrix** (unsigned analysis) (#5)
+
+> "Even though John Deere's fleet architecture is designed around relative broadband scarcity, the machines are still generating data at rates that such scarcity, however elegantly designed, simply can't handle."
+> **Phil Harvey**, Editor-in-Chief, *Light Reading* (#23, commentary)
+
+### Theme 3: Right to repair and who controls the equipment
+
+> "This is a very strong business model, to own the entire tech stack. But from a farmer's perspective, it feels a little bit like a monopoly, right?"
+> ★ **Rana el Kaliouby**, host, *Pioneers of AI* (#1, ASR transcript)
+
+> "So for a long time, we've been proficient at the mechanical side of making sure that customers have the ability to repair their equipment. I'd say the right to repair is us catching up on the digital side of being able to do that."
+> ★ **Jahmy Hindman** (#1, ASR transcript)
+
+> "We share the Administration's and the states' desire to put farmers first while preserving Deere's ability to support American agricultural productivity, equipment safety and innovation."
+> **Denver Caldwell**, Vice President of Aftermarket and Customer Support, Deere (#12)
+
+> "Today's settlement enables farmers to do what they've done for generations -- fix their own tractors and other farm equipment -- without having to pay an authorized John Deere dealer to do it for them."
+> ★ **Daniel Guarnera**, Director, FTC Bureau of Competition (#18)
+
+> "This requirement seeks to ensure that Deere cannot circumvent the agreement by making tools technically available but pricing them in a manner that may make them functionally unavailable to farmers and IRPs."
+> ★ **Andrew N. Ferguson**, Chairman, Federal Trade Commission (#16)
+
+> "Provided, however, that the license, subscription, or purchase of Repair Resources need not include title to or ownership of any of Deere's intellectual property rights."
+> **Stipulated Order ¶ II**, *FTC v. Deere* (#17; proposed order filed July 8, 2026, pending court entry as of December 14, 2026)
+
+> "[D]ue to concerns about retaliation by Deere and its dealerships"
+> ★ **Wilson Farms Land and Cattle Co. LLC**, in its court motion, explaining why it withheld the names of audited farms (#20)
+
+> "The settlement may offer some financial relief. But the larger question—who controls the tools needed to fix the machines that power entire industries—is far from resolved."
+> **Leila Sheridan**, News Writer, *Inc.* (#24)
+
+### Theme 4: Farm economics: can farmers afford it?
+
+> "I'm more than willing to pay dear [sic] $5 per acre when the technology is saving me 15"
+> **Unnamed Deere customer**, as quoted by CFO Josh Jepsen (#13, uncorrected transcript; "dear" is likely a transcription error)
+
+> "[I]n the current economic environment and down cycle, our customers are implementing familiar strategies to maximize their income, and they're not prioritizing process changes."
+> ★ **Cory Reed**, Deere (#13, uncorrected transcript)
+
+> "[C]ustomers may not understand the value proposition of the various SaaS subscription models"
+> **Deere & Company**, FY2025 Form 10-K, risk factors (#4)
+
+> "If I get a trusted recommendation, I'll put it on half a field to start and try it over a couple of different seasons. . . . Then if I don't see a path to a return on investment, I'll pull it back."
+> ★ **Corn and soybean farmer, United States** (name not given), in McKinsey survey (#8)
+
+### Theme 5: Competition
+
+> "This data platform is already one of the world's richest in the agricultural industry, and given the annual nature of data generation [in] agriculture, it's very difficult to replicate, by anyone, ever. Undocumented growing seasons that occurred in the past are lost forever."
+> ★ **Jahmy Hindman**, Chief Technology Officer & Senior Vice President (#13, uncorrected transcript)
+
+> "PTx Trimble will provide farmers greater access to next-generation precision ag tools, no matter what brands of tractors and implements they operate."
+> ★ **Eric Hansotia**, Chairman, President and CEO, AGCO (#15)
+
+---
+
+<!-- pagebreak -->
+
+## Section C: Data points
+
+Every See & Spray savings or adoption figure is a **claim** by Deere, a dealer, or a study using Deere's data; ranges show where sources differ.
+
+### C1. See & Spray: savings, adoption and payback
+
+| Data point | Value | Source # | Deere/affiliated or independent |
+|---|---|---|---|
+| Average herbicide savings, 2025 season | **Claim.** Deere reports "nearly 50%" vs. broadcast spraying; dealer cites 60–70% in field trials; Deere's 2022 report claims more than two-thirds (Ultimate) | #13, #19, #3 | D (all three) |
+| Herbicide volume reduction, Deere pricing page | **Company claim.** More than 50%, from Deere's internal strip trials | #11 | D |
+| Share of field actually sprayed | **Study of Deere-supplied data.** Mean about 45% (corn 44.6%, cotton 46.9%, soybean 46.1%), implying about 55% not sprayed | #7 | I (Deere data) |
+| One farmer's savings | **Dealer-relayed claim.** About 50% at the most aggressive setting; about 60% after tuning | #19 | D |
+| Acres covered | **Company claim.** More than 1 million (2024) to more than 5 million (2025) | #13 | D |
+| Acres covered in Deere's data set, March 2023 to January 2025 | 1.26 million covered; 524,000 sprayed | #7 | I (Deere data) |
+| Share of machines that are retrofits, 2025 | **Company claim.** Three-quarters | #13 | D |
+| Dealer trial customers | **Dealer claim.** 7 customers to about 60 the next season (RDO only) | #19 | D |
+| Payback time | **Dealer claim.** About 1.5 years for most buyers | #19 | D |
+| Acres to pay back, at $20/acre herbicide | Premium: 13,400–20,400 acres; Ultimate: 53,300–117,000 acres | #7 | I (Deere data) |
+| Break-even herbicide cost | Premium loses money below about $11/acre; Ultimate below about $16/acre | #7 | I (Deere data) |
+
+### C2. See & Spray pricing and hardware
+
+| Data point | Value | Source # | Deere/affiliated or independent |
+|---|---|---|---|
+| In-crop fee ("Application Savings Guarantee," introduced 2025) | $5 per acre **not** sprayed | #11, #13; also #7 | D; I |
+| Fallow fee | $1 per unsprayed acre in Sept 2025 (#7); free since about May 1, 2026 (AgWeb, AV); free on current pricing page (#11) | #7, #11; AV | I; D |
+| Unlimited annual license (introduced 2026) | $28,000 fixed per year | #11, #13 | D |
+| Variable Rate license | $10,000 | #11 | D |
+| Premium retrofit kit | $25,000–$100,000 | #7 | I |
+| Sprayer prices assumed in study | Base $650,000; Premium $750,000; Ultimate $900,000 | #7 | I |
+| Sprayer hardware | 36 cameras, 9 GPUs, 120-ft boom, about 15 mph | #1 (36 cameras also #19) | I; D |
+
+### C3. Strategy targets and digital adoption
+
+| Data point | Value | Source # | Deere/affiliated or independent |
+|---|---|---|---|
+| Recurring revenue target (2022) | 10% of enterprise revenue by 2030 | #3 | D |
+| Same target (Dec 2025) | Moved **beyond 2030**, still called "attainable" | #13 | D |
+| Connected machines | Target 1.5 million by 2026 (#3); about 600,000 at Hindman's 2025 talk (#2); more than 1 million (Dec 2025, #13) | #3, #2, #13 | D |
+| Engaged acres | About 330 million (end FY2022); target 500 million by 2026 (#3); more than 500 million, 30% highly engaged (Dec 2025); new goal 600 million, 50% highly engaged, by 2030 (#13) | #3, #13 | D |
+| Engaged acres (definition) | Unique acres with at least one operation pass documented in the Operations Center in the past 12 months | #3 | D |
+| Unique Active Monthly Digital Users | About 400,000 now; goal 1 million by 2030 | #13 | D |
+| Monthly active users growth | Up 33% in past 12 months | #13 | D |
+| Data in Deere's training set | More than 10 trillion agronomic and machine measurements | #13 | D |
+| Growth from SaaS and lifecycle sales | About $2–3 billion of incremental growth targeted by 2030 | #13 | D |
+| Autonomy target (2022) | By 2026: "Deliver a fully autonomous, battery-powered electric ag tractor to the market"; whether met is not shown in available sources | #3 | D |
+| Machine complexity, 2009 vs. today (planter and 8R tractor) | 4 million → 20 million lines of code; about 25 → 250+ controllers | #2 | D |
+
+### C4. Financial results
+
+| Data point | Value | Source # | Deere/affiliated or independent |
+|---|---|---|---|
+| Net sales and revenues | FY2022 $52.58B; FY2025 $45.68B; FY2026 $47.704B (+4%) | #3, #4, #14 | D |
+| Net income | FY2022 $7.13B; FY2025 $5.027B; FY2026 $4.860B | #3, #4, #14 | D |
+| Production & Precision Ag (FY2026) | Net sales $15.682B (−9%); operating profit $1.778B (−33%) | #14 | D |
+| Production & Precision Ag (FY2025) | Net sales −17%; operating profit −41% | #4 | D |
+| R&D spending | FY2022 $1.912B; FY2025 $2.311B; FY2026 $2.360B | #3, #4, #14 | D |
+| SaaS revenue | Did "not represent a significant percentage" of FY2025 revenue; not disclosed for FY2026 | #4, #14 | D |
+| Deferred revenue, including subscriptions and extended warranties | $2.04B (FY2025; not split out) | #4 | D |
+| FY2027 net income outlook | $4.50–5.25B | #14 | D |
+
+### C5. Right to repair
+
+| Data point | Value | Source # | Deere/affiliated or independent |
+|---|---|---|---|
+| FTC suit filed | January 15, 2025 (FTC, Illinois, Minnesota); amended February 7, 2025 to add Arizona, Michigan, Wisconsin | #17, #9 | O; I |
+| June 9, 2025 ruling | Deere's motion for **judgment on the pleadings** denied (not a "motion to dismiss" as #4 says) | #17, #9 | O; I |
+| Repair capabilities Deere must provide | 27 listed (Appendix A), including controller reprogramming and immobilizer reset | #17 | O |
+| Last capabilities due | December 31, 2026 | #17 | O |
+| Future tools | Must be offered once available at more than 50% of US dealer locations | #17 | O |
+| Repair-tool parity | Owners and independent repair providers get repair resources equivalent to dealers', on fair and reasonable terms, by license, subscription or purchase | #17 | O |
+| Intellectual property | A license, subscription or purchase does not transfer ownership of Deere's intellectual property | #17 | O |
+| Payment to states | $1 million **in total** for costs, "not a penalty" (DTN's "each of the five plaintiff states" is wrong) | #17 (vs. #18) | O |
+| Term | 10 years; compliance reports every 60 days during rollout, then yearly | #17, #16 | O |
+| Admission of wrongdoing | None: Deere "neither admits nor denies" | #17 | O |
+| Class-action accrual | $95 million (Q4 FY2025) | #4 | D |
+| Class-action settlement | $99 million; **pending final court approval**, fairness hearing January 19, 2027 (Deere's "resolved in 2026" is premature) | #20, #21, #24 (vs. #14) | I |
+| Class-action settlement: who is covered | Farmers and other class members who paid Deere or its authorized dealers for certain repairs between January 10, 2018 and the date of preliminary approval | #24 | I |
+| Class-action settlement announced | Monday, April 6, 2026 (the article dated April 8 says Deere announced it "Monday") | #24 | I |
+| Claims filed, as of early December 2026 | About 22,000; 10 opt-outs; 2 objections | #21 | I |
+| Wilson Farms' alleged error rate | 42.5% of its credited hours (an allegation, not a finding) | #20 | I |
+
+### C6. Farm economy and competition
+
+| Data point | Value | Source # | Deere/affiliated or independent |
+|---|---|---|---|
+| Farmers' net spending intentions | Down 24 percentage points since 2024 | #8 | O |
+| Equipment purchases | 16% of farmers would cut equipment first; 36% would fund it first when profits recover | #8 | O |
+| Agtech adoption | 50% of farmers globally use at least one form (+4 points); US up only 2 percent since 2024; many technologies in the US and Canada "may be approaching saturation" | #8 | O |
+| PTx Trimble ownership | AGCO 85%, Trimble 15% | #15 | O |
+| AGCO precision-ag revenue target | More than $2.0 billion by 2028 (a revenue target, not a deal value) | #15 | O |
+| Global precision farming market | $15.1B (2025); $38.8B forecast for 2033 (estimate) | #25 | O |
+| Share of US population in agriculture | Hindman's figures, not independent data: about 2% (#2) and about 1.5% (#1) | #2, #1 | D; I |
+
+---
+
+<!-- pagebreak -->
+
+## Section D: Timeline
+
+| Date | Event | Source # |
+|---|---|---|
+| 1996 | Hindman joins Deere as a test engineer (stated by the host in #1 and confirmed by Hindman; Deere leadership bio, AV) | #1; AV |
+| September 2017 | Deere acquires Blue River Technology, the origin of See & Spray | #3 |
+| 2018 | See & Spray first introduced, according to the dealer article | #19 |
+| 2020 | Deere launches the Smart Industrial strategy; Hindman becomes CTO | #13, #4 |
+| August 2021 | Deere acquires Bear Flag Robotics (autonomy) | #3 |
+| 2022 | Leap Ambitions announced (10% recurring revenue by 2030); autonomous 8R tractor unveiled; equity stake in InnerPlant | #3 |
+| 2023 | Hindman named Senior Vice President and CTO | #4 |
+| April 1, 2024 | AGCO and Trimble close PTx Trimble, pitching precision tools that work across equipment brands | #15 |
+| 2024 | See & Spray covers more than 1 million acres (company figure) | #13 |
+| January 15, 2025 | FTC, Illinois and Minnesota sue Deere over repair restrictions | #17, #9 |
+| February 7, 2025 | Amended complaint adds Arizona, Michigan and Wisconsin | #17 |
+| March 31, 2025 | Hindman's Grand Farm talk published by RDO Equipment | #2 |
+| 2025 | Application Savings Guarantee introduced; See & Spray covers more than 5 million acres (company figure) | #13 |
+| June 9, 2025 | Court denies Deere's motion for judgment on the pleadings | #17, #9 |
+| July 31, 2025 | Deere launches Operations Center PRO Service, its digital self-repair tool (Hindman's "last July" in May 2026; Deere releases July 31, 2025 and August 4, 2026, AV) | #1; AV |
+| September 2025 | University of Arkansas See & Spray cost study published | #7 |
+| December 8, 2025 | Investor Day: 10% recurring-revenue target pushed beyond 2030; new digital-user metric | #13 |
+| December 18, 2025 | FY2025 10-K: SaaS revenue not a significant percentage of revenue; adoption slower than expected; $95M class-action accrual | #4 |
+| 2026 | Unlimited See & Spray license introduced ($28,000) | #13, #11 |
+| April–July 2026 | McKinsey surveys 5,500 farmers | #8 |
+| April 6, 2026 | Deere announces it will settle the 2022 repair class action for $99 million, pending court approval; Deere denies wrongdoing | #24 |
+| About May 1, 2026 | Deere drops the $1/acre See & Spray fallow fee; fallow passes become free | #7, #11; AV |
+| May 6, 2026 | Hindman on *Pioneers of AI*: right to repair is Deere "catching up on the digital side" | #1 |
+| May 15 and June 9, 2026 | Court pauses the FTC case while settlement talks proceed | #17 |
+| July 8, 2026 | Deere, the FTC and five states file the proposed stipulated order (pending court entry as of December 14, 2026); FTC chairman's statement; Deere release; DTN report | #17, #16, #12, #18 |
+| August 1, 2026 | Rollout deadline for software capabilities on some older planters and air seeders | #17 |
+| September 2026 | McKinsey *Global Farmer Insights 2026* published | #8 |
+| November 25, 2026 | FY2026 results: net income $4.860B; Production & Precision Ag profit down 33% | #14 |
+| December 2, 2026 | Wilson Farms files emergency motion challenging the $99M class-action claims process | #20 |
+| December 4, 2026 | Class opt-out deadline; Judge Johnston hears and denies Wilson's motion | #20, #21 |
+| December 31, 2026 | Deadline for the last FTC-required repair capabilities; class-action claims deadline | #17, #20 |
+| January 19, 2027 | Fairness hearing on the $99M class-action settlement | #20 |
+| 2027 | See & Scout data streaming to Operations Center planned | #11 |
+| 2030 | Refined Leap Ambitions horizon: 600M engaged acres, 1M digital users; 10% recurring revenue now later than this | #13 |
+
+---
+
+### Open items
+
+All open items were resolved; see ai-usage-log.md.
+
+---
+
+<!-- pagebreak -->
+
+## AI Development Methodology Note
+
+The author collected all sources and made every editorial decision. Claude (AI) helped register sources, extract quotations and data, draft the three documents, and run checks. The author also used Gemini as a guide AI for prompts and for finding verification sources; one unsourced Gemini market-size figure was rejected.
+
+**Checks run:** source assessments (December 14); quote, number and cross-document checks (December 14–15); full /verify-all (December 15; report: verify-all-2026-12-15.log). The AI that drafted the documents ran these checks, so they are self-review; the author spot-checked quotations, figures, dates and links by hand. Verification debt: 14 items, all resolved (9 verified, 5 removed).
+
+**Limitations:** public sources only; no interviews with Deere personnel; two quoted sources are uncorrected machine transcripts (corrections in [brackets]); See & Spray results come only from Deere, its dealers, or Deere data; AI output may reflect biases in its training.
+
+---
+
+**About this case:** Prepared for ITEC-617, Kogod School of Business, American University, Fall 2026. AI tools: Claude; Gemini (author's guide AI). Sources traced by the author; AI checks were self-review (verify-all-2026-12-15.log). Completed December 15, 2026.

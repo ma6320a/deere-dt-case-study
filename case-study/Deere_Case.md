@@ -1,6 +1,8 @@
 # Deere & Company: Who Controls the Smart Tractor?
 
-*Course case for ITEC-617 Information and Technology, Kogod School of Business, American University, Fall 2026. Draft, December 14, 2026.*
+> **AI-Assisted Case Study:** Developed with AI assistance (Claude, with Gemini as the author's guide AI) using the Agentic AI Case Study Development methodology (4.5.0). Quotations and figures come from the public sources listed in the Additional Sources document. For classroom discussion only; not an endorsement or an illustration of effective or ineffective management.
+
+*Course case for ITEC-617 Information and Technology, Kogod School of Business, American University, Fall 2026. December 15, 2026.*
 
 *Source numbers in parentheses (#) refer to the Additional Sources document (`Deere_Additional_Sources.md`). "AV" marks a fact the author verified from an outside reference listed there.*
 
@@ -108,3 +110,7 @@ Each path traded one of Deere's goals against another: farmers' trust, its regul
 ---
 
 *Note on quotations: quotations from #1 and #13 come from machine-generated or uncorrected transcripts; bracketed text marks corrections.*
+
+---
+
+**About this case:** Prepared for ITEC-617, Kogod School of Business, American University, Fall 2026. AI tools: Claude; Gemini (author's guide AI). Sources traced by the author; AI checks were self-review (verify-all-2026-12-15.log). Completed December 15, 2026.

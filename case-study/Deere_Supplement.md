@@ -1,5 +1,7 @@
 # Deere & Company: Technical Supplement
 
+> **AI-Assisted Case Study:** Developed with AI assistance (Claude, with Gemini as the author's guide AI) using the Agentic AI Case Study Development methodology (4.5.0). Quotations and figures come from the public sources listed in the Additional Sources document. For classroom discussion only; not an endorsement or an illustration of effective or ineffective management.
+
 *Background reading for the case "Deere & Company: Who Controls the Smart Tractor?" Source numbers (#) refer to the Additional Sources document (`Deere_Additional_Sources.md`). "AV" marks a fact the author verified from an outside reference listed there. Figures from Deere or its dealers are labeled **claims**: no source in the file measured them independently.*
 
 ---
@@ -72,3 +74,7 @@ Deere tracks adoption with **Unique Active Monthly Digital Users**: about 400,00
 - **Right to repair:** the principle that owners and independent shops should be able to fix equipment without the manufacturer's dealers.
 - **SaaS (software as a service):** software sold by subscription or by use rather than as a one-time purchase.
 - **Stipulated order:** a court order whose terms both sides agree to. The FTC–Deere order was filed July 8, 2026, and was pending court entry as of December 14, 2026 (#17; AV).
+
+---
+
+**About this case:** Prepared for ITEC-617, Kogod School of Business, American University, Fall 2026. AI tools: Claude; Gemini (author's guide AI). Sources traced by the author; AI checks were self-review (verify-all-2026-12-15.log). Completed December 15, 2026.

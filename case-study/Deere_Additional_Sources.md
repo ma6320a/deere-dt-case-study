@@ -3,7 +3,9 @@
 **Case:** Turning a tractor maker into a smart-farming technology company
 **Protagonist:** Jahmy Hindman, Senior Vice President and Chief Technology Officer
 **Course:** ITEC-617 Information and Technology, Kogod School of Business, American University, Fall 2026
-**Compiled:** December 14, 2026
+**Compiled:** December 15, 2026
+
+> **AI-Assisted Case Study:** Developed with AI assistance (Claude, with Gemini as the author's guide AI) using the Agentic AI Case Study Development methodology (4.5.0). Quotations and figures come from the public sources listed in the Additional Sources document. For classroom discussion only; not an endorsement or an illustration of effective or ineffective management.
 
 Evidence file for the Main Case and Technical Supplement; source numbers match `sources/Source_Registry.md` (6 and 10 retired). **D** = Deere or dealer, **I** = independent, **O** = other interested party; [brackets] mark corrections in machine transcripts (#1, #13); **AV** = author-verified (listed after Section A).
 
@@ -342,3 +344,17 @@ Every See & Spray savings or adoption figure is a **claim** by Deere, a dealer, 
 ### Open items
 
 All open items were resolved; see ai-usage-log.md.
+
+---
+
+## AI Development Methodology Note
+
+The author collected all sources and made every editorial decision. Claude (AI) helped register sources, extract quotations and data, draft the three documents, and run checks. The author also used Gemini as a guide AI for prompts and for finding verification sources; one unsourced Gemini market-size figure was rejected.
+
+**Checks run:** source assessments (December 14); quote, number and cross-document checks (December 14–15); full /verify-all (December 15; report: verify-all-2026-12-15.log). The AI that drafted the documents ran these checks, so they are self-review; the author spot-checked quotations, figures, dates and links by hand. Verification debt: 14 items, all resolved (9 verified, 5 removed).
+
+**Limitations:** public sources only; no interviews with Deere personnel; two quoted sources are uncorrected machine transcripts (corrections in [brackets]); See & Spray results come only from Deere, its dealers, or Deere data; AI output may reflect biases in its training.
+
+---
+
+**About this case:** Prepared for ITEC-617, Kogod School of Business, American University, Fall 2026. AI tools: Claude; Gemini (author's guide AI). Sources traced by the author; AI checks were self-review (verify-all-2026-12-15.log). Completed December 15, 2026.

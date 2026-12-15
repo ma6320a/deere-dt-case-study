@@ -71,7 +71,7 @@ the result.
 
 ## Attachments
 
-- [x] Latest `/verify-all` quality report (`verify-all-YYYY-MM-DD.log`)
+- [x] Latest `/verify-all` quality report (`verify-all-2026-12-15.log`)
 - [x] Source Registry (`sources/Source_Registry.md`)
 
 **Signature**: Marianna Atrash

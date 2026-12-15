@@ -16,7 +16,7 @@ Deere's statement struck a different note. "We share the Administration's and th
 
 One line in the proposed order reached beyond repair. Deere would have to offer owners and independent repair providers the same repair resources its dealers had, on fair and reasonable terms, by "license, subscription, or purchase" (#17). The order thus touched the business model Deere had spent six years building: machines that run on software, farm data gathered in Deere's Operations Center, and technology sold as a service (#13, #3, #5).
 
-Deere's technology chief was Jahmy Hindman, senior vice president and chief technology officer (#13). [SCENE — NOT SOURCED: no source shows Hindman's personal role in Deere's response to the settlement; the case poses the question his technology strategy faced, not an assignment he was given.]
+Deere's technology chief was Jahmy Hindman, senior vice president and chief technology officer (#13).
 
 ## The Technologist
 
@@ -74,11 +74,11 @@ Competitors were making openness a selling point. AGCO's chief executive said it
 
 By mid-December 2026, the FTC's December 31 deadline was just over two weeks away and the class-action hearing about a month off (#17, #20). Whatever Deere chose would shape its technology strategy. At least three paths were open.
 
-**Option A: Open beyond the order.** Deere could offer repair tools at low cost and open its platform to farmers, repair shops and mixed-brand fleets. That would answer the FTC's pricing concern (#16), counter AGCO's "no matter what brands" pitch (#15), and could rebuild trust with farmers who feared retaliation (#20). But it would weaken the data advantage Hindman called "very difficult to replicate" (#13), reduce what farmers pay authorized dealers for repairs (#18), and could hand rivals access to systems Deere spent years building.
+**Option A: Open beyond the order.** Deere could offer repair tools at low cost and open its platform to farmers, repair shops and mixed-brand fleets. That would answer the FTC's concern about tools priced out of reach (#16), match AGCO's pitch of tools that work "no matter what brands" a farmer owns (#15), and speak to farmers who feared retaliation (#20) and to the "monopoly" question Hindman had already faced (#1). But it would weaken the data advantage Hindman called "very difficult to replicate" (#13), reduce what farmers pay authorized dealers for repairs (#18), and give up pricing room the order itself allows (#17).
 
-**Option B: Comply narrowly.** Deere could meet the order's terms exactly and keep its platform closed. That would protect its data, intellectual property (#17) and dealer economics. But it would leave Deere under compliance reporting for a decade (#17, #16), facing a contested class-action settlement (#20, #21), and open to the "monopoly" charge its own CTO had been asked about (#1).
+**Option B: Comply narrowly.** Deere could meet the order's terms exactly and keep its platform closed. That would protect the data advantage (#13), keep its intellectual property (#17), and preserve dealers' role in repair (#18), while avoiding new spending demands on farmers whose own spending intentions had fallen 24 points (#8). But it would leave Deere under compliance reporting for a decade (#17, #16), facing a contested class-action settlement (#20, #21), and exposed as rivals made openness a selling point (#15).
 
-**Option C: Fold repair into the subscription business.** Deere could make repair tools part of its paid software, a step the order permits on a "license, subscription, or purchase" basis (#17). That could turn compliance into the recurring revenue Deere's target needs (#13). But it would invite the "functionally unavailable" pricing the FTC warned against (#16), at a time when farmers were cutting spending (#8) and might not understand the value proposition of subscriptions, by Deere's own admission (#4).
+**Option C: Fold repair into the subscription business.** Deere could make repair tools part of its paid software. The order expressly permits sales on a "license, subscription, or purchase" basis, and Deere would keep its intellectual property (#17). It would move Deere toward the delayed 10% recurring-revenue target and the roughly $2–3 billion of growth it expected from software and lifecycle sales by 2030 (#13). And it would build on pricing farmers had already accepted: the Application Savings Guarantee and unlimited license (#13, #11), and a customer who told the CFO he would pay $5 an acre for technology that saved him $15 (#13). But it would invite the "functionally unavailable" pricing the FTC warned against (#16), at a time when farmers were cutting spending (#8), might not understand the value proposition of subscriptions, by Deere's own admission (#4), and when Deere had yet to disclose any recurring revenue (#5).
 
 Each path traded one of Deere's goals against another: farmers' trust, its regulators' patience, and the software business it had promised investors.
 
@@ -98,11 +98,12 @@ Each path traded one of Deere's goals against another: farmers' trust, its regul
 
 ## Discussion Questions
 
-1. How durable is Deere's data advantage if it must share repair tools with farmers and independent shops?
-2. What do the See & Spray numbers prove, and how much weight should each carry, given who produced them?
-3. Did Deere's 10% recurring-revenue target slip because of the farm cycle or because of its business model?
-4. How should "fair and reasonable terms" change the way Deere prices software and repair access?
-5. Which option would you choose, and what evidence would make you change your mind?
+1. **Right to repair vs. the software business.** The proposed order lets Deere sell repair tools by license or subscription (#17). Is repair access a product Deere should be able to profit from, or a right it should simply provide?
+2. **The data advantage.** Hindman argues Deere's data is "very difficult to replicate" (#13). If farmers and independent shops must get the same repair tools as dealers, does that advantage still hold, and does it depend on keeping farmers inside Deere's platform?
+3. **Unverified claims.** Every See & Spray savings figure in this case comes from Deere, a Deere dealer, or a study built on Deere's data (Exhibit 1). Should a farmer, an investor or a regulator act on these numbers, and what evidence would you require first?
+4. **The recurring-revenue timeline.** Was moving the 10% target beyond 2030 (#13) a sign of a down cycle or of a flawed model? What would you need to see in Deere's filings to decide?
+5. **Farm economics.** With farmers' spending intentions down 24 points (#8) and autonomy paying off only above $44 an hour in labor costs (#22), should Deere push technology adoption now or wait for the cycle to turn, and who bears the cost of waiting?
+6. **The decision.** Which option would you choose, and which group (farmers, dealers, regulators or investors) would your choice disappoint most?
 
 ---
 

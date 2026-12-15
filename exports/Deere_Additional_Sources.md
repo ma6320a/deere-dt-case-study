@@ -1,8 +1,3 @@
----
-output:
-  pdf_document: default
-  html_document: default
----
 # Deere & Company: Additional Sources
 
 **Case:** Turning a tractor maker into a smart-farming technology company

@@ -445,3 +445,16 @@ Running log of AI tool usage, key prompts, where AI helped, and where output had
 - **Completed:** Technical Supplement drafted (Sessions 8), with all [VERIFY] items resolved or cut by the author (Grand View Research #25 registered; Gemini's unsourced market size rejected); Additional Sources trimmed twice to stay under 5,000 and word-count method aligned to the author's tool (`wc -w`); quality check (11:35) and full /verify-all (12:22, `verify-all-2026-12-15.log`, self-review) with all findings fixed or closed by the author; verification-debt.yaml filled in (14 items: 9 verified, 5 removed, 0 open); VERIFICATION_PLEDGE.md completed and corrected by the author; compact classroom AI disclaimers added (Claude, with Gemini as guide AI); dates finalized; PDF-ready exports and the three final PDFs produced by the author in RStudio/Chrome.
 - **Final word counts (markdown, with / without disclaimer):** Additional Sources 4,904 / 4,667; Main Case 2,700 / 2,610; Technical Supplement 1,478 / 1,388.
 - **Next:** tidy `exports/` (nested folder, by-products, restore the deleted .md copy); update the pledge attachment line to `verify-all-2026-12-15.log`; decide which copyrighted full-text sources stay out of the public repository; write the two-page report; make the repository public; push.
+
+---
+
+## Session 9 — Tuesday, December 15, 2026, 12:59 PM ET
+
+**Where we left off:** Session 8 finished all three documents, ran the full /verify-all, added the AI disclaimers, and produced the final PDFs without browser headers.
+
+**Plan for today:** tidy the `exports/` folder; gather facts for the author's two-page report (registered and independent source counts, a check of the author's "Retroactive verification of research phase" entry, and every "Error caught by me" entry); then the remaining submission steps.
+
+### Actions
+- **12:59** — Prompt: start a new session, tidy `exports/`, and give facts (not text) for the two-page report.
+- **13:00** — **Tidied `exports/`** (Claude, at the author's request): removed the nested `exports/exports/` folder (an older Narrative PDF that still had Chrome's headers, plus duplicate .md copies), the RStudio/Chrome by-products (three .html files, a .tex file, .Rhistory, a .log file, .DS_Store), and restored the PDF-ready `exports/Deere_Additional_Sources.md` from commit 0999a94 (the nested copy had an RStudio YAML header added). `exports/` now holds the three final PDFs, the three PDF-ready .md files, and .gitkeep.
+  - **Report facts given to the author:** 23 registered sources (numbers 1–25; #6 and #10 retired), 10 independent (#1, #5, #7, #9, #18, #20, #21, #22, #23, #24) = 43.5%. Ten "Error caught by me" entries listed. **Not found:** no entry titled "Retroactive verification of research phase" exists in this log or its git history; Claude asked the author for the text rather than guessing.

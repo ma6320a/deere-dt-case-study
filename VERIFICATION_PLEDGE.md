@@ -2,11 +2,11 @@
 
 *Attach this signed checklist when sharing a case study built with this kit. It tells a colleague, department chair, or editor what checking was actually done and who is accountable for it — so they can weigh it themselves rather than take a tool's word for it.*
 
-**Case**: ______________________________________
-**Author(s)**: ______________________________________
-**Date of last clean `/verify-all` run**: ______________
-**That run was against a frozen package** (no edits during the check): ☐ yes
-**Corrections since that run were re-verified by someone who did not make them**: ☐ yes ☐ none made
+**Case**: Deere & Company: Who Controls the Smart Tractor?
+**Author(s)**: Marianna Atrash
+**Date of last clean `/verify-all` run**: 12/15/2026
+**That run was against a frozen package** (no edits during the check): X yes
+**Corrections since that run were re-verified by someone who did not make them**: ☐ yes X none made
 **Template version**: 4.5.0
 
 ## The pledge
@@ -69,7 +69,7 @@ the result.
 
 ## Attachments
 
-- [ ] Latest `/verify-all` quality report (`verify-all-YYYY-MM-DD.log`)
-- [ ] Source Registry (`sources/Source_Registry.md`)
+- [x] Latest `/verify-all` quality report (`verify-all-YYYY-MM-DD.log`)
+- [x] Source Registry (`sources/Source_Registry.md`)
 
-**Signature**: ______________________________________
+**Signature**: Marianna Atrash

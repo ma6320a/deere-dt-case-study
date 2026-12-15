@@ -30,7 +30,7 @@ Deere had already launched a digital self-repair tool, Operations Center PRO Ser
 
 Deere launched its Smart Industrial strategy in 2020 (#13). Acquisitions built its technology base: Blue River Technology, the origin of See & Spray, in September 2017, and the autonomy company Bear Flag Robotics in August 2021 (#3). The machines changed with them. Hindman reported that a planter and 8R tractor that ran on about 4 million lines of code and roughly 25 controllers in 2009 now ran on 20 million lines and more than 250 controllers (#2).
 
-His case for autonomy began with labor. Only roughly 1.5% to 2% of Americans work in or live from farming, depending on the measure (#1, #2; AV). "[I]f only 2% of the population is directly involved in agriculture, how do we continue to get better and more efficient?" he asked at a Deere dealer's event in 2025 (#2). Machines already steered themselves, he said elsewhere, "but we haven't replicated the greatest sensor of all, which is the human in the cab of the machine. So we started working in the space of full autonomy" (#1).
+His case for autonomy began with labor. Hindman has put the share of Americans directly involved in agriculture at about 2% in a 2025 talk (#2) and about 1.5% in a 2026 podcast (#1). "[I]f only 2% of the population is directly involved in agriculture, how do we continue to get better and more efficient?" he asked at a Deere dealer's event in 2025 (#2). Machines already steered themselves, he said elsewhere, "but we haven't replicated the greatest sensor of all, which is the human in the cab of the machine. So we started working in the space of full autonomy" (#1).
 
 In 2022, Deere set measurable "Leap Ambitions." By 2030, recurring revenue would reach 10% of enterprise revenue. By 2026, Deere would have 1.5 million connected machines, 500 million engaged acres, and a fully autonomous battery-electric farm tractor (#3).
 
@@ -42,7 +42,7 @@ At Deere's Investor Day in December 2025, Chief Financial Officer Josh Jepsen pu
 
 Deere's counterweight was its data. More than 1 million machines were connected, and more than 500 million acres were engaged in Deere's Operations Center, 30% of them highly engaged (#13). Hindman argued that the platform's data was "very difficult to replicate, by anyone, ever. Undocumented growing seasons that occurred in the past are lost forever" (#13).
 
-Outside observers were less sure. One industry commentary site called Operations Center "bait, not product," a free platform built to pull farm data in (#5). The same site argued that Deere "has disclosed no recurring revenue to point to, and a model you can't yet measure is a model you can't yet claim" (#5). Fiscal 2026 brought modest relief: revenue rose 4% to $47.704 billion, but Production & Precision Agriculture's operating profit fell another 33% (#14).
+One industry commentary site was less sure, calling Operations Center "bait, not product," a free platform built to pull farm data in (#5). The same site argued that Deere "has disclosed no recurring revenue to point to, and a model you can't yet measure is a model you can't yet claim" (#5). Fiscal 2026 brought modest relief: revenue rose 4% to $47.704 billion, but Production & Precision Agriculture's operating profit fell another 33% (#14).
 
 ## See & Spray: The Test Case
 
@@ -52,15 +52,15 @@ Pricing followed the same idea. Under the Application Savings Guarantee, introdu
 
 The savings claims varied with who made them (Exhibit 1). Deere reported "nearly 50%" average herbicide savings in 2025 and said See & Spray covered more than 5 million acres, up from more than 1 million in 2024 (#13). Its pricing page claimed more than 50% from internal trials (#11), and its 2022 annual report claimed more than two-thirds for the top model (#3). A Deere dealer cited 60–70% in field trials (#19).
 
-The one academic analysis in the source file, a University of Arkansas fact sheet, still relied on data Deere supplied. On average, about 45% of each field was sprayed anyway (#7). At low herbicide costs the system lost money: below about $11 an acre for the Premium version and about $16 for the Ultimate. At $20 an acre, payback took 13,400–20,400 acres for Premium and 53,300–117,000 for Ultimate (#7). As its authors put it of their own table, "Bolded numbers in the table indicate losses with See & Spray" (#7).
+The one academic analysis of See & Spray in the source file, a University of Arkansas fact sheet, still relied on data Deere supplied. On average, about 45% of each field was sprayed anyway (#7). At low herbicide costs the system lost money: below about $11 an acre for the Premium version and about $16 for the Ultimate. At $20 an acre, payback took 13,400–20,400 acres for Premium and 53,300–117,000 for Ultimate (#7). As its authors put it of their own table, "Bolded numbers in the table indicate losses with See & Spray" (#7).
 
-Farmers' voices split. A North Dakota farmer, quoted by a dealer, said his skepticism "died pretty quickly after I saw it in action" (#19). A U.S. corn and soybean farmer in a 2026 McKinsey survey described a slower test: "If I get a trusted recommendation, I'll put it on half a field to start and try it over a couple of different seasons. . . . Then if I don't see a path to a return on investment, I'll pull it back" (#8). That survey found farmers' net spending intentions down 24 percentage points since 2024. U.S. agtech adoption had grown "only 2 percent" over the same period (#8).
+Farmers' voices split. A North Dakota farmer, quoted by a dealer, said his skepticism "died pretty quickly after I saw it in action" (#19). A U.S. corn and soybean farmer in a 2026 McKinsey survey described a slower test: "If I get a trusted recommendation, I'll put it on half a field to start and try it over a couple of different seasons. . . . Then if I don't see a path to a return on investment, I'll pull it back" (#8). That survey found farmers' net spending intentions down 24 percentage points since 2024. U.S. agtech adoption had "only grown 2 percent" over the same period (#8).
 
 ## Autonomy and Connectivity
 
 Autonomy faced a similar test. A Purdue study found it paid off only when labor cost more than $44 an hour (#22). "Currently, with where labor rates are, the autonomy solution across the board isn't probably what we need in the immediate term," said Chad Feichter, an ag economist at Purdue (#22).
 
-Connectivity was a second constraint. Hindman and a colleague told a telecom publication that satellite links and machines built to work offline largely solved rural coverage gaps (#23). The publication's editor disagreed: "the machines are still generating data at rates that such scarcity, however elegantly designed, simply can't handle" (#23).
+Connectivity was a second constraint. Hindman and another Deere executive claimed, in a telecom publication, that satellite links and machines built to work offline largely solved rural coverage gaps (#23). The publication's editor disagreed: "the machines are still generating data at rates that such scarcity, however elegantly designed, simply can't handle" (#23).
 
 ## Who Controls the Machine?
 
@@ -68,7 +68,7 @@ The FTC sued Deere in January 2025, and on June 9 that year the court denied Dee
 
 A separate private case raised the stakes. In April 2026, Deere agreed to settle a 2022 class action for $99 million, pending court approval, covering farmers who paid Deere or its dealers for certain repairs from January 10, 2018 (#24). In December, a Missouri farm challenged how claims were being calculated. In its filing, the farm withheld the names of other farms it had audited "due to concerns about retaliation by Deere and its dealerships" (#20). The judge denied its emergency motion and sent objections to a fairness hearing set for January 19, 2027 (#21, #20). By early December, about 22,000 claims had been filed (#21). One business writer concluded that the question of "who controls the tools needed to fix the machines that power entire industries—is far from resolved" (#24).
 
-Competitors were making openness a selling point. AGCO's chief executive said its PTx Trimble venture would give farmers precision tools "no matter what brands of tractors and implements they operate" (#15).
+AGCO made openness a selling point: its chief executive said its PTx Trimble venture would give farmers precision tools "no matter what brands of tractors and implements they operate" (#15).
 
 ## The Decision
 

@@ -62,7 +62,7 @@ The judge sends objections to the January 19, 2027 fairness hearing.
 Purdue study: autonomy pays off only above $44 an hour in labor costs.
 
 **#23.** Phil Harvey, "Everyone agrees rural broadband, and patience, are needed now," *Light Reading* (commentary). **September 17, 2026.** https://www.lightreading.com/digital-divide/everyone-agrees-rural-broadband-and-patience-are-needed-now **[I]**
-Commentary on rural connectivity, quoting Deere executives and disputing them.
+Commentary on rural connectivity: Deere executives claim satellite links and offline-capable machines largely solve coverage gaps; the author disputes this.
 
 **#24.** Leila Sheridan, "John Deere's $99 Million Settlement Reveals a Much Bigger Problem," *Inc.* **April 8, 2026.** https://www.inc.com/leila-sheridan/john-deeres-99-million-settlement-reveals-a-much-bigger-problem/91328245 **[I: mostly secondary, summarizing AP News, NBC News and Farm Policy News]**
 Deere's $99 million class-action settlement; not the removed #10.
@@ -70,7 +70,7 @@ Deere's $99 million class-action settlement; not the removed #10.
 ### Industry, analyst and dealer reports
 
 **#5.** Stratrix, "John Deere's Road to 10% Recurring Revenue by 2030: a Free Platform and Per-Acre Fees." **September 19, 2026.** https://www.stratrix.com/business-model/how-deere-shifted-to-recurring-revenue **[I: commercial analysis site, no named author]**
-Commentary on Deere's free-platform, per-acre model; outdated figures, so framing only.
+Commentary arguing Deere gives Operations Center away to capture farm data and charges per acre for paid tools; outdated figures, so framing only.
 
 **#7.** T. Avent, J. Norsworthy, L. Nalley, T. Barber and B. Scott, "Opportunity Costs to Consider when Adopting See & Spray™ Technology," Fact Sheet FSA2225, University of Arkansas System Division of Agriculture. **September 2025.** https://www.uaex.uada.edu/publications/pdf/FSA2225.pdf **[I: but built on field data supplied by Deere]**
 See & Spray's area sprayed, break-even herbicide cost and payback acres.
@@ -94,12 +94,11 @@ Global precision farming market estimate, $15.1 billion (2025); methodology not 
 
 Checked by the author on December 14, 2026; not registered sources.
 
-- **FTC case page, *FTC v. Deere*** — [URL needed] — order still pending court entry.
-- **Deere releases, July 31, 2025 and August 4, 2026** — https://deere.com/en-us/john-deere-news/enhanced-digital-self-repair-tool (2026 release: [URL needed]) — PRO Service launch date.
+- **FTC case page, *FTC v. Deere*** — https://www.ftc.gov/legal-library/browse/cases-proceedings/211-0191-deere-company-ftc-v — order still pending court entry.
+- **Deere releases, July 31, 2025 and August 4, 2026** — https://deere.com/en-us/john-deere-news/enhanced-digital-self-repair-tool (2026 release: https://www.deere.com/en-us/john-deere-news/one-year-later) — PRO Service launch date.
 - **AgWeb, May 1, 2026** — https://agweb.com/news/machinery/john-deere-announces-updates-see-spray — end of the fallow fee.
 - **Deere leadership bio of Hindman** — https://www.deere.com/en-us/our-company/explore-john-deere/leadership/jahmy-hindman — 1996 start at Deere.
-- **Minnesota Attorney General release** — [URL needed] — $1 million paid to the states in total.
-- **American Farm Bureau Federation; *The Progressive Rancher*** — [URL needed] — population range (under 2% farm families; about 1.5% on-farm employment).
+- **Minnesota Attorney General release, July 8, 2026** — https://www.ag.state.mn.us/Office/Communications/2026/07/08_John-Deere.asp — $1 million paid to the states in total.
 
 ---
 
@@ -295,7 +294,7 @@ Every See & Spray savings or adoption figure is a **claim** by Deere, a dealer, 
 | PTx Trimble ownership | AGCO 85%, Trimble 15% | #15 | O |
 | AGCO precision-ag revenue target | More than $2.0 billion by 2028 (a revenue target, not a deal value) | #15 | O |
 | Global precision farming market | $15.1B (2025); $38.8B forecast for 2033 (estimate) | #25 | O |
-| Share of US population in agriculture | Roughly 1.5%–2%, depending on whether direct on-farm employment (~1.5%) or farm and ranch families as a share of the population (under 2%, AFBF from USDA data) is measured (AV). Hindman uses both: "2%" (#2) and "1.5 percent" (#1) | #2, #1; AV | D; I |
+| Share of US population in agriculture | Hindman's figures, not independent data: about 2% (#2) and about 1.5% (#1) | #2, #1 | D; I |
 
 ---
 

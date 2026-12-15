@@ -10,9 +10,9 @@
 
 **Farmers are spending carefully.** A 2026 McKinsey survey of 5,500 farmers in 10 countries found net spending intentions down 24 percentage points since 2024 (#8). On equipment, 16% of farmers would cut it first, while 36% would fund it first once profits recover (#8). Half of farmers worldwide use at least one form of agricultural technology, up 4 points, but U.S. adoption has "only grown 2 percent" since 2024. Many technologies in the U.S. and Canada "may be approaching saturation" (#8).
 
-**Labor.** Hindman has put the share of Americans directly involved in agriculture at about 2% in a 2025 talk (#2) and about 1.5% in a 2026 podcast (#1). Deere cites that scarcity as a reason to automate (#2), but a Purdue study found that autonomous machinery pays off only when labor costs more than $44 an hour (#22).
+**Labor.** Hindman has put the share of Americans directly involved in agriculture at about 2% in a 2025 talk (#2) and about 1.5% in a 2026 podcast (#1). Deere cites labor scarcity as a reason to automate (#2), but a Purdue study found that autonomous machinery pays off only when labor costs more than $44 an hour (#22).
 
-**Market size.** Grand View Research, a market-research firm, valued the global precision farming market at $15.1 billion in 2025 (#25, estimate). Two company figures add scale. Deere expects roughly $2–3 billion of growth from software and lifecycle sales by 2030 (#13, claim). AGCO expects more than $2.0 billion in precision-agriculture revenue by 2028 (#15, company target).
+**Market size.** Grand View Research, a market-research firm, valued the global precision farming market at $15.1 billion in 2025 (#25, estimate). Deere expects roughly $2–3 billion of growth from software and lifecycle sales by 2030 (#13, claim). AGCO expects more than $2.0 billion in precision-agriculture revenue by 2028 (#15, company target).
 
 **Software revenue is still small.** In 2022 Deere set a goal of earning 10% of revenue from recurring sources by 2030. In December 2025 it pushed that date beyond 2030 (#3, #13). Its fiscal 2025 annual report said software-as-a-service revenue "did not represent a significant percentage" of the total (#4). Deere reports $2.04 billion of deferred revenue, which includes subscriptions and extended warranties but does not separate them (#4).
 
@@ -43,7 +43,7 @@
 
 **Autonomy.** Autonomous machines do field work without a driver in the cab. Deere's argument is that machines already steer themselves, but "we haven't replicated the greatest sensor of all, which is the human in the cab of the machine" (#1). In 2022 Deere set a goal to "Deliver a fully autonomous, battery-powered electric ag tractor to the market" by 2026 (#3). Available sources do not show whether this goal was met. Deere claims each new autonomous application can reach market about 50% faster than the one before (#13).
 
-**Software-defined machines.** Modern equipment runs on software. Hindman reported that a planter and tractor grew from about 4 million to 20 million lines of code, and from about 25 to more than 250 **controllers** (small onboard computers), since 2009 (#2). Fixing these machines often means updating or reprogramming software. That is why right to repair became a software question. The proposed FTC order lists 27 repair capabilities, including reprogramming controllers and resetting immobilizers (#17).
+**Software-defined machines.** Hindman reported that a planter and tractor grew from about 4 million to 20 million lines of code, and from about 25 to more than 250 **controllers** (small onboard computers), since 2009 (#2). Fixing these machines often means updating or reprogramming software. That is why right to repair became a software question. The proposed FTC order lists 27 repair capabilities, including reprogramming controllers and resetting immobilizers (#17).
 
 **Connectivity.** Connected machines send data to Deere's Operations Center (#13). Hindman and a Deere colleague say satellite links and machines that work offline largely solve rural coverage gaps (#23). A telecom editor argues the machines generate more data than rural networks can carry (#23).
 
@@ -59,22 +59,16 @@ Deere tracks adoption with **Unique Active Monthly Digital Users**: about 400,00
 
 ## D. Glossary
 
-- **Autonomy:** a machine's ability to do field work without a person driving it.
 - **Broadcast spraying:** spraying chemicals evenly over a whole field, whether or not weeds are present.
-- **Computer vision:** software that recognizes objects, such as weeds, in camera images.
 - **Connected machine:** equipment that sends operating data over a network.
-- **Controller:** a small computer inside a machine that runs one of its systems.
 - **Engaged acres:** Deere's measure of Operations Center use—the number of unique acres with at least one operation pass documented in the Operations Center in the past 12 months (#3).
 - **Fallow field:** a field left unplanted for a season, often sprayed to control weeds.
 - **GPU (graphics processing unit):** a chip that processes images quickly; See & Spray uses several (#1).
 - **Herbicide:** a chemical that kills weeds.
 - **Independent repair provider (IRP):** a repair shop that is not an authorized Deere dealer.
 - **Lifecycle sales:** revenue from parts, service and support after a machine is sold.
-- **Mixed fleet:** a farm's set of machines from more than one manufacturer.
-- **Operations Center:** Deere's online farm-management system.
 - **Precision agriculture:** using sensors, GPS and data to treat each part of a field differently.
 - **Recurring revenue:** income that repeats, such as subscriptions or per-acre fees, rather than one-time sales.
-- **Retrofit:** adding new technology to an existing machine.
 - **Right to repair:** the principle that owners and independent shops should be able to fix equipment without the manufacturer's dealers.
 - **SaaS (software as a service):** software sold by subscription or by use rather than as a one-time purchase.
 - **Stipulated order:** a court order whose terms both sides agree to. The FTC–Deere order was filed July 8, 2026, and was pending court entry as of December 14, 2026 (#17; AV).

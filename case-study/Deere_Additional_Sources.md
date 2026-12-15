@@ -94,6 +94,9 @@ AGCO takes 85% of a new precision-agriculture venture and pitches technology tha
 **#19.** Katy Hill (RDO Equipment Co. Application Technology Product Manager), "More Farmers Are Adopting John Deere's See & Spray. Here's Why," *CropLife*. **May 1, 2025.** https://www.croplife.com/smart-tech/more-farmers-are-adopting-john-deeres-see-spray-heres-why/ **[D: written by a Deere dealer]**
 Promotional dealer article with farmer testimonials, savings and payback claims, and an explanation of use-based licensing. Its farmer quotes are relayed by the dealer.
 
+**#25.** Grand View Research, "Precision Farming Market Size, Share & Trends Analysis Report (2026–2033)," summary page. **Undated; retrieved December 15, 2026.** https://www.grandviewresearch.com/industry-analysis/precision-farming-market **[O: market-research firm]**
+Estimates the global precision farming market at $15.1 billion in 2025. Only the free summary was seen; the methodology is not public.
+
 ### Author-verified references (not saved in `sources/`)
 
 These were checked by the author on December 14, 2026 to settle four open questions. They are not registered sources, and Claude has not read them.
@@ -247,11 +250,12 @@ Each quotation gives the speaker, their title as stated in the source, and the s
 | Same target (Dec 2025) | Moved **beyond 2030**, still called "attainable" | #13 | D |
 | Connected machines | Target 1.5 million by 2026 (#3); about 600,000 at Hindman's 2025 talk (#2); more than 1 million (Dec 2025, #13) | #3, #2, #13 | D |
 | Engaged acres | About 330 million (end FY2022); target 500 million by 2026 (#3); more than 500 million, 30% highly engaged (Dec 2025); new goal 600 million, 50% highly engaged, by 2030 (#13) | #3, #13 | D |
+| Engaged acres (definition) | Unique acres with at least one operation pass documented in the Operations Center in the past 12 months | #3 | D |
 | Unique Active Monthly Digital Users | About 400,000 now; goal 1 million by 2030 | #13 | D |
 | Monthly active users growth | Up 33% in past 12 months | #13 | D |
 | Data in Deere's training set | More than 10 trillion agronomic and machine measurements | #13 | D |
 | Growth from SaaS and lifecycle sales | About $2–3 billion of incremental growth targeted by 2030 | #13 | D |
-| Autonomy target (2022) | Fully autonomous battery-electric ag tractor by 2026 | #3 | D |
+| Autonomy target (2022) | By 2026: "Deliver a fully autonomous, battery-powered electric ag tractor to the market"; whether met is not shown in available sources | #3 | D |
 | Machine complexity, 2009 vs. today (planter and 8R tractor) | 4 million → 20 million lines of code; about 25 → 250+ controllers | #2 | D |
 
 ### C4. Financial results
@@ -297,6 +301,7 @@ Each quotation gives the speaker, their title as stated in the source, and the s
 | Agtech adoption | 50% of farmers globally use at least one form (+4 points); US up only 2 percent since 2024; many technologies in the US and Canada "may be approaching saturation" | #8 | O |
 | PTx Trimble ownership | AGCO 85%, Trimble 15% | #15 | O |
 | AGCO precision-ag revenue target | More than $2.0 billion by 2028 (a revenue target, not a deal value) | #15 | O |
+| Global precision farming market | $15.1B (2025); $38.8B forecast for 2033 (estimate) | #25 | O |
 | Share of US population in agriculture | Roughly 1.5%–2%, depending on whether direct on-farm employment (~1.5%) or farm and ranch families as a share of the population (under 2%, AFBF from USDA data) is measured (AV). Hindman uses both: "2%" (#2) and "1.5 percent" (#1) | #2, #1; AV | D; I |
 
 ---

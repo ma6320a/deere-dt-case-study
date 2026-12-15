@@ -12,10 +12,10 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 22 | Full-text source in `sources/` folder |
+| T1 — Primary | 23 | Full-text source in `sources/` folder |
 | T2 — Partial | 0 | Partial text, search-derived, or paywalled |
 | T3 — Referenced | 0 | Cited but not in repo; unverified |
-| **Total** | **22** | |
+| **Total** | **23** | |
 
 ### Tier Definitions
 
@@ -95,6 +95,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | 8 | McKinsey & Company, "Global Farmer Insights 2026" (Agriculture Practice) | T1 | 2026-09 | McKinsey & Company | INTERESTED — consultancy research marketing its ag practice; not Deere-specific | `reports/2026-09_McKinsey_Global_Farmer_Insights_2026.pdf` (+ `.txt`) | **Processing: EXTRACTED (charts garbled — read exhibits from PDF).** 5,500 farmers, 10 countries, fielded Apr–Jul 2026. Net spending intent down 24 pts since 2024; farm equipment = top category to fund when profits recover (36%) and among first cut; US agtech adoption up only ~2–3 pts since 2024 ("approaching saturation"); digital agronomy 31% global adoption; gen AI used by 17% (4% paid; US 11% paid); agronomists top purchase influencer (56%), sales-rep influence falling; 36% prefer online for comparing options (+14 pts). Context: early-2026 Strait of Hormuz closure raised input costs. |
 | 11 | John Deere US, "Getting Started with See & Spray™ Technology" (product/pricing page) | T1 | undated (current at retrieval 2026-12-14; © 2026) | Deere & Company | COMPANY — marketing/pricing | `reports/2026_Deere_SeeSpray_getting_started_capture.md` (+ page) | **Processing: VERBATIM.** Current pricing: in-crop $5/acre **not sprayed** ("Application Savings Guarantee"); Unlimited license $28,000 fixed annual; Variable Rate license $10,000; **fallow passes free**; See & Scout™ data streaming free from 2027; Gen2 hardware standard on new 400R/600R sprayers with factory deduct (footnote says "2007 and newer" — likely typo). Claims >50% herbicide-volume reduction (internal strip trials). Fallow fee differs from #7 ($1/acre, 2025) → pricing changed. |
 | 15 | AGCO/Trimble press release, "AGCO and Trimble Close Joint Venture, Form PTx Trimble" (PR Newswire) | T1 | 2024-04-01 | AGCO Corporation | INTERESTED — competitor's announcement | `reports/2024-04-01_AGCO_Trimble_PTx_JV_release.pdf` (+ `.txt`) | **Processing: EXTRACTED.** PTx Trimble: AGCO 85% / Trimble 15%; mixed-fleet, factory-fit and retrofit precision ag; AGCO expects >$2.0B precision-ag revenue by 2028; financed with $1.1B notes + $500M term loan. Quotes Eric Hansotia (AGCO CEO), Rob Painter (Trimble CEO) on brand-agnostic 'open technologies.' Does **not** state a $2B deal value (contra #6). |
+| 25 | Grand View Research, "Precision Farming Market Size, Share & Trends Analysis Report… (2026 - 2033)," report summary page. https://www.grandviewresearch.com/industry-analysis/precision-farming-market | T1 | undated (current at retrieval 2026-12-15) | Grand View Research | INTERESTED — commercial market-research firm marketing a paid report; independent of Deere | `reports/2026_GrandViewResearch_precision_farming_market.pdf` (+ `.txt`) | **Processing: EXTRACTED** (free summary page only; full report and methodology not seen). Global precision farming market **$15.1B (2025)**, est. $16.8B (2026), forecast $38.8B by 2033 (12.7% CAGR 2026–2033); North America 36.1% revenue share (2025); hardware 66.7% of revenue. Names Trimble, AGCO, Raven Industries and Deere among key players. Market estimates, not audited figures. |
 
 ---
 
@@ -123,4 +124,4 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 ---
 
-*Updated by `/add-sources`. Last updated: 2026-12-14 (sources 7–11 added 12:45 PM; 12–15 added 3:20 PM; 16–17 added 3:30 PM; 18 added 3:40 PM; Farm Action removed 3:35 PM at author's request; 19–21 added 3:45 PM; 22–24 added 6:50 PM; #6 MarkHub24 and #10 Inc. removed 3:47 PM at author's request — numbers 6 and 10 retired, not reused).*
+*Updated by `/add-sources`. Last updated: 2026-12-14 (sources 7–11 added 12:45 PM; 12–15 added 3:20 PM; 16–17 added 3:30 PM; 18 added 3:40 PM; Farm Action removed 3:35 PM at author's request; 19–21 added 3:45 PM; 22–24 added 6:50 PM; 25 added Dec 15, 9:50 AM; #6 MarkHub24 and #10 Inc. removed 3:47 PM at author's request — numbers 6 and 10 retired, not reused).*

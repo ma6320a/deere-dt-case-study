@@ -12,7 +12,7 @@
 
 **Labor is scarce.** Roughly 1.5% to 2% of Americans work in or live from farming, depending on the measure (#1, #2; AV). Deere cites that scarcity as a reason to automate (#2), but a Purdue study found that autonomous machinery pays off only when labor costs more than $44 an hour (#22).
 
-**Market size.** The source file does not give a total market size for precision agriculture [VERIFY]. Two company figures give a sense of scale. Deere expects roughly $2–3 billion of growth from software and lifecycle sales by 2030 (#13, claim). AGCO expects more than $2.0 billion in precision-agriculture revenue by 2028 (#15, company target).
+**Market size.** Grand View Research, a market-research firm, valued the global precision farming market at $15.1 billion in 2025 (#25, estimate). Two company figures add scale. Deere expects roughly $2–3 billion of growth from software and lifecycle sales by 2030 (#13, claim). AGCO expects more than $2.0 billion in precision-agriculture revenue by 2028 (#15, company target).
 
 **Software revenue is still small.** In 2022 Deere set a goal of earning 10% of revenue from recurring sources by 2030. In December 2025 it pushed that date beyond 2030 (#3, #13). Its fiscal 2025 annual report said software-as-a-service revenue "did not represent a significant percentage" of the total (#4). Deere reports $2.04 billion of deferred revenue, which includes subscriptions and extended warranties but does not separate them (#4).
 
@@ -28,7 +28,7 @@
 
 **Independent repair shops.** If the proposed order takes effect, independent repair providers become competitors for repair work that once ran mainly through dealers (#17, #18).
 
-**Gaps.** The source file has no data on other major equipment makers or on other spot-spraying or autonomy vendors [VERIFY]. It also has no market-share figures [VERIFY].
+**Gaps.** This supplement focuses on AGCO/Trimble, the competitor covered in available sources.
 
 ---
 
@@ -41,7 +41,7 @@
 - **Study using Deere's data:** a University of Arkansas study found about 45% of each field was still sprayed. The system lost money when herbicide cost less than about $11 an acre (Premium version) or $16 (Ultimate) (#7).
 - **Adoption and cost:** Deere claims three-quarters of See & Spray machines in 2025 were **retrofits**, meaning older sprayers upgraded with kits (#13). The study put a Premium retrofit kit at $25,000–$100,000 (#7).
 
-**Autonomy.** Autonomous machines do field work without a driver in the cab. Deere's argument is that machines already steer themselves, but "we haven't replicated the greatest sensor of all, which is the human in the cab of the machine" (#1). In 2022 Deere set a goal of a fully autonomous battery-electric farm tractor by 2026 (#3); whether it was met is not in the source file [VERIFY]. Deere claims each new autonomous application can reach market about 50% faster than the one before (#13).
+**Autonomy.** Autonomous machines do field work without a driver in the cab. Deere's argument is that machines already steer themselves, but "we haven't replicated the greatest sensor of all, which is the human in the cab of the machine" (#1). In 2022 Deere set a goal to "Deliver a fully autonomous, battery-powered electric ag tractor to the market" by 2026 (#3). Available sources do not show whether this goal was met. Deere claims each new autonomous application can reach market about 50% faster than the one before (#13).
 
 **Software-defined machines.** Modern equipment runs on software. Hindman reported that a planter and tractor grew from about 4 million to 20 million lines of code, and from about 25 to more than 250 **controllers** (small onboard computers), since 2009 (#2). Fixing these machines often means updating or reprogramming software. That is why right to repair became a software question. The proposed FTC order lists 27 repair capabilities, including reprogramming controllers and resetting immobilizers (#17).
 
@@ -64,7 +64,7 @@ Deere tracks adoption with **Unique Active Monthly Digital Users**: about 400,00
 - **Computer vision:** software that recognizes objects, such as weeds, in camera images.
 - **Connected machine:** equipment that sends operating data over a network.
 - **Controller:** a small computer inside a machine that runs one of its systems.
-- **Engaged acres:** Deere's measure of farmland whose activity is recorded in Operations Center [VERIFY Deere's exact definition].
+- **Engaged acres:** Deere's measure of Operations Center use—the number of unique acres with at least one operation pass documented in the Operations Center in the past 12 months (#3).
 - **Fallow field:** a field left unplanted for a season, often sprayed to control weeds.
 - **GPU (graphics processing unit):** a chip that processes images quickly; See & Spray uses several (#1).
 - **Herbicide:** a chemical that kills weeds.

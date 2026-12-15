@@ -1,0 +1,979 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{\vspace{-2.5em}}
+
+\begin{document}
+
+\section{Deere \& Company: Additional
+Sources}\label{deere-company-additional-sources}
+
+\textbf{Case:} Turning a tractor maker into a smart-farming technology
+company \textbf{Protagonist:} Jahmy Hindman, Senior Vice President and
+Chief Technology Officer \textbf{Course:} ITEC-617 Information and
+Technology, Kogod School of Business, American University, Fall 2026
+\textbf{Compiled:} December 15, 2026
+
+\begin{quote}
+\textbf{AI-Assisted Case Study:} Developed with AI assistance (Claude,
+with Gemini as the author's guide AI) using the Agentic AI Case Study
+Development methodology (4.5.0). Quotations and figures come from the
+public sources listed in the Additional Sources document. For classroom
+discussion only; not an endorsement or an illustration of effective or
+ineffective management.
+\end{quote}
+
+Evidence file for the Main Case and Technical Supplement; source numbers
+match \texttt{sources/Source\_Registry.md} (6 and 10 retired).
+\textbf{D} = Deere or dealer, \textbf{I} = independent, \textbf{O} =
+other interested party; {[}brackets{]} mark corrections in machine
+transcripts (\#1, \#13); \textbf{AV} = author-verified (listed after
+Section A).
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Section A: Bibliography}\label{section-a-bibliography}
+
+\subsubsection{Interviews and
+transcripts}\label{interviews-and-transcripts}
+
+\textbf{\#1.} Pioneers of AI (Masters of Scale / WaitWhat), ``John
+Deere's AI vision for future farms,'' host Rana el Kaliouby, guest Jahmy
+Hindman. Podcast episode, 41:22. \textbf{May 6, 2026.}
+\url{https://mastersofscale.com/john-deeres-ai-vision-for-future-farms/}
+\textbf{{[}I{]}} Hindman on his background, autonomy, See \& Spray,
+Operations Center and right to repair (machine transcript).
+
+\textbf{\#2.} RDO Equipment Co., \emph{Agriculture Technology Podcast},
+``John Deere's CTO Speaks on the Future of Farming,'' Hindman talk
+recorded at Grand Farm Innovation Campus. \textbf{Published March 31,
+2025.}
+\url{https://www.rdoequipment.com/resources/podcasts/john-deere-s-cto-speaks-on-the-future-of-farming}
+\textbf{{[}D: Deere dealer{]}} Hindman's case for autonomy: rural labor,
+machine complexity, computing and connectivity.
+
+\textbf{\#13.} John Deere NYSE Investor Day, transcript.
+\textbf{December 8, 2025.}
+\url{https://s22.q4cdn.com/253594569/files/doc_downloads/2025/12/09/John-Deere-NYSE-Investor-Day-Transcript.pdf}
+(Deere investor-relations copy; URL supplied by the author).
+\textbf{{[}D{]}} Refined Leap Ambitions; 10\% recurring-revenue target
+moved beyond 2030; See \& Spray results and pricing.
+
+\subsubsection{Company financial
+documents}\label{company-financial-documents}
+
+\textbf{\#3.} Deere \& Company, \emph{2022 Annual Report} (fiscal year
+ended October 30, 2022; CEO letter dated December 15, 2022).
+\url{https://www.sec.gov/Archives/edgar/data/315189/000110465923002981/tm2223704d3_ars.pdf}
+(SEC EDGAR copy of the annual report to shareholders; URL supplied by
+the author). \textbf{{[}D{]}} FY2022 results, original Leap Ambitions
+targets, technology acquisitions, and an adoption-risk caution.
+
+\textbf{\#4.} Deere \& Company, Form 10-K for fiscal year ended November
+2, 2025 (auditor's report dated December 18, 2025).
+\url{https://s22.q4cdn.com/253594569/files/doc_financials/2025/ar/2025-Deere-Company-Annual-Report.pdf}
+(the 2025 Annual Report, which contains the 10-K). \textbf{{[}D{]}}
+FY2025 results; SaaS revenue not significant; slower adoption; FTC suit;
+\$95 million accrual.
+
+\textbf{\#14.} Deere \& Company, ``Deere Reports Net Income of \$1.051
+Billion for Fourth Quarter, \$4.860 Billion for Fiscal Year,'' earnings
+release. \textbf{November 25, 2026.}
+\url{https://www.deere.com/en-us/john-deere-news/fy26-fourth-quarter-earnings}
+(also on SEC EDGAR:
+\url{https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm};
+URLs supplied by the author). \textbf{{[}D{]}} FY2026 results and FY2027
+outlook; calls the class action ``resolved in 2026'' (premature; see
+\#20, \#21).
+
+\subsubsection{Right to repair: legal and
+regulatory}\label{right-to-repair-legal-and-regulatory}
+
+\textbf{\#9.} Will Scobey, ``FTC Files Suit Against John Deere,''
+National Agricultural Law Center. \textbf{September 4, 2025.}
+\url{https://nationalaglawcenter.org/ftc-files-suit-against-john-deere/}
+\textbf{{[}I{]}} Legal explainer of the FTC complaint and the June 9,
+2025 ruling.
+
+\textbf{\#12.} Deere \& Company, ``John Deere Reinforces Commitment to
+Diagnostic and Repair Tools for Farmers Under Agreement with FTC and
+States,'' news release. \textbf{July 8, 2026.}
+\url{https://www.deere.com/en-us/john-deere-news/deere-reinforces-repair-commitment}
+\textbf{{[}D{]}} Deere's settlement announcement quoting Denver
+Caldwell; terms not stated.
+
+\textbf{\#16.} Statement of FTC Chairman Andrew N. Ferguson, joined by
+Commissioner Mark R. Meador, In the Matter of Deere \& Company.
+\textbf{July 8, 2026.}
+\url{https://search.ftc.gov/system/files/ftc_gov/pdf/deere-chairman-ferguson-statement.pdf}
+\textbf{{[}O: regulator{]}} The FTC's account of the settlement and its
+``fair and reasonable terms'' pricing requirement.
+
+\textbf{\#17.} \emph{FTC et al.~v. Deere \& Co.}, No.~3:25-cv-50017
+(N.D. Ill.): Joint Motion for Entry of Stipulated Order (Dkt. 260) and
+Stipulated Order for Permanent Injunction and Other Relief (Dkt. 260-1).
+\textbf{Filed July 8, 2026.}
+\url{https://www.courthousenews.com/wp-content/uploads/2026/07/ftc-v-john-deere-settlement.pdf}
+(FTC press release:
+\url{https://www.ftc.gov/news-events/news/press-releases/2026/07/ftc-states-secure-settlement-deere-company-advancing-farmers-right-repair})
+\textbf{{[}O: joint court record{]}} Authoritative settlement terms;
+proposed order filed July 8, 2026, pending court entry as of December
+14, 2026 (AV).
+
+\subsubsection{News and trade press}\label{news-and-trade-press}
+
+\textbf{\#18.} Todd Neeley, ``FTC Orders Deere to Open Repair Tools to
+Farmers, Shops in Landmark Settlement,'' DTN/Progressive Farmer.
+\textbf{July 8, 2026.}
+\url{https://www.dtnpf.com/agriculture/web/ag/equipment/article/2026/07/08/ftc-orders-deere-open-repair-tools}
+\textbf{{[}I{]}} Independent settlement summary; two errors corrected
+from \#17 (\$1 million total; 50\% threshold for future tools only).
+
+\textbf{\#20.} Todd Neeley, ``Farmer Seeks Halt to Deere RTR Settlement,
+Alleging Errors Could Cut Payments,'' DTN/Progressive Farmer.
+\textbf{December 3, 2026.}
+\url{https://www.dtnpf.com/agriculture/web/ag/news/equipment/article/2026/12/03/farmer-seeks-halt-deere-rtr-alleging}
+\textbf{{[}I{]}} A Missouri farmer challenges the \$99 million
+class-action claims process.
+
+\textbf{\#21.} Todd Neeley, ``Judge Denies Farm Challenge to \$99M John
+Deere Right-to-Repair Settlement,'' DTN/Progressive Farmer.
+\textbf{December 7, 2026.}
+\url{https://www.dtnpf.com/agriculture/web/ag/equipment/article/2026/12/07/judge-denies-farm-challenge-99m-john}
+\textbf{{[}I{]}} The judge sends objections to the January 19, 2027
+fairness hearing.
+
+\textbf{\#22.} Margy Eckelkamp, ``How Does Autonomous Machinery Stack Up
+Against Labor Costs on Midwest Row Crop Farms?'' \emph{AgWeb}.
+\textbf{December 15, 2025.}
+\url{https://www.agweb.com/news/machinery/how-does-autonomous-machinery-stack-against-labor-costs-midwest-row-crop-farms}
+\textbf{{[}I{]}} Purdue study: autonomy pays off only above \$44 an hour
+in labor costs.
+
+\textbf{\#23.} Phil Harvey, ``Everyone agrees rural broadband, and
+patience, are needed now,'' \emph{Light Reading} (commentary).
+\textbf{September 17, 2026.}
+\url{https://www.lightreading.com/digital-divide/everyone-agrees-rural-broadband-and-patience-are-needed-now}
+\textbf{{[}I{]}} Commentary on rural connectivity: Deere executives
+claim satellite links and offline-capable machines largely solve
+coverage gaps; the author disputes this.
+
+\textbf{\#24.} Leila Sheridan, ``John Deere's \$99 Million Settlement
+Reveals a Much Bigger Problem,'' \emph{Inc.} \textbf{April 8, 2026.}
+\url{https://www.inc.com/leila-sheridan/john-deeres-99-million-settlement-reveals-a-much-bigger-problem/91328245}
+\textbf{{[}I: mostly secondary, summarizing AP News, NBC News and Farm
+Policy News{]}} Deere's \$99 million class-action settlement; not the
+removed \#10.
+
+\subsubsection{Industry, analyst and dealer
+reports}\label{industry-analyst-and-dealer-reports}
+
+\textbf{\#5.} Stratrix, ``John Deere's Road to 10\% Recurring Revenue by
+2030: a Free Platform and Per-Acre Fees.'' \textbf{September 19, 2026.}
+\url{https://www.stratrix.com/business-model/how-deere-shifted-to-recurring-revenue}
+\textbf{{[}I: commercial analysis site, no named author{]}} Commentary
+arguing Deere gives Operations Center away to capture farm data and
+charges per acre for paid tools; outdated figures, so framing only.
+
+\textbf{\#7.} T. Avent, J. Norsworthy, L. Nalley, T. Barber and B.
+Scott, ``Opportunity Costs to Consider when Adopting See \& Spray™
+Technology,'' Fact Sheet FSA2225, University of Arkansas System Division
+of Agriculture. \textbf{September 2025.}
+\url{https://www.uaex.uada.edu/publications/pdf/FSA2225.pdf}
+\textbf{{[}I: but built on field data supplied by Deere{]}} See \&
+Spray's area sprayed, break-even herbicide cost and payback acres.
+
+\textbf{\#8.} McKinsey \& Company, \emph{Global Farmer Insights 2026}.
+Survey of 5,500 farmers in 10 countries. \textbf{September 2026.}
+\url{https://www.mckinsey.com/industries/agriculture/our-insights/global-farmer-insights}
+\textbf{{[}O: consultancy{]}} Farmer spending, equipment priorities and
+agtech adoption.
+
+\textbf{\#11.} John Deere, ``Getting Started with See \& Spray™
+Technology,'' product and pricing page. \textbf{Undated; current at
+retrieval, December 14, 2026.}
+\url{https://www.deere.com/en-us/products-solutions/technology-solutions/precision-ag-technology/getting-started-see-spray}
+\textbf{{[}D{]}} Current See \& Spray pricing and Deere's
+herbicide-savings claim.
+
+\textbf{\#15.} AGCO Corporation and Trimble, ``AGCO and Trimble Close
+Joint Venture, Form PTx Trimble,'' press release. \textbf{April 1,
+2024.} \url{https://investors.agcocorp.com/node/24606} \textbf{{[}O:
+competitor{]}} AGCO and Trimble form PTx Trimble, pitching cross-brand
+technology.
+
+\textbf{\#19.} Katy Hill (RDO Equipment Co.~Application Technology
+Product Manager), ``More Farmers Are Adopting John Deere's See \& Spray.
+Here's Why,'' \emph{CropLife}. \textbf{May 1, 2025.}
+\url{https://www.croplife.com/smart-tech/more-farmers-are-adopting-john-deeres-see-spray-heres-why/}
+\textbf{{[}D: written by a Deere dealer{]}} Promotional dealer article
+with dealer-relayed farmer testimonials and savings claims.
+
+\textbf{\#25.} Grand View Research, ``Precision Farming Market Size,
+Share \& Trends Analysis Report (2026--2033),'' summary page.
+\textbf{Undated; retrieved December 15, 2026.}
+\url{https://www.grandviewresearch.com/industry-analysis/precision-farming-market}
+\textbf{{[}O: market-research firm{]}} Global precision farming market
+estimate, \$15.1 billion (2025); methodology not public.
+
+\subsubsection{\texorpdfstring{Author-verified references (not saved in
+\texttt{sources/})}{Author-verified references (not saved in sources/)}}\label{author-verified-references-not-saved-in-sources}
+
+Checked by the author on December 14, 2026; not registered sources.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{FTC case page, \emph{FTC v. Deere}} ---
+  \url{https://www.ftc.gov/legal-library/browse/cases-proceedings/211-0191-deere-company-ftc-v}
+  --- order still pending court entry.
+\item
+  \textbf{Deere releases, July 31, 2025 and August 4, 2026} ---
+  \url{https://deere.com/en-us/john-deere-news/enhanced-digital-self-repair-tool}
+  (2026 release:
+  \url{https://www.deere.com/en-us/john-deere-news/one-year-later}) ---
+  PRO Service launch date.
+\item
+  \textbf{AgWeb, May 1, 2026} ---
+  \url{https://agweb.com/news/machinery/john-deere-announces-updates-see-spray}
+  --- end of the fallow fee.
+\item
+  \textbf{Deere leadership bio of Hindman} ---
+  \url{https://www.deere.com/en-us/our-company/explore-john-deere/leadership/jahmy-hindman}
+  --- 1996 start at Deere.
+\item
+  \textbf{Minnesota Attorney General release, July 8, 2026} ---
+  \url{https://www.ag.state.mn.us/Office/Communications/2026/07/08_John-Deere.asp}
+  --- \$1 million paid to the states in total.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Section B: Key quotations by
+theme}\label{section-b-key-quotations-by-theme}
+
+Speaker titles are as the cited source states them. \textbf{★ = selected
+by the author for the Main Case.}
+
+\subsubsection{Theme 1: Why Deere is betting on autonomy and precision
+technology}\label{theme-1-why-deere-is-betting-on-autonomy-and-precision-technology}
+
+\begin{quote}
+``We've already got hands-free guidance on these pieces of equipment,
+but we haven't replicated the greatest sensor of all, which is the human
+in the cab of the machine. So we started working in the space of full
+autonomy.'' ★ \textbf{Jahmy Hindman}, CTO, Deere (\#1, ASR transcript)
+\end{quote}
+
+\begin{quote}
+``{[}I{]}f only 2\% of the population is directly involved in
+agriculture, how do we continue to get better and more efficient?
+Inevitably, I think you have to ask the question around labor, where is
+the labor going to come from\ldots{}'' \textbf{Jahmy Hindman}, at a
+Deere dealer event (\#2). \emph{In \#1, he gives the figure as 1.5
+percent; see the population row in Section C6.}
+\end{quote}
+
+\begin{quote}
+``We estimate that each new autonomous application for a product could
+be 50\% faster to market than the one that preceded it.'' \textbf{Jahmy
+Hindman}, Chief Technology Officer \& Senior Vice President (\#13,
+uncorrected transcript)
+\end{quote}
+
+\begin{quote}
+``It's good for the farmer. It's good for the planet. Nobody wants to
+spray more herbicide than they need to. It's good business for us. So
+it's a bit of a triple win\ldots{}'' ★ \textbf{Jahmy Hindman}, on See \&
+Spray (\#1, ASR transcript)
+\end{quote}
+
+\begin{quote}
+``When we went down to the dealer-customer product launch, I remember
+coming back thinking, `Boy, that's going to be a tough sell in western
+North Dakota with no-till and everything we do','' Billadeau said. ``A
+year later, that skepticism died pretty quickly after I saw it in
+action.'' \textbf{Jared Billadeau}, North Dakota grain farmer, as quoted
+in a dealer-written article (\#19)
+\end{quote}
+
+\begin{quote}
+``Bolded numbers in the table indicate losses with See \& Spray.''
+\textbf{T. Avent, J. Norsworthy, L. Nalley, T. Barber and B. Scott},
+University of Arkansas System Division of Agriculture, Fact Sheet
+FSA2225 (\#7). \emph{The table referred to shows Premium losing money at
+herbicide costs below about \$11/acre and Ultimate below about \$16/acre
+(Section C1); the study uses Deere-supplied field data.}
+\end{quote}
+
+\begin{quote}
+``Currently, with where labor rates are, the autonomy solution across
+the board isn't probably what we need in the immediate term, based on
+what we understand about how autonomy works and the productivity of
+autonomy.'' \textbf{Chad Feichter}, ag economist at Purdue (\#22; the
+article also spells his name ``Fiechter''). \emph{The study finds
+autonomy pays off only when labor costs more than \$44 an hour.}
+\end{quote}
+
+\subsubsection{Theme 2: Turning hardware into software and recurring
+revenue}\label{theme-2-turning-hardware-into-software-and-recurring-revenue}
+
+\begin{quote}
+``While the timeline to achieve the target will extend beyond 2030, our
+work in progress over the last five years has solidified our belief that
+this level that is attainable in the long term.'' ★ \textbf{Josh
+Jepsen}, Chief Financial Officer \& Senior Vice President, on the 10\%
+recurring-revenue target (\#13, uncorrected transcript)
+\end{quote}
+
+\begin{quote}
+``While we continue to benefit from the adoption of these technologies,
+revenue from SaaS products did not represent a significant percentage of
+our revenues in 2025.'' ★ \textbf{Deere \& Company}, FY2025 Form 10-K
+(\#4)
+\end{quote}
+
+\begin{quote}
+``{[}W{]}e have experienced slower than expected customer adoption of
+some of our precision technology solutions, and SaaS subscription
+services\ldots{}'' \textbf{Deere \& Company}, FY2025 Form 10-K, risk
+factors (\#4)
+\end{quote}
+
+\begin{quote}
+``For example, with See \& Spray™, we introduced the application savings
+guarantee in 2025. Where customers only pay Deere when the technology is
+saving them money. And for 2026, we've introduced an unlimited annual
+license for high use operations.'' \textbf{Cory Reed}, President,
+Lifecycle Solutions, Supply Management \& Customer Success (\#13,
+uncorrected transcript)
+\end{quote}
+
+\begin{quote}
+``The free platform is bait, not product.'' ★ \textbf{Stratrix}
+(unsigned analysis), on Operations Center (\#5)
+\end{quote}
+
+\begin{quote}
+``The reason to withhold the `SaaS tractor company' label isn't doubt
+about the destination---it's that the company itself has disclosed no
+recurring revenue to point to, and a model you can't yet measure is a
+model you can't yet claim.'' \textbf{Stratrix} (unsigned analysis) (\#5)
+\end{quote}
+
+\begin{quote}
+``Even though John Deere's fleet architecture is designed around
+relative broadband scarcity, the machines are still generating data at
+rates that such scarcity, however elegantly designed, simply can't
+handle.'' \textbf{Phil Harvey}, Editor-in-Chief, \emph{Light Reading}
+(\#23, commentary)
+\end{quote}
+
+\subsubsection{Theme 3: Right to repair and who controls the
+equipment}\label{theme-3-right-to-repair-and-who-controls-the-equipment}
+
+\begin{quote}
+``This is a very strong business model, to own the entire tech stack.
+But from a farmer's perspective, it feels a little bit like a monopoly,
+right?'' ★ \textbf{Rana el Kaliouby}, host, \emph{Pioneers of AI} (\#1,
+ASR transcript)
+\end{quote}
+
+\begin{quote}
+``So for a long time, we've been proficient at the mechanical side of
+making sure that customers have the ability to repair their equipment.
+I'd say the right to repair is us catching up on the digital side of
+being able to do that.'' ★ \textbf{Jahmy Hindman} (\#1, ASR transcript)
+\end{quote}
+
+\begin{quote}
+``We share the Administration's and the states' desire to put farmers
+first while preserving Deere's ability to support American agricultural
+productivity, equipment safety and innovation.'' \textbf{Denver
+Caldwell}, Vice President of Aftermarket and Customer Support, Deere
+(\#12)
+\end{quote}
+
+\begin{quote}
+``Today's settlement enables farmers to do what they've done for
+generations -- fix their own tractors and other farm equipment --
+without having to pay an authorized John Deere dealer to do it for
+them.'' ★ \textbf{Daniel Guarnera}, Director, FTC Bureau of Competition
+(\#18)
+\end{quote}
+
+\begin{quote}
+``This requirement seeks to ensure that Deere cannot circumvent the
+agreement by making tools technically available but pricing them in a
+manner that may make them functionally unavailable to farmers and
+IRPs.'' ★ \textbf{Andrew N. Ferguson}, Chairman, Federal Trade
+Commission (\#16)
+\end{quote}
+
+\begin{quote}
+``Provided, however, that the license, subscription, or purchase of
+Repair Resources need not include title to or ownership of any of
+Deere's intellectual property rights.'' \textbf{Stipulated Order ¶ II},
+\emph{FTC v. Deere} (\#17; proposed order filed July 8, 2026, pending
+court entry as of December 14, 2026)
+\end{quote}
+
+\begin{quote}
+``{[}D{]}ue to concerns about retaliation by Deere and its dealerships''
+★ \textbf{Wilson Farms Land and Cattle Co.~LLC}, in its court motion,
+explaining why it withheld the names of audited farms (\#20)
+\end{quote}
+
+\begin{quote}
+``The settlement may offer some financial relief. But the larger
+question---who controls the tools needed to fix the machines that power
+entire industries---is far from resolved.'' \textbf{Leila Sheridan},
+News Writer, \emph{Inc.} (\#24)
+\end{quote}
+
+\subsubsection{Theme 4: Farm economics: can farmers afford
+it?}\label{theme-4-farm-economics-can-farmers-afford-it}
+
+\begin{quote}
+``I'm more than willing to pay dear {[}sic{]} \$5 per acre when the
+technology is saving me 15'' \textbf{Unnamed Deere customer}, as quoted
+by CFO Josh Jepsen (\#13, uncorrected transcript; ``dear'' is likely a
+transcription error)
+\end{quote}
+
+\begin{quote}
+``{[}I{]}n the current economic environment and down cycle, our
+customers are implementing familiar strategies to maximize their income,
+and they're not prioritizing process changes.'' ★ \textbf{Cory Reed},
+Deere (\#13, uncorrected transcript)
+\end{quote}
+
+\begin{quote}
+``{[}C{]}ustomers may not understand the value proposition of the
+various SaaS subscription models'' \textbf{Deere \& Company}, FY2025
+Form 10-K, risk factors (\#4)
+\end{quote}
+
+\begin{quote}
+``If I get a trusted recommendation, I'll put it on half a field to
+start and try it over a couple of different seasons. . . . Then if I
+don't see a path to a return on investment, I'll pull it back.'' ★
+\textbf{Corn and soybean farmer, United States} (name not given), in
+McKinsey survey (\#8)
+\end{quote}
+
+\subsubsection{Theme 5: Competition}\label{theme-5-competition}
+
+\begin{quote}
+``This data platform is already one of the world's richest in the
+agricultural industry, and given the annual nature of data generation
+{[}in{]} agriculture, it's very difficult to replicate, by anyone, ever.
+Undocumented growing seasons that occurred in the past are lost
+forever.'' ★ \textbf{Jahmy Hindman}, Chief Technology Officer \& Senior
+Vice President (\#13, uncorrected transcript)
+\end{quote}
+
+\begin{quote}
+``PTx Trimble will provide farmers greater access to next-generation
+precision ag tools, no matter what brands of tractors and implements
+they operate.'' ★ \textbf{Eric Hansotia}, Chairman, President and CEO,
+AGCO (\#15)
+\end{quote}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Section C: Data points}\label{section-c-data-points}
+
+Every See \& Spray savings or adoption figure is a \textbf{claim} by
+Deere, a dealer, or a study using Deere's data; ranges show where
+sources differ.
+
+\subsubsection{C1. See \& Spray: savings, adoption and
+payback}\label{c1.-see-spray-savings-adoption-and-payback}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Data point
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Value
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Source \#
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Deere/affiliated or independent
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Average herbicide savings, 2025 season & \textbf{Claim.} Deere reports
+``nearly 50\%'' vs.~broadcast spraying; dealer cites 60--70\% in field
+trials; Deere's 2022 report claims more than two-thirds (Ultimate) &
+\#13, \#19, \#3 & D (all three) \\
+Herbicide volume reduction, Deere pricing page & \textbf{Company claim.}
+More than 50\%, from Deere's internal strip trials & \#11 & D \\
+Share of field actually sprayed & \textbf{Study of Deere-supplied data.}
+Mean about 45\% (corn 44.6\%, cotton 46.9\%, soybean 46.1\%), implying
+about 55\% not sprayed & \#7 & I (Deere data) \\
+One farmer's savings & \textbf{Dealer-relayed claim.} About 50\% at the
+most aggressive setting; about 60\% after tuning & \#19 & D \\
+Acres covered & \textbf{Company claim.} More than 1 million (2024) to
+more than 5 million (2025) & \#13 & D \\
+Acres covered in Deere's data set, March 2023 to January 2025 & 1.26
+million covered; 524,000 sprayed & \#7 & I (Deere data) \\
+Share of machines that are retrofits, 2025 & \textbf{Company claim.}
+Three-quarters & \#13 & D \\
+Dealer trial customers & \textbf{Dealer claim.} 7 customers to about 60
+the next season (RDO only) & \#19 & D \\
+Payback time & \textbf{Dealer claim.} About 1.5 years for most buyers &
+\#19 & D \\
+Acres to pay back, at \$20/acre herbicide & Premium: 13,400--20,400
+acres; Ultimate: 53,300--117,000 acres & \#7 & I (Deere data) \\
+Break-even herbicide cost & Premium loses money below about \$11/acre;
+Ultimate below about \$16/acre & \#7 & I (Deere data) \\
+\end{longtable}
+}
+
+\subsubsection{C2. See \& Spray pricing and
+hardware}\label{c2.-see-spray-pricing-and-hardware}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Data point
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Value
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Source \#
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Deere/affiliated or independent
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+In-crop fee (``Application Savings Guarantee,'' introduced 2025) & \$5
+per acre \textbf{not} sprayed & \#11, \#13; also \#7 & D; I \\
+Fallow fee & \$1 per unsprayed acre in Sept 2025 (\#7); free since about
+May 1, 2026 (AgWeb, AV); free on current pricing page (\#11) & \#7,
+\#11; AV & I; D \\
+Unlimited annual license (introduced 2026) & \$28,000 fixed per year &
+\#11, \#13 & D \\
+Variable Rate license & \$10,000 & \#11 & D \\
+Premium retrofit kit & \$25,000--\$100,000 & \#7 & I \\
+Sprayer prices assumed in study & Base \$650,000; Premium \$750,000;
+Ultimate \$900,000 & \#7 & I \\
+Sprayer hardware & 36 cameras, 9 GPUs, 120-ft boom, about 15 mph & \#1
+(36 cameras also \#19) & I; D \\
+\end{longtable}
+}
+
+\subsubsection{C3. Strategy targets and digital
+adoption}\label{c3.-strategy-targets-and-digital-adoption}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Data point
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Value
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Source \#
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Deere/affiliated or independent
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Recurring revenue target (2022) & 10\% of enterprise revenue by 2030 &
+\#3 & D \\
+Same target (Dec 2025) & Moved \textbf{beyond 2030}, still called
+``attainable'' & \#13 & D \\
+Connected machines & Target 1.5 million by 2026 (\#3); about 600,000 at
+Hindman's 2025 talk (\#2); more than 1 million (Dec 2025, \#13) & \#3,
+\#2, \#13 & D \\
+Engaged acres & About 330 million (end FY2022); target 500 million by
+2026 (\#3); more than 500 million, 30\% highly engaged (Dec 2025); new
+goal 600 million, 50\% highly engaged, by 2030 (\#13) & \#3, \#13 & D \\
+Engaged acres (definition) & Unique acres with at least one operation
+pass documented in the Operations Center in the past 12 months & \#3 &
+D \\
+Unique Active Monthly Digital Users & About 400,000 now; goal 1 million
+by 2030 & \#13 & D \\
+Monthly active users growth & Up 33\% in past 12 months & \#13 & D \\
+Data in Deere's training set & More than 10 trillion agronomic and
+machine measurements & \#13 & D \\
+Growth from SaaS and lifecycle sales & About \$2--3 billion of
+incremental growth targeted by 2030 & \#13 & D \\
+Autonomy target (2022) & By 2026: ``Deliver a fully autonomous,
+battery-powered electric ag tractor to the market''; whether met is not
+shown in available sources & \#3 & D \\
+Machine complexity, 2009 vs.~today (planter and 8R tractor) & 4 million
+→ 20 million lines of code; about 25 → 250+ controllers & \#2 & D \\
+\end{longtable}
+}
+
+\subsubsection{C4. Financial results}\label{c4.-financial-results}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Data point
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Value
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Source \#
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Deere/affiliated or independent
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Net sales and revenues & FY2022 \$52.58B; FY2025 \$45.68B; FY2026
+\$47.704B (+4\%) & \#3, \#4, \#14 & D \\
+Net income & FY2022 \$7.13B; FY2025 \$5.027B; FY2026 \$4.860B & \#3,
+\#4, \#14 & D \\
+Production \& Precision Ag (FY2026) & Net sales \$15.682B (−9\%);
+operating profit \$1.778B (−33\%) & \#14 & D \\
+Production \& Precision Ag (FY2025) & Net sales −17\%; operating profit
+−41\% & \#4 & D \\
+R\&D spending & FY2022 \$1.912B; FY2025 \$2.311B; FY2026 \$2.360B & \#3,
+\#4, \#14 & D \\
+SaaS revenue & Did ``not represent a significant percentage'' of FY2025
+revenue; not disclosed for FY2026 & \#4, \#14 & D \\
+Deferred revenue, including subscriptions and extended warranties &
+\$2.04B (FY2025; not split out) & \#4 & D \\
+FY2027 net income outlook & \$4.50--5.25B & \#14 & D \\
+\end{longtable}
+}
+
+\subsubsection{C5. Right to repair}\label{c5.-right-to-repair}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Data point
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Value
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Source \#
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Deere/affiliated or independent
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+FTC suit filed & January 15, 2025 (FTC, Illinois, Minnesota); amended
+February 7, 2025 to add Arizona, Michigan, Wisconsin & \#17, \#9 & O;
+I \\
+June 9, 2025 ruling & Deere's motion for \textbf{judgment on the
+pleadings} denied (not a ``motion to dismiss'' as \#4 says) & \#17, \#9
+& O; I \\
+Repair capabilities Deere must provide & 27 listed (Appendix A),
+including controller reprogramming and immobilizer reset & \#17 & O \\
+Last capabilities due & December 31, 2026 & \#17 & O \\
+Future tools & Must be offered once available at more than 50\% of US
+dealer locations & \#17 & O \\
+Repair-tool parity & Owners and independent repair providers get repair
+resources equivalent to dealers', on fair and reasonable terms, by
+license, subscription or purchase & \#17 & O \\
+Intellectual property & A license, subscription or purchase does not
+transfer ownership of Deere's intellectual property & \#17 & O \\
+Payment to states & \$1 million \textbf{in total} for costs, ``not a
+penalty'' (DTN's ``each of the five plaintiff states'' is wrong) & \#17
+(vs.~\#18) & O \\
+Term & 10 years; compliance reports every 60 days during rollout, then
+yearly & \#17, \#16 & O \\
+Admission of wrongdoing & None: Deere ``neither admits nor denies'' &
+\#17 & O \\
+Class-action accrual & \$95 million (Q4 FY2025) & \#4 & D \\
+Class-action settlement & \$99 million; \textbf{pending final court
+approval}, fairness hearing January 19, 2027 (Deere's ``resolved in
+2026'' is premature) & \#20, \#21, \#24 (vs.~\#14) & I \\
+Class-action settlement: who is covered & Farmers and other class
+members who paid Deere or its authorized dealers for certain repairs
+between January 10, 2018 and the date of preliminary approval & \#24 &
+I \\
+Class-action settlement announced & Monday, April 6, 2026 (the article
+dated April 8 says Deere announced it ``Monday'') & \#24 & I \\
+Claims filed, as of early December 2026 & About 22,000; 10 opt-outs; 2
+objections & \#21 & I \\
+Wilson Farms' alleged error rate & 42.5\% of its credited hours (an
+allegation, not a finding) & \#20 & I \\
+\end{longtable}
+}
+
+\subsubsection{C6. Farm economy and
+competition}\label{c6.-farm-economy-and-competition}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Data point
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Value
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Source \#
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Deere/affiliated or independent
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Farmers' net spending intentions & Down 24 percentage points since 2024
+& \#8 & O \\
+Equipment purchases & 16\% of farmers would cut equipment first; 36\%
+would fund it first when profits recover & \#8 & O \\
+Agtech adoption & 50\% of farmers globally use at least one form (+4
+points); US up only 2 percent since 2024; many technologies in the US
+and Canada ``may be approaching saturation'' & \#8 & O \\
+PTx Trimble ownership & AGCO 85\%, Trimble 15\% & \#15 & O \\
+AGCO precision-ag revenue target & More than \$2.0 billion by 2028 (a
+revenue target, not a deal value) & \#15 & O \\
+Global precision farming market & \$15.1B (2025); \$38.8B forecast for
+2033 (estimate) & \#25 & O \\
+Share of US population in agriculture & Hindman's figures, not
+independent data: about 2\% (\#2) and about 1.5\% (\#1) & \#2, \#1 & D;
+I \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Section D: Timeline}\label{section-d-timeline}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Date
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Event
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Source \#
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1996 & Hindman joins Deere as a test engineer (stated by the host in \#1
+and confirmed by Hindman; Deere leadership bio, AV) & \#1; AV \\
+September 2017 & Deere acquires Blue River Technology, the origin of See
+\& Spray & \#3 \\
+2018 & See \& Spray first introduced, according to the dealer article &
+\#19 \\
+2020 & Deere launches the Smart Industrial strategy; Hindman becomes CTO
+& \#13, \#4 \\
+August 2021 & Deere acquires Bear Flag Robotics (autonomy) & \#3 \\
+2022 & Leap Ambitions announced (10\% recurring revenue by 2030);
+autonomous 8R tractor unveiled; equity stake in InnerPlant & \#3 \\
+2023 & Hindman named Senior Vice President and CTO & \#4 \\
+April 1, 2024 & AGCO and Trimble close PTx Trimble, pitching precision
+tools that work across equipment brands & \#15 \\
+2024 & See \& Spray covers more than 1 million acres (company figure) &
+\#13 \\
+January 15, 2025 & FTC, Illinois and Minnesota sue Deere over repair
+restrictions & \#17, \#9 \\
+February 7, 2025 & Amended complaint adds Arizona, Michigan and
+Wisconsin & \#17 \\
+March 31, 2025 & Hindman's Grand Farm talk published by RDO Equipment &
+\#2 \\
+2025 & Application Savings Guarantee introduced; See \& Spray covers
+more than 5 million acres (company figure) & \#13 \\
+June 9, 2025 & Court denies Deere's motion for judgment on the pleadings
+& \#17, \#9 \\
+July 31, 2025 & Deere launches Operations Center PRO Service, its
+digital self-repair tool (Hindman's ``last July'' in May 2026; Deere
+releases July 31, 2025 and August 4, 2026, AV) & \#1; AV \\
+September 2025 & University of Arkansas See \& Spray cost study
+published & \#7 \\
+December 8, 2025 & Investor Day: 10\% recurring-revenue target pushed
+beyond 2030; new digital-user metric & \#13 \\
+December 18, 2025 & FY2025 10-K: SaaS revenue not a significant
+percentage of revenue; adoption slower than expected; \$95M class-action
+accrual & \#4 \\
+2026 & Unlimited See \& Spray license introduced (\$28,000) & \#13,
+\#11 \\
+April--July 2026 & McKinsey surveys 5,500 farmers & \#8 \\
+April 6, 2026 & Deere announces it will settle the 2022 repair class
+action for \$99 million, pending court approval; Deere denies wrongdoing
+& \#24 \\
+About May 1, 2026 & Deere drops the \$1/acre See \& Spray fallow fee;
+fallow passes become free & \#7, \#11; AV \\
+May 6, 2026 & Hindman on \emph{Pioneers of AI}: right to repair is Deere
+``catching up on the digital side'' & \#1 \\
+May 15 and June 9, 2026 & Court pauses the FTC case while settlement
+talks proceed & \#17 \\
+July 8, 2026 & Deere, the FTC and five states file the proposed
+stipulated order (pending court entry as of December 14, 2026); FTC
+chairman's statement; Deere release; DTN report & \#17, \#16, \#12,
+\#18 \\
+August 1, 2026 & Rollout deadline for software capabilities on some
+older planters and air seeders & \#17 \\
+September 2026 & McKinsey \emph{Global Farmer Insights 2026} published &
+\#8 \\
+November 25, 2026 & FY2026 results: net income \$4.860B; Production \&
+Precision Ag profit down 33\% & \#14 \\
+December 2, 2026 & Wilson Farms files emergency motion challenging the
+\$99M class-action claims process & \#20 \\
+December 4, 2026 & Class opt-out deadline; Judge Johnston hears and
+denies Wilson's motion & \#20, \#21 \\
+December 31, 2026 & Deadline for the last FTC-required repair
+capabilities; class-action claims deadline & \#17, \#20 \\
+January 19, 2027 & Fairness hearing on the \$99M class-action settlement
+& \#20 \\
+2027 & See \& Scout data streaming to Operations Center planned &
+\#11 \\
+2030 & Refined Leap Ambitions horizon: 600M engaged acres, 1M digital
+users; 10\% recurring revenue now later than this & \#13 \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsubsection{Open items}\label{open-items}
+
+All open items were resolved; see ai-usage-log.md.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{AI Development Methodology
+Note}\label{ai-development-methodology-note}
+
+The author collected all sources and made every editorial decision.
+Claude (AI) helped register sources, extract quotations and data, draft
+the three documents, and run checks. The author also used Gemini as a
+guide AI for prompts and for finding verification sources; one unsourced
+Gemini market-size figure was rejected.
+
+\textbf{Checks run:} source assessments (December 14); quote, number and
+cross-document checks (December 14--15); full /verify-all (December 15;
+report: verify-all-2026-12-15.log). The AI that drafted the documents
+ran these checks, so they are self-review; the author spot-checked
+quotations, figures, dates and links by hand. Verification debt: 14
+items, all resolved (9 verified, 5 removed).
+
+\textbf{Limitations:} public sources only; no interviews with Deere
+personnel; two quoted sources are uncorrected machine transcripts
+(corrections in {[}brackets{]}); See \& Spray results come only from
+Deere, its dealers, or Deere data; AI output may reflect biases in its
+training.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\textbf{About this case:} Prepared for ITEC-617, Kogod School of
+Business, American University, Fall 2026. AI tools: Claude; Gemini
+(author's guide AI). Sources traced by the author; AI checks were
+self-review (verify-all-2026-12-15.log). Completed December 15, 2026.
+
+\end{document}
